@@ -4,33 +4,114 @@
 <head>
   <meta charset="utf-8">
   <meta content="width=device-width, initial-scale=1.0" name="viewport">
-  <title>New Paper: Dynamic Difficulty Adjustment Based on Player Chat | Mohammad Mahdi Rezapour</title>
-  
-  <meta name="description" content="A brief overview of my recent paper published in IJHCI on using NLP and player chat analysis for Dynamic Difficulty Adjustment (DDA) in video games.">
+  <title>New Paper: Dynamic Difficulty Adjustment Based on Player Chat | Dr. Mohammad Mahdi Rezapour</title>
+
+  <!-- SEO Meta Tags -->
+  <meta name="description" content="An overview of my recent Q1 paper published in the International Journal of Human-Computer Interaction (IJHCI) on using NLP and player chat analysis for Dynamic Difficulty Adjustment (DDA) in video games.">
   <meta name="author" content="Mohammad Mahdi Rezapour">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+
+  <!-- Canonical & Bidirectional Hreflang -->
+  <link rel="canonical" href="https://mehdirezapour.ir/news-dda-chat-paper.html" />
+  <link rel="alternate" hreflang="en" href="https://mehdirezapour.ir/news-dda-chat-paper.html" />
+  <link rel="alternate" hreflang="fa" href="https://mehdirezapour.ir/news-dda-chat-paper-fa.html" />
+  <link rel="alternate" hreflang="x-default" href="https://mehdirezapour.ir/news-dda-chat-paper.html" />
+
+  <!-- Open Graph / Social Media Meta Tags -->
+  <meta property="og:title" content="A Two-Dimensional Affective Approach for Dynamic Difficulty Adjustment Based on Player Chat Analysis">
+  <meta property="og:description" content="Using NLP and fine-tuned language models on player chat messages for cost-effective, genre-agnostic Dynamic Difficulty Adjustment in video games (IJHCI, 2026).">
+  <meta property="og:image" content="https://mehdirezapour.ir/assets/img/news/paper-first-page.webp">
+  <meta property="og:url" content="https://mehdirezapour.ir/news-dda-chat-paper.html">
+  <meta property="og:type" content="article">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:locale:alternate" content="fa_IR">
+  <meta property="article:published_time" content="2026-02-26">
+  <meta property="article:author" content="Mohammad Mahdi Rezapour">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:site" content="@mm_rezapour">
+  <meta name="twitter:creator" content="@mm_rezapour">
 
   <!-- Favicons -->
   <link href="assets/img/favicon.png" rel="icon">
   <link href="assets/img/apple-touch-icon.png" rel="apple-touch-icon">
 
-  <!-- Fonts -->
-  <link href="https://fonts.googleapis.com" rel="preconnect">
-  <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&family=Poppins:wght@300;400;500;600;700&family=Raleway:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-
   <!-- Vendor CSS Files -->
   <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
   <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
   <link href="assets/vendor/aos/aos.css" rel="stylesheet">
-  
+
   <!-- Main CSS File -->
-  <link href="assets/css/main.css" rel="stylesheet">
+  <link href="assets/css/main.css?v=3" rel="stylesheet">
 
   <style>
+    body, h1, h2, h3, h4, h5, h6, p, a, span, li {
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif !important;
+    }
+
+    /* SMART PRELOADER */
+    #preloader:before {
+      content: none !important;
+      display: none !important;
+    }
+    #preloader {
+      position: fixed !important;
+      inset: 0 !important;
+      z-index: 999999 !important;
+      background: #ffffff !important;
+      display: flex !important;
+      flex-direction: column !important;
+      justify-content: center !important;
+      align-items: center !important;
+      opacity: 1;
+      visibility: visible;
+      transition: opacity 0.5s ease, visibility 0.5s ease !important;
+    }
+    #preloader.fade-out {
+      opacity: 0 !important;
+      visibility: hidden !important;
+      pointer-events: none !important;
+    }
+    .preloader-spinner {
+      width: 50px !important;
+      height: 50px !important;
+      border: 4px solid #f0f0f0 !important;
+      border-top: 4px solid #0563bb !important;
+      border-radius: 50% !important;
+      animation: spinPreloader 0.8s linear infinite !important;
+      flex-shrink: 0;
+    }
+    @keyframes spinPreloader {
+      0% { transform: rotate(0deg); }
+      100% { transform: rotate(360deg); }
+    }
+    .preloader-notice {
+      display: block !important;
+      margin-top: 22px !important;
+      max-width: 480px !important;
+      padding: 0 24px !important;
+      text-align: center !important;
+      font-size: 13.5px !important;
+      color: #555555 !important;
+      line-height: 1.6 !important;
+      opacity: 0;
+      transform: translateY(10px);
+      transition: opacity 0.6s ease, transform 0.6s ease !important;
+    }
+    .preloader-notice.show-notice {
+      opacity: 1 !important;
+      transform: translateY(0) !important;
+    }
+
     .paper-header {
       background: #f8f9fa;
       padding: 60px 0 30px 0;
       border-bottom: 1px solid #e9ecef;
+    }
+    .paper-header h1 {
+      font-size: 1.9rem;
+      font-weight: 700;
+      line-height: 1.35;
+      margin-bottom: 15px;
     }
     .paper-content {
       padding: 50px 20px;
@@ -49,7 +130,8 @@
       text-align: center;
     }
     .paper-figure img {
-      max-width: 100%;
+      width: 100%;
+      max-width: 560px;
       height: auto;
       border-radius: 8px;
       box-shadow: 0 4px 15px rgba(0,0,0,0.1);
@@ -61,17 +143,109 @@
       font-style: italic;
     }
   </style>
+
+  <!-- Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebPage",
+        "@id": "https://mehdirezapour.ir/news-dda-chat-paper.html#webpage",
+        "url": "https://mehdirezapour.ir/news-dda-chat-paper.html",
+        "name": "New Paper: Dynamic Difficulty Adjustment Based on Player Chat",
+        "inLanguage": "en",
+        "datePublished": "2026-02-26",
+        "dateModified": "2026-02-26",
+        "isPartOf": {
+          "@id": "https://mehdirezapour.ir/#website"
+        }
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://mehdirezapour.ir/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Dynamic Difficulty Adjustment Based on Player Chat Analysis",
+            "item": "https://mehdirezapour.ir/news-dda-chat-paper.html"
+          }
+        ]
+      },
+      {
+        "@type": "ScholarlyArticle",
+        "headline": "A Two-Dimensional Affective Approach for Dynamic Difficulty Adjustment Based on Player Chat Analysis",
+        "datePublished": "2026-02-26",
+        "author": {
+          "@id": "https://mehdirezapour.ir/#person",
+          "name": "Mohammad Mahdi Rezapour"
+        },
+        "isPartOf": {
+          "@type": "Periodical",
+          "name": "International Journal of Human-Computer Interaction"
+        },
+        "sameAs": "https://doi.org/10.1080/10447318.2026.2628144",
+        "url": "https://mehdirezapour.ir/news-dda-chat-paper.html",
+        "image": "https://mehdirezapour.ir/assets/img/news/paper-first-page.webp",
+        "keywords": ["Natural Language Processing", "Dynamic Difficulty Adjustment", "Affective Analysis", "Dota 2", "Player Chat Analysis"]
+      }
+    ]
+  }
+  </script>
 </head>
 
 <body class="inner-page">
+
+  <!-- Preloader -->
+  <div id="preloader">
+    <div class="preloader-spinner"></div>
+    <p id="preloader-notice" class="preloader-notice">
+      Establishing secure connection... Content delivery may take slightly longer depending on regional network routes. Thank you for your patience.
+    </p>
+  </div>
+
+  <script>
+    (function() {
+      const preloader = document.getElementById('preloader');
+      const notice = document.getElementById('preloader-notice');
+      if (!preloader) return;
+
+      const noticeTimer = setTimeout(() => {
+        if (notice) notice.classList.add('show-notice');
+      }, 6500);
+
+      const removePreloader = () => {
+        clearTimeout(noticeTimer);
+        preloader.classList.add('fade-out');
+        setTimeout(() => {
+          if (preloader.parentNode) preloader.remove();
+          if (typeof AOS !== 'undefined') AOS.refresh();
+        }, 550);
+      };
+
+      window.addEventListener('load', removePreloader);
+      setTimeout(removePreloader, 30000);
+    })();
+  </script>
+
+  <a href="news-dda-chat-paper-fa.html" class="lang-switch-fixed" title="Persian Version">
+    <img src="assets/img/IR.jpg" alt="Iran Flag">
+  </a>
 
   <header id="header" class="header d-flex flex-column justify-content-center">
     <i class="header-toggle d-xl-none bi bi-list"></i>
     <nav id="navmenu" class="navmenu">
       <ul>
-        <li><a href="index.html#hero"><i class="bi bi-house navicon"></i><span>Home</span></a></li>
-        <li><a href="index.html#about"><i class="bi bi-person navicon"></i><span>About</span></a></li>
-        <li><a href="index.html#news" class="active"><i class="bi bi-newspaper navicon"></i><span>News</span></a></li>
+        <li><a href="/#hero"><i class="bi bi-house navicon"></i><span>Home</span></a></li>
+        <li><a href="/#about"><i class="bi bi-person navicon"></i><span>About</span></a></li>
+        <li><a href="/#news" class="active"><i class="bi bi-newspaper navicon"></i><span>News</span></a></li>
+        <li><a href="news-dda-chat-paper-fa.html"><i class="bi bi-translate navicon"></i><span>Persian (فارسی)</span></a></li>
       </ul>
     </nav>
   </header>
@@ -81,11 +255,11 @@
     <!-- Paper Header Section -->
     <section class="paper-header">
       <div class="container" data-aos="fade-up">
-        <h2>A Two-Dimensional Affective Approach for Dynamic Difficulty Adjustment Based on Player Chat Analysis</h2>
+        <h1>A Two-Dimensional Affective Approach for Dynamic Difficulty Adjustment Based on Player Chat Analysis</h1>
         <div class="paper-meta">
           <span>Published in: <strong>International Journal of Human–Computer Interaction</strong></span> | 
           <span>Date: <strong>February 26, 2026</strong></span> | 
-          <span>DOI: <a href="https://doi.org/10.1080/10447318.2026.2628144" target="_blank">10.1080/10447318.2026.2628144</a></span>
+          <span>DOI: <a href="https://doi.org/10.1080/10447318.2026.2628144" target="_blank" rel="noopener">10.1080/10447318.2026.2628144</a></span>
         </div>
       </div>
     </section>
@@ -98,57 +272,54 @@
           <div class="col-lg-10">
             
             <p class="lead">
-              Maintaining the perfect balance between challenge and player skill is a cornerstone of great game design. In my latest paper, we introduce an innovative method to dynamically adjust game difficulty by reading between the lines of what players say to each other.
+              Maintaining the perfect balance between challenge and player skill is a cornerstone of great game design. In my latest paper, I introduce an innovative method to dynamically adjust game difficulty by reading between the lines of what players say to each other.
             </p>
 
-            <h3 class="mt-5">The Challenge of Traditional DDA</h3>
+            <h2 class="h3 mt-5">The Challenge of Traditional DDA</h2>
             <p>
-              Dynamic Difficulty Adjustment (DDA) systems traditionally rely on physiological recording devices (like EEG or heart-rate monitors) to detect a player's emotional state. While effective, these methods are invasive, expensive, and largely inaccessible for the general gaming public. Other approaches rely on genre-specific mechanics or interruptive questionnaires. We sought a cost-effective, genre-agnostic alternative.
+              Dynamic Difficulty Adjustment (DDA) systems traditionally rely on physiological recording devices (like EEG or heart-rate monitors) to detect a player's emotional state. While effective, these methods are invasive, expensive, and largely inaccessible for the general gaming public. Other approaches rely on genre-specific mechanics or interruptive questionnaires. This work sought a cost-effective, genre-agnostic alternative.
             </p>
 
             <div class="paper-figure">
-              <!-- Suggestion: Place a web conceptual image of NLP/Chat here -->
-              <img src="assets/img/news/concept-dota-nlp.webp" class="img-fluid w-50 shadow" alt="Conceptual image of AI analyzing game chat">
+              <img src="assets/img/news/concept-dota-nlp.webp" class="img-fluid shadow" alt="Conceptual image of AI analyzing game chat">
               <figcaption>Leveraging Natural Language Processing (NLP) in multiplayer game chat.</figcaption>
             </div>
 
-            <h3 class="mt-5">Our Proposed Solution: Analyzing Chat with AI</h3>
+            <h2 class="h3 mt-5">Proposed Solution: Analyzing Chat with AI</h2>
             <p>
-              Using advanced Natural Language Processing (NLP), we designed a framework that analyzes in-game chat to infer players' perceived game difficulty. Building upon Flow theory, we focused on evaluating player emotions across two distinct dimensions:
+              Using advanced Natural Language Processing (NLP), I designed a framework that analyzes in-game chat to infer players' perceived game difficulty. Building upon Flow theory, the framework focuses on evaluating player emotions across two distinct dimensions:
             </p>
             <ul>
-              <li><strong>Hope & Frustration:</strong> Does the player expect to win, or do they feel defeated?</li>
-              <li><strong>Anxiety & Boredom:</strong> Is the challenge overwhelming, or is the game moving too slowly?</li>
+              <li><strong>Hope &amp; Frustration:</strong> Does the player expect to win, or do they feel defeated?</li>
+              <li><strong>Anxiety &amp; Boredom:</strong> Is the challenge overwhelming, or is the game moving too slowly?</li>
             </ul>
 
             <div class="paper-figure">
-              <!-- Suggestion: Place Figure 1 (Flow Theory) here -->
-              <img src="assets/img/news/flow-theory-fig1.webp" class="img-fluid w-50 shadow" alt="Four-channel model grounded in flow theory">
+              <img src="assets/img/news/flow-theory-fig1.webp" class="img-fluid shadow" alt="Four-channel model grounded in flow theory">
               <figcaption>Figure 1: Four-channel model grounded in flow theory, illustrating the balance of anxiety and boredom.</figcaption>
             </div>
 
-            <h3 class="mt-5">Methodology & Results</h3>
+            <h2 class="h3 mt-5">Methodology &amp; Results</h2>
             <p>
-              We curated and annotated two massive datasets based on actual player interactions in <strong>Dota 2</strong>. We fine-tuned the <code>Twitter-RoBERTa-base</code> language model, which is exceptionally well-suited for informal, slang-heavy online communication. 
+              Two large datasets were curated and annotated based on actual player interactions in <strong>Dota 2</strong>. The <code>Twitter-RoBERTa-base</code> language model was fine-tuned on these datasets, as it is exceptionally well-suited for informal, slang-heavy online communication. 
             </p>
             <p>
-              Our novel algorithm triggers difficulty adjustments only when specific emotional combinations are detected (e.g., increasing difficulty when high hope and high boredom coincide). This reduces false positives and ensures accurate adjustments.
+              The proposed algorithm triggers difficulty adjustments only when specific emotional combinations are detected (e.g., increasing difficulty when high hope and high boredom coincide). This reduces false positives and ensures accurate adjustments.
             </p>
             <p>
-              <strong>The Results:</strong> The models achieved phenomenal accuracy rates of over <strong>97%</strong> in identifying hope/frustration and over <strong>98%</strong> for anxiety/boredom, with negligible inference latency (around 2.3 milliseconds per message). This proves that real-time, affect-driven DDA using text chat is not only highly accurate but also highly scalable for mass-market games.
+              <strong>The Results:</strong> The models achieved accuracy rates of over <strong>97%</strong> in identifying hope/frustration and over <strong>98%</strong> for anxiety/boredom, with negligible inference latency (around 2.3 milliseconds per message). This proves that real-time, affect-driven DDA using text chat is not only highly accurate but also highly scalable for mass-market games.
             </p>
 
             <div class="paper-figure">
-              <!-- Suggestion: Place Figure 2 (Algorithm Architecture) here -->
-              <img src="assets/img/news/dda-architecture-fig2.webp" class="img-fluid w-50 shadow" alt="Architecture of the proposed chat analysis approach">
-              <figcaption>Figure 2: The architecture of our proposed approach for dynamic difficulty adjustment.</figcaption>
+              <img src="assets/img/news/dda-architecture-fig2.webp" class="img-fluid shadow" alt="Architecture of the proposed chat analysis approach">
+              <figcaption>Figure 2: The architecture of the proposed approach for dynamic difficulty adjustment.</figcaption>
             </div>
 
-            <h3 class="mt-5">Read the Full Paper</h3>
+            <h2 class="h3 mt-5">Read the Full Paper</h2>
             <p>
-              If you are interested in the technical details, the algorithms, or the comprehensive dataset evaluations, you can access the full paper through Taylor & Francis at the link below:
+              If you are interested in the technical details, the algorithms, or the comprehensive dataset evaluations, you can access the full paper through Taylor &amp; Francis at the link below:
             </p>
-            <a href="https://doi.org/10.1080/10447318.2026.2628144" target="_blank" class="btn btn-primary mt-3"><i class="bi bi-journal-text"></i> Read the Article on IJHCI</a>
+            <a href="https://doi.org/10.1080/10447318.2026.2628144" target="_blank" rel="noopener" class="btn btn-primary mt-3"><i class="bi bi-journal-text"></i> Read the Article on IJHCI</a>
 
           </div>
         </div>
@@ -158,10 +329,21 @@
 
   </main>
 
-  <footer id="footer" class="footer position-relative light-background text-center py-4">
+  <footer id="footer" class="footer position-relative light-background">
     <div class="container">
-      <div class="copyright">
-        <span>Copyright</span> <strong class="px-1 sitename">MMRezapour</strong> <span>All Rights Reserved</span>
+      <h3 class="sitename">Dr. Mohammad Mahdi Rezapour</h3>
+      <p>Assistant Professor of Software Engineering, University of Isfahan — NLP, LLMs &amp; Video Game AI</p>
+      <div class="social-links d-flex justify-content-center">
+        <a href="https://scholar.google.com/citations?user=1r-O1xIAAAAJ&hl=en&oi=ao" title="Google Scholar" target="_blank" rel="noopener"><i class="bi bi-google"></i></a>
+        <a href="https://x.com/mm_rezapour" title="X (Twitter)" target="_blank" rel="noopener"><i class="bi bi-twitter-x"></i></a>
+        <a href="https://orcid.org/0000-0002-4233-2412" title="ORCID" target="_blank" rel="noopener"><i class="bi bi-journal-check"></i></a>
+        <a href="https://www.researchgate.net/profile/Mohammad-Mahdi-Rezapour" title="ResearchGate" target="_blank" rel="noopener"><i class="bi bi-mortarboard"></i></a>
+        <a href="https://medium.com/@mm-rezapour" title="Medium" target="_blank" rel="noopener"><i class="bi bi-medium"></i></a>
+      </div>
+      <div class="container">
+        <div class="copyright">
+          <span>Copyright</span> <strong class="px-1 sitename">Mohammad Mahdi Rezapour</strong> <span>All Rights Reserved</span>
+        </div>
       </div>
     </div>
   </footer>
@@ -173,6 +355,62 @@
   <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
   <script src="assets/vendor/aos/aos.js"></script>
   <script src="assets/js/main.js"></script>
+
+  <script>
+    (function() {
+      if (window.location.hostname === "localhost" || window.location.hostname === "127.0.0.1") return;
+
+      const startTracking = () => {
+        const visitData = {
+          page: window.location.pathname,
+          referrer: document.referrer || "Direct Visit",
+          screen: `${window.screen.width}x${window.screen.height}`,
+          language: navigator.language || "Unknown",
+          userAgent: navigator.userAgent,
+          timestamp: new Date().toISOString()
+        };
+
+        const primaryURL = 'https://api.mehdirezapour.ir/visits.json';
+        const fallbackURL = 'https://wedtnvcmretvjgcgmblp.supabase.co/rest/v1/visits';
+        const fallbackHeaders = {
+          'Content-Type': 'application/json',
+          'apikey': 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6IndlZHRudmNtcmV0dmpnY2dtYmxwIiwicm9sZSI6ImFub24iLCJpYXQiOjE3ODg3MjA5NjksImV4cCI6MjEwNDI5Njk2OX0.sf1PEWtHM-l8d_oaTA0zuKPqoMPQlRWCeM2FWmxXDh0',
+          'Authorization': 'Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6IndlZHRudmNtcmV0dmpnY2dtYmxwIiwicm9sZSI6ImFub24iLCJpYXQiOjE3ODg3MjA5NjksImV4cCI6MjEwNDI5Njk2OX0.sf1PEWtHM-l8d_oaTA0zuKPqoMPQlRWCeM2FWmxXDh0',
+          'Prefer': 'return=minimal'
+        };
+
+        const primaryController = new AbortController();
+        const primaryTimer = setTimeout(() => primaryController.abort(), 3500);
+
+        fetch(primaryURL, {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify(visitData),
+          signal: primaryController.signal,
+          keepalive: true
+        })
+        .then(res => {
+          clearTimeout(primaryTimer);
+          if (!res.ok) throw new Error("Status: " + res.status);
+        })
+        .catch(() => {
+          clearTimeout(primaryTimer);
+          fetch(fallbackURL, {
+            method: 'POST',
+            headers: fallbackHeaders,
+            body: JSON.stringify(visitData),
+            keepalive: true
+          }).catch(() => {});
+        });
+      };
+
+      if (document.readyState === 'complete' || document.readyState === 'interactive') {
+        setTimeout(startTracking, 500);
+      } else {
+        document.addEventListener('DOMContentLoaded', () => setTimeout(startTracking, 500));
+      }
+    })();
+  </script>
 
 </body>
 </html>
