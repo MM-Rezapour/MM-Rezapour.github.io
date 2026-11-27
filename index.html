@@ -1609,6 +1609,7 @@
     const heroBox = document.querySelector('#hero .hero-box');
     const heroInner = document.querySelector('#hero .hero-box-inner');
     let boxObserver = null;
+    window.__isHeroActive = !document.hidden;
 
     const updateHeroBoxHeight = () => {
       if (!heroBox || !heroInner || !window.__isHeroActive) return;
@@ -1621,7 +1622,7 @@
       boxObserver.observe(heroInner);
     }
 
-    // ۳. توقف و شروع یکپارچه کل پردازش‌های بنر و وایت‌باکس
+    // ۳. توقف و شروع یکپارچه پردازش‌های سنگین بنر و وایت‌باکس (بدون دستکاری Typed.js)
     if (!hero) return;
     let isHeroVisible = true;
 
@@ -1635,23 +1636,11 @@
           boxObserver.observe(heroInner);
           updateHeroBoxHeight();
         }
-        (window.__heroTypedInstances || []).forEach((inst) => {
-          if (inst.__pausedByHero && typeof inst.start === 'function') {
-            inst.start();
-            inst.__pausedByHero = false;
-          }
-        });
       } else {
         hero.classList.add('hero-paused');
         if (boxObserver) {
           boxObserver.disconnect();
         }
-        (window.__heroTypedInstances || []).forEach((inst) => {
-          if (!inst.__pausedByHero && typeof inst.stop === 'function') {
-            inst.stop();
-            inst.__pausedByHero = true;
-          }
-        });
       }
     };
 
@@ -1671,7 +1660,6 @@
     document.addEventListener('visibilitychange', syncBannerState);
   });
 </script>
-
 
 
 </body>
