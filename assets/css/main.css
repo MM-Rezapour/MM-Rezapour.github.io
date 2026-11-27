@@ -632,6 +632,10 @@ section,
   justify-content: flex-start;
 }
 
+#hero {
+  isolation: isolate;
+}
+
 @media (min-width: 1200px) {
   .hero {
     padding: 80px 0 80px 90px;
@@ -650,6 +654,7 @@ section,
   height: 100%;
   object-fit: cover;
   z-index: 1;
+  filter: contrast(1.08) saturate(1.05);
 }
 
 .hero:before {
@@ -658,6 +663,7 @@ section,
   position: absolute;
   inset: 0;
   z-index: 2;
+  display: none !important;
 }
 
 .hero .container,
@@ -750,6 +756,155 @@ section,
     font-size: 14px;
   }
 }
+
+
+
+
+
+
+
+
+
+
+/*--------------------------------------------------------------
+# Hero Daylight Flare & Cloud Light Sync
+--------------------------------------------------------------*/
+.hero-cloud-light {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+.hero-atmosphere {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  pointer-events: none;
+  overflow: hidden;
+  contain: layout style paint;
+}
+
+/* حفظ تناسب ابعاد فلیر در دسکتاپ و موبایل بدون کشیدگی */
+.flare-stage {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: max(108vw, 174vh);
+  aspect-ratio: 16 / 10;
+}
+
+#daylightFlareCanvas {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+/* لایه تیرگی ملایم نیمه پایینی (گندم‌زار و زمین) هنگام عبور ابر */
+.hero-cloud-light::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  mix-blend-mode: multiply;
+  background: linear-gradient(
+    to bottom,
+    transparent 26%,
+    rgba(28, 48, 75, 0.16) 50%,
+    rgba(24, 42, 68, 0.28) 76%,
+    rgba(20, 36, 60, 0.32) 100%
+  );
+  animation: groundCloudShade 22s ease-in-out infinite;
+}
+
+/* لایه روشنایی و گرمای آفتاب روی نیمه پایینی هنگام تابش */
+.hero-cloud-light::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  mix-blend-mode: soft-light;
+  background: linear-gradient(
+    to bottom,
+    transparent 30%,
+    rgba(255, 248, 200, 0.22) 54%,
+    rgba(255, 242, 175, 0.32) 80%,
+    rgba(255, 242, 175, 0.20) 100%
+  );
+  animation: groundSunGlow 22s ease-in-out infinite;
+}
+/* سینک شدن شدت فلیر ثابت با تیره و روشن شدن زمین */
+.hero-atmosphere {
+  animation: flareCloudSync 22s ease-in-out infinite;
+}
+
+/* اختصاص حافظه گرافیکی فقط زمانی که کاربر روی بنر است */
+.hero:not(.hero-paused) .hero-cloud-light::before,
+.hero:not(.hero-paused) .hero-cloud-light::after,
+.hero:not(.hero-paused) .hero-atmosphere {
+  will-change: opacity;
+}
+
+/* توقف کامل تمام انیمیشن‌های بنر و نشانگر تایپ در زمان دیده نشدن بنر */
+.hero.hero-paused .hero-cloud-light::before,
+.hero.hero-paused .hero-cloud-light::after,
+.hero.hero-paused .hero-atmosphere,
+.hero.hero-paused .typed-cursor {
+  animation-play-state: paused !important;
+}
+
+/* خاموش کردن پردازش شیشه مات و انیمیشن ارتفاع وایت‌باکس در خارج از کادر */
+.hero.hero-paused .hero-box {
+  backdrop-filter: none !important;
+  -webkit-backdrop-filter: none !important;
+  transition: none !important;
+}
+
+.hero.hero-paused .hero-cloud-light,
+.hero.hero-paused .hero-atmosphere {
+  visibility: hidden;
+}
+
+
+@keyframes groundCloudShade {
+  0%, 100% { opacity: 0.28; } /* حتی در روشن‌ترین لحظه هم کمی سایه متعادل باقی بماند */
+  24%      { opacity: 0.85; } /* ابر اول (تیرگی محسوس) */
+  46%      { opacity: 0.25; } /* آفتاب متعادل */
+  70%      { opacity: 1;    } /* ابر دوم (اوج تیرگی) */
+  88%      { opacity: 0.55; } /* بازگشت تدریجی از ابر */
+}
+
+@keyframes groundSunGlow {
+  0%, 100% { opacity: 0.70; }
+  24%      { opacity: 0.05; }
+  46%      { opacity: 0.75; }
+  70%      { opacity: 0;    }
+  88%      { opacity: 0.35; }
+}
+
+
+@keyframes flareCloudSync {
+  0%, 100% { opacity: 0.5; }    /* فلیر در اوج */
+  24%      { opacity: 0.22; } /* فلیر با ابر اول کم‌نور می‌شود */
+  46%      { opacity: 0.48; }    /* فلیر دوباره می‌درخشد */
+  70%      { opacity: 0.12; } /* فلیر با ابر دوم محوتر می‌شود */
+  88%      { opacity: 0.3; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero-cloud-light::before,
+  .hero-cloud-light::after,
+  .hero-atmosphere {
+    animation: none !important;
+  }
+}
+
+
+@media (prefers-reduced-motion: reduce) {
+  .hero-cloud-light::before { animation: none !important; opacity: 0.35; }
+  .hero-cloud-light::after  { animation: none !important; opacity: 0.60; }
+  .hero-atmosphere          { animation: none !important; opacity: 0.40; }
+}
+
 
 
 /*--------------------------------------------------------------
