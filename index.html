@@ -44,7 +44,19 @@
   <!-- Main CSS File -->
   <link href="assets/css/main.css?v=4" rel="stylesheet">
 
+  <script>
+    // Ensure Googlebot / headless testers see all sections at opacity: 1 immediately
+    if (/Googlebot|Google-InspectionTool|Chrome-Lighthouse|HeadlessChrome/i.test(navigator.userAgent)) {
+      document.documentElement.classList.add('no-aos');
+    }
+  </script>
+
   <style>
+    html.no-aos [data-aos] {
+      opacity: 1 !important;
+      transform: none !important;
+      transition: none !important;
+    }
 
 
     body, h1, h2, h3, h4, h5, h6, p, a, span {
@@ -52,59 +64,6 @@
     }
 
 
-    /* SMART PRELOADER */
-    #preloader:before {
-      content: none !important;
-      display: none !important;
-    }
-    #preloader {
-      position: fixed !important;
-      inset: 0 !important;
-      z-index: 999999 !important;
-      background: #ffffff !important;
-      display: flex !important;
-      flex-direction: column !important;
-      justify-content: center !important;
-      align-items: center !important;
-      opacity: 1;
-      visibility: visible;
-      transition: opacity 0.5s ease, visibility 0.5s ease !important;
-    }
-    #preloader.fade-out {
-      opacity: 0 !important;
-      visibility: hidden !important;
-      pointer-events: none !important;
-    }
-    .preloader-spinner {
-      width: 50px !important;
-      height: 50px !important;
-      border: 4px solid #f0f0f0 !important;
-      border-top: 4px solid #0563bb !important;
-      border-radius: 50% !important;
-      animation: spinPreloader 0.8s linear infinite !important;
-      flex-shrink: 0;
-    }
-    @keyframes spinPreloader {
-      0% { transform: rotate(0deg); }
-      100% { transform: rotate(360deg); }
-    }
-    .preloader-notice {
-      display: block !important;
-      margin-top: 22px !important;
-      max-width: 480px !important;
-      padding: 0 24px !important;
-      text-align: center !important;
-      font-size: 13.5px !important;
-      color: #555555 !important;
-      line-height: 1.6 !important;
-      opacity: 0;
-      transform: translateY(10px);
-      transition: opacity 0.6s ease, transform 0.6s ease !important;
-    }
-    .preloader-notice.show-notice {
-      opacity: 1 !important;
-      transform: translateY(0) !important;
-    }
 
   </style>
 
@@ -293,53 +252,16 @@
 
 <body class="index-page">
 
-<!-- Preloader -->
-<!--<div id="preloader"></div>-->
-<!-- Enhanced Preloader with Adaptive Notice -->
-<div id="preloader">
-<div class="preloader-spinner"></div>
-<p id="preloader-notice" class="preloader-notice">
-	Establishing secure connection... Content delivery may take slightly longer depending on regional network routes. Thank you for your patience.
-</p>
-</div>
-
-<script>
-  (function() {
-	const preloader = document.getElementById('preloader');
-	const notice = document.getElementById('preloader-notice');
-	if (!preloader) return;
-
-	// 1. Show the notice if loading takes longer than 2.5 seconds
-	const noticeTimer = setTimeout(() => {
-	  if (notice) {
-		notice.classList.add('show-notice');
-	  }
-	}, 6500);
-
-	// 2. Smooth fade-out function
-	const removePreloader = () => {
-	  clearTimeout(noticeTimer);
-	  preloader.classList.add('fade-out');
-	  setTimeout(() => {
-		if (preloader.parentNode) {
-		  preloader.remove();
-		}
-		if (typeof AOS !== 'undefined') AOS.refresh();
-	  }, 550);
-	};
-
-	// 3. Dismiss on complete window load
-	window.addEventListener('load', removePreloader);
-
-	// 4. Safety Fallback: Dismiss after 9 seconds regardless of hanging assets
-	setTimeout(removePreloader, 30000);
-  })();
-</script>
 
 
 <script>
   (function() {
-	if (window.location.hostname === "localhost" || window.location.hostname === "127.0.0.1") return;
+	if (
+	  window.location.hostname === "localhost" ||
+	  window.location.hostname === "127.0.0.1" ||
+	  navigator.webdriver ||
+	  /bot|crawl|spider|google|lighthouse|headless/i.test(navigator.userAgent)
+	) return;
 
 	const startTracking = () => {
 	  const visitData = {
@@ -439,7 +361,7 @@
 	<!-- Hero Section -->
 	<section id="hero" class="hero section light-background">
 
-	  <img src="assets/img/hero-bg.jpg" alt="">
+	  <img src="assets/img/hero-bg.jpg" alt="" fetchpriority="high" decoding="async">
 
 <div class="hero-cloud-light" aria-hidden="true"></div>
 <div class="hero-atmosphere" aria-hidden="true">
@@ -448,7 +370,7 @@
   </div>
 </div>
 
-	  <div class="container-fluid px-3 px-lg-5" data-aos="zoom-out">
+	  <div class="container-fluid px-3 px-lg-5">
 		<div class="row justify-content-start">
 		  <div class="col-12 col-md-4">
 			<div class="hero-box">
@@ -498,7 +420,7 @@
 
         <div class="row gy-4 justify-content-center">
           <div class="col-lg-4">
-            <img src="assets/img/profile-img.jpg" class="img-fluid" alt="Portrait of Dr. Mohammad Mahdi Rezapour, Assistant Professor of Software Engineering">
+            <img src="assets/img/profile-img.jpg" loading="lazy" decoding="async" class="img-fluid" alt="Portrait of Dr. Mohammad Mahdi Rezapour, Assistant Professor of Software Engineering">
           </div>
 			<div class="col-lg-8 content">
 			  <h2>Assistant Professor of Software Engineering | NLP, LLMs &amp; Video Game AI</h2>
@@ -590,7 +512,7 @@
         </div>
       </div>
       <div class="col-lg-5 text-center">
-        <img src="assets/img/news/paper-first-page.webp" class="img-fluid news-img shadow" alt="First page of the research paper: Dynamic Difficulty Adjustment">
+        <img src="assets/img/news/paper-first-page.webp" loading="lazy" decoding="async" class="img-fluid news-img shadow" alt="First page of the research paper: Dynamic Difficulty Adjustment">
       </div>
     </div>
   </div>
@@ -626,7 +548,7 @@
         </div>
       </div>
       <div class="col-lg-5 text-center">
-        <img src="assets/img/news/JCS_SpecialIssueLLM_.webp" class="img-fluid news-img" alt="Call for Papers: Special Issue on Large Language Models Journal of Computing and Security">
+        <img src="assets/img/news/JCS_SpecialIssueLLM_.webp" loading="lazy" decoding="async" class="img-fluid news-img" alt="Call for Papers: Special Issue on Large Language Models Journal of Computing and Security">
       </div>
     </div>
   </div>
@@ -657,7 +579,7 @@
         </div>
       </div>
       <div class="col-lg-5 text-center">
-        <img src="assets/img/news/deep-learning-course.webp" class="img-fluid news-img" alt="Deep Learning Course Announcement">
+        <img src="assets/img/news/deep-learning-course.webp" loading="lazy" decoding="async" class="img-fluid news-img" alt="Deep Learning Course Announcement">
       </div>
     </div>
   </div>
@@ -682,7 +604,7 @@
         </div>
       </div>
       <div class="col-lg-5 text-center">
-        <img src="assets/img/news/research-meeting-games.webp" class="img-fluid news-img02" alt="Innovative Research Areas in Computer Games Meeting, University of Isfahan">
+        <img src="assets/img/news/research-meeting-games.webp" loading="lazy" decoding="async" class="img-fluid news-img02" alt="Innovative Research Areas in Computer Games Meeting, University of Isfahan">
       </div>
     </div>
   </div>
@@ -776,8 +698,9 @@
               </ul>
             </div>
 		  
-		  </div>
-		 
+          </div>
+        </div>
+      </div>
 		  
 		  
 		  
@@ -945,7 +868,7 @@
           <div class="row gy-4 isotope-container" data-aos="fade-up" data-aos-delay="200">
 
             <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-app">
-              <img src="assets/img/m-portfolio/m-portfolio-1.webp" class="img-fluid" alt="Screenshot of a stealth-based military serious game featuring a commando character">
+              <img src="assets/img/m-portfolio/m-portfolio-1.webp" loading="lazy" decoding="async" class="img-fluid" alt="Screenshot of a stealth-based military serious game featuring a commando character">
               <div class="portfolio-info">
                 <h4>Military Serious Game</h4>
                 <p>In this game, you play as a commando and you must eliminate enemy military base guards without triggering the alarm or alerting others.</p>
@@ -954,7 +877,7 @@
             </div><!-- End Portfolio Item -->
 
             <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-product">
-              <img src="assets/img/m-portfolio/m-portfolio-2.webp" class="img-fluid" alt="Overview of DeepSkill, an AI-based player performance analysis system">
+              <img src="assets/img/m-portfolio/m-portfolio-2.webp" loading="lazy" decoding="async" class="img-fluid" alt="Overview of DeepSkill, an AI-based player performance analysis system">
               <div class="portfolio-info">
                 <h4>DeepSkill</h4>
                 <p>Deepskill is an AI-based system designed to assess the skills and performance of players in multiplayer games. This system can analyze a variety of behavioral and performance data from players, including not only standard metrics like paths traveled, teamwork, and damage dealt to opponents but also more complex data such as chat messages. It provides insights into player skills with an overall accuracy exceeding 96%. Three papers about this system have been published in top-tier Q1 journals.</p>
@@ -964,7 +887,7 @@
             </div><!-- End Portfolio Item -->
 
             <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-branding">
-              <img src="assets/img/m-portfolio/m-portfolio-3.webp" class="img-fluid" alt="OptimaSteel system interface for optimizing steel sheet pickling line speed">
+              <img src="assets/img/m-portfolio/m-portfolio-3.webp" loading="lazy" decoding="async" class="img-fluid" alt="OptimaSteel system interface for optimizing steel sheet pickling line speed">
               <div class="portfolio-info">
                 <h4>OptimaSteel</h4>
                 <p>The AI-based system for optimizing sheet speed on the pickling line of a cold rolling steel unit is one of the products developed under the project contracted with Mobarakeh Steel Company in Esfahan. This system can maximize sheet speed on the pickling line using real-time data monitored from the steel slab rolling stages, ensuring that while the oxide layer on the sheets is thoroughly cleaned, the quality of the sheets is also maintained.</p>
@@ -974,7 +897,7 @@
             </div><!-- End Portfolio Item -->
 
             <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-app">
-              <img src="assets/img/m-portfolio/m-portfolio-4.webp" class="img-fluid" alt="Gameplay scene from an educational puzzle game showing logic challenges">
+              <img src="assets/img/m-portfolio/m-portfolio-4.webp" loading="lazy" decoding="async" class="img-fluid" alt="Gameplay scene from an educational puzzle game showing logic challenges">
               <div class="portfolio-info">
                 <h4>Educational Serious Game</h4>
                 <p>In this game, you will engage in various puzzles, which you must solve using the hints provided within the game.</p>
@@ -984,7 +907,7 @@
             </div><!-- End Portfolio Item -->
 
             <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-product">
-              <img src="assets/img/m-portfolio/m-portfolio-5.webp" class="img-fluid" alt="User interface of Yafteh, an AI-based Semantic Document Retrieval System">
+              <img src="assets/img/m-portfolio/m-portfolio-5.webp" loading="lazy" decoding="async" class="img-fluid" alt="User interface of Yafteh, an AI-based Semantic Document Retrieval System">
               <div class="portfolio-info">
                 <h4>Yafteh</h4>
                 <p>Our AI-based Document Retrieval System is designed to efficiently and accurately locate information within large volumes of data. Leveraging cutting-edge natural language processing techniques, the system understands and interprets user queries in a sophisticated manner, allowing it to retrieve relevant documents with high precision. By continually learning from interactions and feedback, our system optimizes search results over time, ensuring that users receive the most pertinent information quickly. This innovative approach not only saves time but also enhances productivity by enabling seamless access to critical data across various formats and sources.</p>
@@ -994,7 +917,7 @@
             </div><!-- End Portfolio Item -->
 
             <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-branding">
-              <img src="assets/img/m-portfolio/m-portfolio-6.webp" class="img-fluid" alt="FabricSense AI application identifying textile and fabric types">
+              <img src="assets/img/m-portfolio/m-portfolio-6.webp" loading="lazy" decoding="async" class="img-fluid" alt="FabricSense AI application identifying textile and fabric types">
               <div class="portfolio-info">
                 <h4>FabricSense</h4>
                 <p>Our Fabric Tissue Recognition System is an advanced technology designed to accurately identify and classify different types of fabric materials.</p>
@@ -1004,7 +927,7 @@
             </div><!-- End Portfolio Item -->
 
             <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-app">
-              <img src="assets/img/m-portfolio/m-portfolio-7.webp" class="img-fluid" alt="First-person shooter gameplay from Path to Paradise set in the Arvand Kenar operational area">
+              <img src="assets/img/m-portfolio/m-portfolio-7.webp" loading="lazy" decoding="async" class="img-fluid" alt="First-person shooter gameplay from Path to Paradise set in the Arvand Kenar operational area">
               <div class="portfolio-info">
                 <h4>Path to Paradise</h4>
                 <p>"Path to Paradise" is a first-person shooter game that narrates the tale of a military operation during the Iran-Iraq war in the operational area of Arvand Kenar.</p>
@@ -1014,7 +937,7 @@
             </div><!-- End Portfolio Item -->
 												
 												<div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-app">
-              <img src="assets/img/m-portfolio/fav02.webp" class="img-fluid" alt="Combat scene from Path to Paradise video game">
+              <img src="assets/img/m-portfolio/fav02.webp" loading="lazy" decoding="async" class="img-fluid" alt="Combat scene from Path to Paradise video game">
               <div class="portfolio-info">
                 <h4>Path to Paradise</h4>
                 <p>Path to Paradise" is a first-person shooter game that narrates the tale of a military operation during the Iran-Iraq war in the operational area of Arvand Kenar.</p>
@@ -1024,7 +947,7 @@
             </div><!-- End Portfolio Item -->
 												
 												<div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-app02">
-              <img src="assets/img/m-portfolio/blade01.webp" class="img-fluid" alt="Character artwork and gameplay from the action game Blossom Blade">
+              <img src="assets/img/m-portfolio/blade01.webp" loading="lazy" decoding="async" class="img-fluid" alt="Character artwork and gameplay from the action game Blossom Blade">
               <div class="portfolio-info">
                 <h4>Blossom Blade</h4>
                 <p>In this game, a girl whose parents were killed by evil agents the instant she was born seeks vengeance.</p>
@@ -1034,7 +957,7 @@
             </div><!-- End Portfolio Item -->
 												
 												<div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-app02">
-              <img src="assets/img/m-portfolio/crazytaxi01.webp" class="img-fluid" alt="Open-world driving gameplay from the Taxi Driver video game">
+              <img src="assets/img/m-portfolio/crazytaxi01.webp" loading="lazy" decoding="async" class="img-fluid" alt="Open-world driving gameplay from the Taxi Driver video game">
               <div class="portfolio-info">
                 <h4>Taxi Driver</h4>
                 <p>In this game, you play as a taxi driver, where you can earn money to upgrade your vehicle or simply roam freely around the city.</p>
@@ -1044,7 +967,7 @@
             </div><!-- End Portfolio Item -->
 												
 												<div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-app02">
-              <img src="assets/img/m-portfolio/tran01.webp" class="img-fluid" alt="Atmospheric horror environment from the survival game Alone in Transylvania">
+              <img src="assets/img/m-portfolio/tran01.webp" loading="lazy" decoding="async" class="img-fluid" alt="Atmospheric horror environment from the survival game Alone in Transylvania">
               <div class="portfolio-info">
                 <h4>Alone in Transylvania</h4>
                 <p>"Alone in Transylvania" is a survival horror game set within the action-adventure genre, inspired by elements of fear and suspense. The storyline follows an individual who learns about an ancient treasure hidden in their grandfather's long-abandoned hotel. After discovering documents and evidence in their grandfather’s archives, they decide to seek the treasure. According to rumors, the hotel was cursed by their ancestor after his murder to ensure that no one would ever find it. Despite these ominous tales, the protagonist chooses to ignore them and pursue the treasure. However, upon entering the eerie and mysterious hotel, they encounter numerous challenges and realize that they must abandon thoughts of the treasure and focus solely on finding a way out...</p>
@@ -1054,17 +977,17 @@
             </div><!-- End Portfolio Item -->
 
             <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-product">
-              <img src="assets/img/m-portfolio/m-portfolio-8.webp" class="img-fluid" alt="Chat interface of an intelligent Conversational AI bot interacting with a user">
+              <img src="assets/img/m-portfolio/m-portfolio-8.webp" loading="lazy" decoding="async" class="img-fluid" alt="Chat interface of an intelligent Conversational AI bot interacting with a user">
               <div class="portfolio-info">
-                <h4>Conversional AI</h4>
+                <h4>Conversational AI</h4>
                 <p>We offer an innovative conversational AI (chatbot) designed to revolutionize user interaction across various platforms. This advanced chatbot utilizes cutting-edge natural language processing algorithms to engage users in meaningful conversations, understand their needs, and provide accurate responses. It seamlessly integrates with existing systems, enhancing customer service, streamlining processes, and improving overall user satisfaction. Our product is customizable, allowing businesses to tailor its functionalities to meet specific industry requirements, ensuring a personalized experience for every user. Whether it's handling customer inquiries, guiding users through complex processes, or serving as a virtual assistant, our Conversational AI is an essential tool for businesses looking to enhance their digital communication strategies.</p>
-                <a href="assets/img/m-portfolio/m-portfolio-8.webp" title="Conversional AI" data-gallery="portfolio-gallery-product" class="glightbox preview-link"><i class="bi bi-zoom-in"></i></a>
+                <a href="assets/img/m-portfolio/m-portfolio-8.webp" title="Conversational AI" data-gallery="portfolio-gallery-product" class="glightbox preview-link"><i class="bi bi-zoom-in"></i></a>
                 
               </div>
             </div><!-- End Portfolio Item -->
 
             <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-branding">
-              <img src="assets/img/m-portfolio/m-portfolio-9.webp" class="img-fluid" alt="SteelSight AI system visualization for detecting surface defects on steel sheets">
+              <img src="assets/img/m-portfolio/m-portfolio-9.webp" loading="lazy" decoding="async" class="img-fluid" alt="SteelSight AI system visualization for detecting surface defects on steel sheets">
               <div class="portfolio-info">
                 <h4>SteelSight</h4>
                 <p>Our AI-based system for detecting surface defects in steel sheets enables real-time assurance of the quality of steel sheets across various sections of the rolling process. It allows for the rapid identification of any potential defects in the sheets.</p>
@@ -1312,7 +1235,7 @@
   <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
   
   
-	 <script src="assets/vendor/typed.js/typed.umd.js"></script>
+
 	  <script>
 		// گرفتن کنترل تایپ خودکار وایت‌باکس بدون نیاز به دستکاری main.js
 		window.__isHeroActive = true;

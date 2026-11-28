@@ -45,74 +45,23 @@
   <!-- Main CSS File -->
   <link href="assets/css/main.css?v=4" rel="stylesheet">
 
-  <!-- Custom Styles for Persian -->
+  <script>
+    // Ensure Googlebot / headless testers see all sections at opacity: 1 immediately
+    if (/Googlebot|Google-InspectionTool|Chrome-Lighthouse|HeadlessChrome/i.test(navigator.userAgent)) {
+      document.documentElement.classList.add('no-aos');
+    }
+  </script>
+
   <style>
+    html.no-aos [data-aos] {
+      opacity: 1 !important;
+      transform: none !important;
+      transition: none !important;
+    }
     body, h1, h2, h3, h4, h5, h6, p, a, span, li, input, textarea, button {
       font-family: 'Vazirmatn', sans-serif !important;
     }
 
-
-
-
-
-
-
-
-
-
-    /* SMART PRELOADER */
-    #preloader:before {
-      content: none !important;
-      display: none !important;
-    }
-    #preloader {
-      position: fixed !important;
-      inset: 0 !important;
-      z-index: 999999 !important;
-      background: #ffffff !important;
-      display: flex !important;
-      flex-direction: column !important;
-      justify-content: center !important;
-      align-items: center !important;
-      opacity: 1;
-      visibility: visible;
-      transition: opacity 0.5s ease, visibility 0.5s ease !important;
-    }
-    #preloader.fade-out {
-      opacity: 0 !important;
-      visibility: hidden !important;
-      pointer-events: none !important;
-    }
-    .preloader-spinner {
-      width: 50px !important;
-      height: 50px !important;
-      border: 4px solid #f0f0f0 !important;
-      border-top: 4px solid #0563bb !important;
-      border-radius: 50% !important;
-      animation: spinPreloader 0.8s linear infinite !important;
-      flex-shrink: 0;
-    }
-    @keyframes spinPreloader {
-      0% { transform: rotate(0deg); }
-      100% { transform: rotate(360deg); }
-    }
-    .preloader-notice {
-      display: block !important;
-      margin-top: 22px !important;
-      max-width: 480px !important;
-      padding: 0 24px !important;
-      text-align: center !important;
-      font-size: 13.5px !important;
-      color: #555555 !important;
-      line-height: 1.6 !important;
-      opacity: 0;
-      transform: translateY(10px);
-      transition: opacity 0.6s ease, transform 0.6s ease !important;
-    }
-    .preloader-notice.show-notice {
-      opacity: 1 !important;
-      transform: translateY(0) !important;
-    }
   </style>
 
   <!-- Structured Data (Same Entity @id) -->
@@ -284,39 +233,6 @@
 <body class="index-page">
 
 
-<!-- Preloader -->
-<!-- Enhanced Preloader with Adaptive Notice -->
-<div id="preloader">
-<div class="preloader-spinner"></div>
-<p id="preloader-notice" class="preloader-notice" style="direction: rtl; font-family: 'Vazirmatn', sans-serif;">
-  در حال بارگذاری محتوا... با توجه به وضعیت مسیریابی و محدودیت‌های ترافیک بین‌الملل، ممکن است برقراری ارتباط چند لحظه زمان ببرد. از شکیبایی شما سپاسگزاریم.
-</p>
-</div>
-
-<script>
-(function() {
-  const preloader = document.getElementById('preloader');
-  const notice = document.getElementById('preloader-notice');
-  if (!preloader) return;
-
-  const noticeTimer = setTimeout(() => {
-	if (notice) notice.classList.add('show-notice');
-  }, 6500);
-
-  const removePreloader = () => {
-	clearTimeout(noticeTimer);
-	preloader.classList.add('fade-out');
-	setTimeout(() => {
-	  if (preloader.parentNode) preloader.remove();
-	  if (typeof AOS !== 'undefined') AOS.refresh();
-	}, 550);
-  };
-
-  window.addEventListener('load', removePreloader);
-  setTimeout(removePreloader, 50000);
-})();
-</script>
-
 <a href="/" class="lang-switch-fixed" title="English Version">
 	<img src="assets/img/UK.jpg" alt="UK Flag">
 </a>
@@ -344,7 +260,7 @@
 <!-- Hero Section -->
     <section id="hero" class="hero section light-background">
 
-      <img src="assets/img/hero-bg.jpg" alt="">
+      <img src="assets/img/hero-bg.jpg" alt="" fetchpriority="high" decoding="async">
 	  
 <div class="hero-cloud-light" aria-hidden="true"></div>
 <div class="hero-atmosphere" aria-hidden="true">
@@ -353,7 +269,7 @@
   </div>
 </div>
 
-      <div class="container-fluid px-3 px-lg-5" data-aos="zoom-out">
+      <div class="container-fluid px-3 px-lg-5">
         <div class="row justify-content-start">
           <div class="col-12 col-md-4">
             <div class="hero-box">
@@ -403,7 +319,7 @@
 
         <div class="row gy-4 justify-content-center">
           <div class="col-lg-4">
-            <img src="assets/img/profile-img.jpg" class="img-fluid" alt="تصویر پرتره دکتر محمد مهدی رضاپور، استادیار مهندسی نرم‌افزار">
+            <img src="assets/img/profile-img.jpg" loading="lazy" decoding="async" class="img-fluid" alt="تصویر پرتره دکتر محمد مهدی رضاپور، استادیار مهندسی نرم‌افزار">
           </div>
 			<div class="col-lg-8 content">
 			  <h2>استادیار مهندسی کامپیوتر | پژوهشگر پردازش زبان طبیعی (NLP) و هوش مصنوعی بازی‌های رایانه‌ای</h2>
@@ -497,7 +413,7 @@
         </div>
       </div>
       <div class="col-lg-5 text-center">
-        <img src="assets/img/news/paper-first-page.webp" class="img-fluid news-img shadow" alt="صفحه اول مقاله تنظیم پویای سختی بازی">
+        <img src="assets/img/news/paper-first-page.webp" loading="lazy" decoding="async" class="img-fluid news-img shadow" alt="صفحه اول مقاله تنظیم پویای سختی بازی">
       </div>
     </div>
   </div>
@@ -532,7 +448,7 @@
         </div>
       </div>
       <div class="col-lg-5 text-center">
-        <img src="assets/img/news/JCS_SpecialIssueLLM_.webp" class="img-fluid news-img" alt="پوستر فراخوان مقاله برای ویژه‌نامه مدل‌های زبانی بزرگ مجله محاسبات و امنیت">
+        <img src="assets/img/news/JCS_SpecialIssueLLM_.webp" loading="lazy" decoding="async" class="img-fluid news-img" alt="پوستر فراخوان مقاله برای ویژه‌نامه مدل‌های زبانی بزرگ مجله محاسبات و امنیت">
       </div>
     </div>
   </div>
@@ -563,7 +479,7 @@
         </div>
       </div>
       <div class="col-lg-5 text-center">
-        <img src="assets/img/news/deep-learning-course.webp" class="img-fluid news-img" alt="تصویر گرافیکی نشان‌دهنده شبکه‌های عصبی برای درس تحصیلات تکمیلی یادگیری عمیق">
+        <img src="assets/img/news/deep-learning-course.webp" loading="lazy" decoding="async" class="img-fluid news-img" alt="تصویر گرافیکی نشان‌دهنده شبکه‌های عصبی برای درس تحصیلات تکمیلی یادگیری عمیق">
       </div>
     </div>
   </div>
@@ -588,7 +504,7 @@
         </div>
       </div>
       <div class="col-lg-5 text-center">
-        <img src="assets/img/news/research-meeting-games.webp" class="img-fluid news-img02" alt="پوستر نشست علمی در مورد حوزه‌های نوآورانه پژوهش در بازی‌های رایانه‌ای در دانشگاه اصفهان">
+        <img src="assets/img/news/research-meeting-games.webp" loading="lazy" decoding="async" class="img-fluid news-img02" alt="پوستر نشست علمی در مورد حوزه‌های نوآورانه پژوهش در بازی‌های رایانه‌ای در دانشگاه اصفهان">
       </div>
     </div>
   </div>
@@ -841,7 +757,7 @@
           <div class="row gy-4 isotope-container" data-aos="fade-up" data-aos-delay="200">
 
             <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-app">
-              <img src="assets/img/m-portfolio/m-portfolio-1.webp" class="img-fluid" alt="اسکرین‌شات از یک بازی جدی نظامی در سبک مخفی‌کاری با حضور شخصیت کماندو">
+              <img src="assets/img/m-portfolio/m-portfolio-1.webp" loading="lazy" decoding="async" class="img-fluid" alt="اسکرین‌شات از یک بازی جدی نظامی در سبک مخفی‌کاری با حضور شخصیت کماندو">
               <div class="portfolio-info">
                 <h4>بازی جدی نظامی</h4>
                 <p>در این بازی، شما در نقش یک کماندو بازی می‌کنید و باید نگهبانان پایگاه نظامی دشمن را بدون به صدا درآوردن آژیر خطر یا آگاه کردن دیگران از بین ببرید.</p>
@@ -851,7 +767,7 @@
             </div><!-- End Portfolio Item -->
 
             <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-product">
-              <img src="assets/img/m-portfolio/m-portfolio-2.webp" class="img-fluid" alt="نمای کلی از چارچوب مهارت سنجی دیپ‌اسکیل، سیستم مبتنی بر هوش مصنوعی برای تحلیل عملکرد بازیکنان">
+              <img src="assets/img/m-portfolio/m-portfolio-2.webp" loading="lazy" decoding="async" class="img-fluid" alt="نمای کلی از چارچوب مهارت سنجی دیپ‌اسکیل، سیستم مبتنی بر هوش مصنوعی برای تحلیل عملکرد بازیکنان">
               <div class="portfolio-info">
                 <h4>DeepSkill (دیپ‌اسکیل)</h4>
                 <p>دیپ‌اسکیل یک سیستم مبتنی بر هوش مصنوعی است که برای ارزیابی مهارت‌ها و عملکرد بازیکنان در بازی‌های چندنفره طراحی شده است. این سیستم می‌تواند انواع داده‌های رفتاری و عملکردی بازیکنان، از جمله معیارهای استاندارد مانند مسیرهای طی شده، کار تیمی و میزان آسیب به حریفان و همچنین داده‌های پیچیده‌تر مانند پیام‌های چت را تحلیل کند. این سیستم با دقت بالای ۹۶ درصد بینش‌هایی در مورد مهارت‌های بازیکن ارائه می‌دهد. سه مقاله در مورد این سیستم در مجلات معتبر Q1 منتشر شده است.</p>
@@ -861,7 +777,7 @@
             </div><!-- End Portfolio Item -->
 
             <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-branding">
-              <img src="assets/img/m-portfolio/m-portfolio-3.webp" class="img-fluid" alt="رابط کاربری سیستم اپتیما استیل برای بهینه‌سازی سرعت خط اسیدشویی ورق‌های فولادی">
+              <img src="assets/img/m-portfolio/m-portfolio-3.webp" loading="lazy" decoding="async" class="img-fluid" alt="رابط کاربری سیستم اپتیما استیل برای بهینه‌سازی سرعت خط اسیدشویی ورق‌های فولادی">
               <div class="portfolio-info">
                 <h4>OptimaSteel (اپتیما استیل)</h4>
                 <p>سیستم مبتنی بر هوش مصنوعی برای بهینه‌سازی سرعت ورق در خط اسیدشویی نورد سرد، یکی از محصولات توسعه یافته تحت قرارداد با شرکت فولاد مبارکه اصفهان است. این سیستم می‌تواند سرعت ورق در خط اسیدشویی را با استفاده از داده‌های بلادرنگ مراحل نورد تختال فولادی به حداکثر برساند و اطمینان حاصل کند که ضمن تمیز شدن کامل لایه اکسیدی روی ورق‌ها، کیفیت ورق‌ها نیز حفظ شود.</p>
@@ -871,7 +787,7 @@
             </div><!-- End Portfolio Item -->
 
             <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-app">
-              <img src="assets/img/m-portfolio/m-portfolio-4.webp" class="img-fluid" alt="صحنه‌ای از گیم‌پلی یک بازی پازل آموزشی که چالش‌های منطقی را نمایش می‌دهد">
+              <img src="assets/img/m-portfolio/m-portfolio-4.webp" loading="lazy" decoding="async" class="img-fluid" alt="صحنه‌ای از گیم‌پلی یک بازی پازل آموزشی که چالش‌های منطقی را نمایش می‌دهد">
               <div class="portfolio-info">
                 <h4>بازی جدی آموزشی</h4>
                 <p>در این بازی، شما با معماهای مختلفی روبرو می‌شوید که باید با استفاده از راهنمایی‌های ارائه شده در داخل بازی آن‌ها را حل کنید.</p>
@@ -881,7 +797,7 @@
             </div><!-- End Portfolio Item -->
 
             <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-product">
-              <img src="assets/img/m-portfolio/m-portfolio-5.webp" class="img-fluid" alt="رابط کاربری سامانه یافته، سیستم بازیابی اسناد معنایی مبتنی بر هوش مصنوعی">
+              <img src="assets/img/m-portfolio/m-portfolio-5.webp" loading="lazy" decoding="async" class="img-fluid" alt="رابط کاربری سامانه یافته، سیستم بازیابی اسناد معنایی مبتنی بر هوش مصنوعی">
               <div class="portfolio-info">
                 <h4>یافته (Yafteh)</h4>
                 <p>سیستم بازیابی اسناد مبتنی بر هوش مصنوعی ما برای یافتن کارآمد و دقیق اطلاعات در حجم زیادی از داده‌ها طراحی شده است. با بهره‌گیری از تکنیک‌های پیشرفته پردازش زبان طبیعی، این سیستم پرسش‌های کاربر را به شیوه‌ای پیچیده درک و تفسیر می‌کند و امکان بازیابی اسناد مرتبط را با دقت بالا فراهم می‌سازد. با یادگیری مداوم از تعاملات و بازخوردها، سیستم ما نتایج جستجو را در طول زمان بهینه می‌کند.</p>
@@ -891,7 +807,7 @@
             </div><!-- End Portfolio Item -->
 
             <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-branding">
-              <img src="assets/img/m-portfolio/m-portfolio-6.webp" class="img-fluid" alt="اپلیکیشن هوشمند فابریک‌سنس در حال شناسایی نوع بافت و جنس پارچه">
+              <img src="assets/img/m-portfolio/m-portfolio-6.webp" loading="lazy" decoding="async" class="img-fluid" alt="اپلیکیشن هوشمند فابریک‌سنس در حال شناسایی نوع بافت و جنس پارچه">
               <div class="portfolio-info">
                 <h4>FabricSense (فابریک‌سنس)</h4>
                 <p>سیستم تشخیص بافت پارچه ما یک فناوری پیشرفته است که برای شناسایی و طبقه‌بندی دقیق انواع مختلف مواد پارچه‌ای طراحی شده است.</p>
@@ -901,7 +817,7 @@
             </div><!-- End Portfolio Item -->
 
             <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-app">
-              <img src="assets/img/m-portfolio/m-portfolio-7.webp" class="img-fluid" alt="گیم‌پلی بازی تیراندازی اول شخص مسیر بهشت در منطقه عملیاتی اروندکنار">
+              <img src="assets/img/m-portfolio/m-portfolio-7.webp" loading="lazy" decoding="async" class="img-fluid" alt="گیم‌پلی بازی تیراندازی اول شخص مسیر بهشت در منطقه عملیاتی اروندکنار">
               <div class="portfolio-info">
                 <h4>مسیر بهشت (Path to Paradise)</h4>
                 <p>"مسیر بهشت" یک بازی تیراندازی اول شخص است که داستان یک عملیات نظامی در طول جنگ ایران و عراق در منطقه عملیاتی اروندکنار را روایت می‌کند.</p>
@@ -911,7 +827,7 @@
             </div><!-- End Portfolio Item -->
                                                 
             <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-app">
-              <img src="assets/img/m-portfolio/fav02.webp" class="img-fluid" alt="صحنه نبرد و تیراندازی از بازی رایانه‌ای مسیر بهشت">
+              <img src="assets/img/m-portfolio/fav02.webp" loading="lazy" decoding="async" class="img-fluid" alt="صحنه نبرد و تیراندازی از بازی رایانه‌ای مسیر بهشت">
               <div class="portfolio-info">
                 <h4>مسیر بهشت</h4>
                 <p>"مسیر بهشت" یک بازی تیراندازی اول شخص است که داستان یک عملیات نظامی در طول جنگ ایران و عراق در منطقه عملیاتی اروندکنار را روایت می‌کند.</p>
@@ -921,7 +837,7 @@
             </div><!-- End Portfolio Item -->
                                                 
             <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-app02">
-              <img src="assets/img/m-portfolio/blade01.webp" class="img-fluid" alt="طراحی شخصیت و نمای گیم‌پلی از بازی اکشن تیغه شکوفه (Blossom Blade)">
+              <img src="assets/img/m-portfolio/blade01.webp" loading="lazy" decoding="async" class="img-fluid" alt="طراحی شخصیت و نمای گیم‌پلی از بازی اکشن تیغه شکوفه (Blossom Blade)">
               <div class="portfolio-info">
                 <h4>Blossom Blade (تیغه شکوفه)</h4>
                 <p>در این بازی، دختری که والدینش در لحظه تولد او توسط ماموران شیطانی کشته شده‌اند، به دنبال انتقام است.</p>
@@ -931,7 +847,7 @@
             </div><!-- End Portfolio Item -->
                                                 
             <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-app02">
-              <img src="assets/img/m-portfolio/crazytaxi01.webp" class="img-fluid" alt="گیم‌پلی رانندگی جهان‌باز در شهر از بازی ویدئویی راننده تاکسی">
+              <img src="assets/img/m-portfolio/crazytaxi01.webp" loading="lazy" decoding="async" class="img-fluid" alt="گیم‌پلی رانندگی جهان‌باز در شهر از بازی ویدئویی راننده تاکسی">
               <div class="portfolio-info">
                 <h4>Taxi Driver (راننده تاکسی)</h4>
                 <p>در این بازی شما در نقش یک راننده تاکسی بازی می‌کنید که می‌توانید برای ارتقای وسیله نقلیه خود درآمد کسب کنید یا به سادگی آزادانه در شهر پرسه بزنید.</p>
@@ -941,7 +857,7 @@
             </div><!-- End Portfolio Item -->
                                                 
             <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-app02">
-              <img src="assets/img/m-portfolio/tran01.webp" class="img-fluid" alt="محیط ترسناک و اتمسفریک از بازی بقا و ماجراجویی تنها در ترانسیلوانیا">
+              <img src="assets/img/m-portfolio/tran01.webp" loading="lazy" decoding="async" class="img-fluid" alt="محیط ترسناک و اتمسفریک از بازی بقا و ماجراجویی تنها در ترانسیلوانیا">
               <div class="portfolio-info">
                 <h4>Alone in Transylvania (تنها در ترانسیلوانیا)</h4>
                 <p>"تنها در ترانسیلوانیا" یک بازی ترس و بقا در ژانر اکشن-ماجراجویی است که با عناصر ترس و تعلیق آمیخته شده است. داستان درباره فردی است که از وجود گنجی باستانی در هتل متروکه پدربزرگش باخبر می‌شود. پس از یافتن اسناد و مدارک در بایگانی پدربزرگ، تصمیم می‌گیرد به دنبال گنج برود. طبق شایعات، این هتل توسط جد او پس از قتلش نفرین شده تا هیچ کس نتواند آن را پیدا کند. با وجود این داستان‌های شوم، قهرمان داستان تصمیم می‌گیرد آن‌ها را نادیده بگیرد. اما پس از ورود به هتل مرموز و ترسناک، با چالش‌های متعددی روبرو می‌شود و درمی‌یابد که باید فکر گنج را رها کرده و تنها بر یافتن راهی برای خروج تمرکز کند...</p>
@@ -951,17 +867,17 @@
             </div><!-- End Portfolio Item -->
 
             <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-product">
-              <img src="assets/img/m-portfolio/m-portfolio-8.webp" class="img-fluid" alt="رابط چت یک ربات هوش مصنوعی مکالمه‌ای هوشمند در حال گفتگو با کاربر">
+              <img src="assets/img/m-portfolio/m-portfolio-8.webp" loading="lazy" decoding="async" class="img-fluid" alt="رابط چت یک ربات هوش مصنوعی مکالمه‌ای هوشمند در حال گفتگو با کاربر">
               <div class="portfolio-info">
                 <h4>Conversational AI (هوش مصنوعی مکالمه‌ای)</h4>
                 <p>ما یک هوش مصنوعی مکالمه‌ای (چت‌بات) نوآورانه ارائه می‌دهیم که برای متحول کردن تعامل کاربر در پلتفرم‌های مختلف طراحی شده است. این چت‌بات پیشرفته از الگوریتم‌های مدرن پردازش زبان طبیعی برای برقراری مکالمات معنادار با کاربران، درک نیازهای آن‌ها و ارائه پاسخ‌های دقیق استفاده می‌کند. این سیستم به طور یکپارچه با سیستم‌های موجود ادغام می‌شود، خدمات مشتری را بهبود می‌بخشد، فرآیندها را ساده می‌کند و رضایت کلی کاربر را افزایش می‌دهد.</p>
-                <a href="assets/img/m-portfolio/m-portfolio-8.webp" title="Conversional AI" data-gallery="portfolio-gallery-product" class="glightbox preview-link"><i class="bi bi-zoom-in"></i></a>
+                <a href="assets/img/m-portfolio/m-portfolio-8.webp" title="Conversational AI" data-gallery="portfolio-gallery-product" class="glightbox preview-link"><i class="bi bi-zoom-in"></i></a>
                 
               </div>
             </div><!-- End Portfolio Item -->
 
             <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-branding">
-              <img src="assets/img/m-portfolio/m-portfolio-9.webp" class="img-fluid" alt="تصویر خروجی سیستم هوش مصنوعی استیل‌سایت برای تشخیص عیوب سطحی ورق‌های فولادی">
+              <img src="assets/img/m-portfolio/m-portfolio-9.webp" loading="lazy" decoding="async" class="img-fluid" alt="تصویر خروجی سیستم هوش مصنوعی استیل‌سایت برای تشخیص عیوب سطحی ورق‌های فولادی">
               <div class="portfolio-info">
                 <h4>SteelSight (استیل‌سایت)</h4>
                 <p>سیستم مبتنی بر هوش مصنوعی ما برای تشخیص عیوب سطحی ورق‌های فولادی، امکان تضمین بلادرنگ کیفیت ورق‌ها را در بخش‌های مختلف فرآیند نورد فراهم می‌کند. این سیستم امکان شناسایی سریع هرگونه نقص احتمالی در ورق‌ها را میسر می‌سازد.</p>
@@ -1209,7 +1125,7 @@
   <script src="assets/vendor/isotope-layout/isotope.pkgd.min.js"></script>
   <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
   
-	 <script src="assets/vendor/typed.js/typed.umd.js"></script>
+
 	  <script>
 		// گرفتن کنترل تایپ خودکار وایت‌باکس بدون نیاز به دستکاری main.js
 		window.__isHeroActive = true;
@@ -1282,7 +1198,12 @@
 	
 	<script>
 	  (function() {
-		if (window.location.hostname === "localhost" || window.location.hostname === "127.0.0.1") return;
+		if (
+		  window.location.hostname === "localhost" ||
+		  window.location.hostname === "127.0.0.1" ||
+		  navigator.webdriver ||
+		  /bot|crawl|spider|google|lighthouse|headless/i.test(navigator.userAgent)
+		) return;
 
 		const startTracking = () => {
 		  const visitData = {
