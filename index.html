@@ -14,6 +14,7 @@
 
   <!-- Canonical & Bidirectional Hreflang -->
   <link rel="canonical" href="https://mehdirezapour.ir/" />
+  <link rel="preload" as="image" href="assets/img/hero-bg.jpg" fetchpriority="high">
   <link rel="alternate" hreflang="en" href="https://mehdirezapour.ir/" />
   <link rel="alternate" hreflang="fa" href="https://mehdirezapour.ir/fa" />
   <link rel="alternate" hreflang="x-default" href="https://mehdirezapour.ir/" />
@@ -93,6 +94,10 @@
         "isPartOf": {
           "@id": "https://mehdirezapour.ir/#website"
         },
+		"primaryImageOfPage": {
+		  "@type": "ImageObject",
+		  "url": "https://mehdirezapour.ir/assets/img/profile-img.jpg"
+		},
         "mainEntity": {
           "@id": "https://mehdirezapour.ir/#person"
         }
@@ -148,6 +153,46 @@
           {
             "@type": "CollegeOrUniversity",
             "name": "Malayer University"
+          }
+        ],
+		"award": "First-Rank Ph.D. Graduate, Faculty of Computer Engineering, University of Isfahan",
+        "telephone": "+98-31-37934537",
+        "workLocation": {
+          "@type": "Place",
+          "name": "Faculty of Computer Engineering, University of Isfahan",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "Room 117, Faculty of Computer Engineering, Hazarjarib Street",
+            "addressLocality": "Isfahan",
+            "addressCountry": "IR"
+          }
+        },
+        "hasCredential": [
+          {
+            "@type": "EducationalOccupationalCredential",
+            "credentialCategory": "degree",
+            "name": "Ph.D. in Computer Engineering (Software Engineering)",
+            "recognizedBy": { "@id": "https://mehdirezapour.ir/#university-of-isfahan" }
+          },
+          {
+            "@type": "EducationalOccupationalCredential",
+            "credentialCategory": "degree",
+            "name": "M.Sc. in Computer Engineering",
+            "dateCreated": "2016",
+            "recognizedBy": {
+              "@type": "CollegeOrUniversity",
+              "name": "Isfahan University of Technology"
+            }
+          },
+          {
+            "@type": "EducationalOccupationalCredential",
+            "credentialCategory": "degree",
+            "name": "B.Sc. in Computer Engineering",
+            "dateCreated": "2014",
+            "recognizedBy": {
+              "@type": "CollegeOrUniversity",
+              "name": "Malayer University"
+            }
           }
         ],
 		"knowsAbout": [
@@ -235,6 +280,92 @@
         },
         "sameAs": "https://doi.org/10.1007/s11042-023-15796-x",
         "keywords": ["DeepSkill", "Deep Learning", "MMO", "Skill Assessment", "Gameplay Data"]
+      }
+    ]
+  }
+  </script>
+  
+  <!-- Structured Data: University Courses Taught -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ItemList",
+    "@id": "https://mehdirezapour.ir/#courses",
+    "name": "Courses Taught by Dr. Mohammad Mahdi Rezapour",
+    "url": "https://mehdirezapour.ir/#services",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "item": {
+          "@type": "Course",
+          "name": "Deep Learning & Generative AI",
+          "description": "Graduate course covering multi-layer neural architectures, Generative AI, and Large Language Models (LLMs).",
+          "educationalLevel": "Graduate",
+          "inLanguage": ["en", "fa"],
+          "provider": { "@id": "https://mehdirezapour.ir/#university-of-isfahan" },
+          "instructor": { "@id": "https://mehdirezapour.ir/#person" }
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "item": {
+          "@type": "Course",
+          "name": "Video Game Design",
+          "description": "Project-based course covering game concept development, interactive design, and gameplay programming.",
+          "inLanguage": ["en", "fa"],
+          "provider": { "@id": "https://mehdirezapour.ir/#university-of-isfahan" },
+          "instructor": { "@id": "https://mehdirezapour.ir/#person" }
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "item": {
+          "@type": "Course",
+          "name": "Information Retrieval",
+          "description": "Covers search engine architectures, indexing, query processing, ranking algorithms, and precision/recall evaluation.",
+          "inLanguage": ["en", "fa"],
+          "provider": { "@id": "https://mehdirezapour.ir/#university-of-isfahan" },
+          "instructor": { "@id": "https://mehdirezapour.ir/#person" }
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 4,
+        "item": {
+          "@type": "Course",
+          "name": "Fundamentals of Data Science",
+          "description": "Introduces data wrangling, visualization, statistical analysis, and machine learning fundamentals.",
+          "inLanguage": ["en", "fa"],
+          "provider": { "@id": "https://mehdirezapour.ir/#university-of-isfahan" },
+          "instructor": { "@id": "https://mehdirezapour.ir/#person" }
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 5,
+        "item": {
+          "@type": "Course",
+          "name": "Fundamentals of Database Design",
+          "description": "Covers database modeling, normalization techniques, and database performance optimization.",
+          "inLanguage": ["en", "fa"],
+          "provider": { "@id": "https://mehdirezapour.ir/#university-of-isfahan" },
+          "instructor": { "@id": "https://mehdirezapour.ir/#person" }
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 6,
+        "item": {
+          "@type": "Course",
+          "name": "Python Programming",
+          "description": "Covers Python syntax, data structures, control flow, functions, and object-oriented programming.",
+          "inLanguage": ["en", "fa"],
+          "provider": { "@id": "https://mehdirezapour.ir/#university-of-isfahan" },
+          "instructor": { "@id": "https://mehdirezapour.ir/#person" }
+        }
       }
     ]
   }
@@ -358,107 +489,251 @@
 
   <main class="main">
 
-	<!-- Hero Section -->
-	<section id="hero" class="hero section light-background">
+<!-- Hero Section -->
+    <section id="hero" class="hero section light-background" aria-labelledby="hero-name">
 
-	  <img src="assets/img/hero-bg.jpg" alt="" fetchpriority="high" decoding="async">
+      <img src="assets/img/hero-bg.jpg" alt="" aria-hidden="true" fetchpriority="high" decoding="sync">
 
-<div class="hero-cloud-light" aria-hidden="true"></div>
-<div class="hero-atmosphere" aria-hidden="true">
-  <div class="flare-stage">
-    <canvas id="daylightFlareCanvas" width="640" height="400"></canvas>
-  </div>
-</div>
-
-	  <div class="container-fluid px-3 px-lg-5">
-		<div class="row justify-content-start">
-		  <div class="col-12 col-md-4">
-			<div class="hero-box">
-			  <div class="hero-box-inner">
-				<h1>Mohammad Mahdi Rezapour</h1>
-				<p>Assistant Professor of Software Engineering | <span class="typed" data-typed-items="NLP &amp;amp; LLM Researcher, Video Game Researcher &amp;amp; Developer, AI Specialist">NLP &amp; LLM Researcher</span></p>
-				<div class="social-links">
-				  <a href="https://scholar.google.com/citations?user=1r-O1xIAAAAJ&hl=en&oi=ao" title="Google Scholar" target="_blank" rel="noopener"><i class="bi bi-google"></i></a>
-				  <a href="https://x.com/mm_rezapour" title="X (Twitter)" target="_blank" rel="noopener"><i class="bi bi-twitter-x"></i></a>
-				  <a href="https://orcid.org/0000-0002-4233-2412" title="ORCID" target="_blank" rel="noopener"><i class="bi bi-journal-check"></i></a>
-				  <a href="https://www.researchgate.net/profile/Mohammad-Mahdi-Rezapour" title="ResearchGate" target="_blank" rel="noopener"><i class="bi bi-mortarboard"></i></a>
-				</div>
-			  </div>
-			</div>
-		  </div>
-		</div>
-	  </div>
-
-	</section><!-- /Hero Section -->
-
-
-	<!-- About Section -->
-	<section id="about" class="about section">
-
-	  <!-- Section Title -->
-	  <div class="container section-title" data-aos="fade-up">
-		<h2>About</h2>
-	  </div><!-- End Section Title -->
-
-	  <div class="container" data-aos="fade-up">
-		<p>Hello and welcome! I am <strong>Mohammad Mahdi Rezapour (Persian: محمد مهدی رضاپور)</strong>, an Assistant Professor at the Faculty of Computer Engineering, University of Isfahan. My academic path in computer engineering began with a Bachelor's degree from Malayer University (2014) and continued with a Master's from Isfahan University of Technology (2016) under the supervision of Dr. Maziar Palhang. I then completed my Ph.D. at the University of Isfahan, graduating with the first rank and publishing three papers in Q1 journals (including one in the top 1%), under the guidance of Prof. Mohammad Ali Nematbakhsh and Dr. Afsaneh Fatemi at the BigData Laboratory.</p>
-
-		<p>For over a decade, my professional focus has been on data mining and developing AI solutions; a path that encompasses a wide range of challenges, from analyzing online games and social networks to optimization in heavy industries like steel manufacturing. However, my world is not limited to the university; my passion for creating virtual worlds has led me to work as an indie game developer, utilizing tools like CryEngine to successfully execute several major projects.</p>
-
-		<p>My main research interests currently revolve around the following areas (though I'm always exploring new topics):</p>
-		<ul>
-		  <li>Natural Language Processing (NLP) &amp; Large Language Models (LLMs)</li>
-		  <li>Video Game Artificial Intelligence &amp; Player Behavior Analysis</li>
-		  <li>Information Retrieval &amp; Semantic Search Systems</li>
-		  <li>Industrial Artificial Intelligence &amp; Data Mining</li>
-		</ul>
-	  </div>
-
-      
-
-      <div class="container" data-aos="fade-up" data-aos-delay="100">
-
-        <div class="row gy-4 justify-content-center">
-          <div class="col-lg-4">
-            <img src="assets/img/profile-img.jpg" loading="lazy" decoding="async" class="img-fluid" alt="Portrait of Dr. Mohammad Mahdi Rezapour, Assistant Professor of Software Engineering">
-          </div>
-			<div class="col-lg-8 content">
-			  <h2>Assistant Professor of Software Engineering | NLP, LLMs &amp; Video Game AI</h2>
-			  <p class="fst-italic py-3">
-
-			  </p>
-			  <div class="row">
-				<div class="col-lg-6">
-				  <ul>
-					<li><i class="bi bi-chevron-right"></i> <strong>Birthday:</strong> <span>27 Dec 1991</span></li>
-					<li><i class="bi bi-chevron-right"></i> <strong>Degree:</strong> <span>Ph.D. in Computer Engineering</span></li>
-					<li><i class="bi bi-chevron-right"></i> <strong>Email:</strong> <span>mm.rezapour AT ec.iut.ac DOT ir</span></li>
-					<li><i class="bi bi-chevron-right"></i> <strong>Phone:</strong> <span>+983137934537</span></li>
-					<li><i class="bi bi-chevron-right"></i> <strong>City:</strong> <span>Isfahan, Iran</span></li>
-				  </ul>
-				</div>
-				<div class="col-lg-6">
-				  <ul>
-					<li><i class="bi bi-chevron-right"></i> <strong>Address:</strong> <a href="https://comp.ui.ac.ir/" target="_blank">Website</a></li>
-					<li><i class="bi bi-chevron-right"></i> <strong>Weekly Schedule:</strong> <a href="https://comp.ui.ac.ir/" target="_blank">View Schedule (PDF)</a></li>
-					<li><i class="bi bi-chevron-right"></i> <strong>ResearchGate:</strong> <a href="https://www.researchgate.net/profile/Mohammad-Mahdi-Rezapour" target="_blank">My research activities</a></li>
-					<li><i class="bi bi-chevron-right"></i> <strong>Google Scholar:</strong> <a href="https://scholar.google.com/citations?user=1r-O1xIAAAAJ&hl=en&oi=ao" target="_blank">My latest articles</a></li>
-					<li><i class="bi bi-chevron-right"></i> <strong>Medium:</strong> <a href="https://medium.com/@mm-rezapour" target="_blank">Latest Notes &amp; Stories</a></li>
-					<li><i class="bi bi-chevron-right"></i> <strong>ORCID.org:</strong> <a href="https://orcid.org/0000-0002-4233-2412" target="_blank">Peer Review & Editorial Activities</a></li>
-					<li><i class="bi bi-chevron-right"></i> <strong>Project:</strong> <span>Available</span></li>
-				  </ul>
-				</div>
-			  </div>
-			  <p class="py-3">
-				Detailed information regarding my publications can be found on Google Scholar (latest articles) and ResearchGate (overall research activities). My ORCID profile provides a record of my peer reviews for scientific journals and editorial contributions. You can follow my latest notes and writings on my Medium page, and feel free to reach out to me directly via email (or consult my University of Isfahan Weekly Schedule). I am currently open to inquiries regarding new Projects.
-			  </p>
-			</div>
+      <div class="hero-cloud-light" aria-hidden="true"></div>
+      <div class="hero-atmosphere" aria-hidden="true">
+        <div class="flare-stage">
+          <canvas id="daylightFlareCanvas" width="640" height="400"></canvas>
         </div>
+      </div>
+
+      <div class="container-fluid px-3 px-lg-5">
+        <div class="row justify-content-start">
+          <div class="col-12 col-sm-10 col-md-8 col-lg-6 col-xl-5">
+            <div class="hero-box">
+              <div class="hero-box-inner">
+                <span class="hero-affiliation">
+                  <i class="bi bi-mortarboard-fill" aria-hidden="true"></i>
+                  Faculty of Computer Engineering • University of Isfahan
+                </span>
+
+                <h1 id="hero-name">Dr. Mohammad Mahdi Rezapour</h1>
+
+                <p class="hero-subtitle">
+                  Assistant Professor of Software Engineering |
+                  <span class="typed" data-typed-items="NLP &amp; LLM Researcher, Video Game AI Researcher, Industrial AI Specialist">NLP &amp; LLM Researcher</span>
+                </p>
+
+                <div class="hero-actions">
+                  <a href="#resume" class="hero-btn hero-btn--primary">
+                    <i class="bi bi-journal-text" aria-hidden="true"></i>
+                    <span>Publications &amp; CV</span>
+                  </a>
+                  <a href="#contact" class="hero-btn hero-btn--outline">
+                    <i class="bi bi-envelope" aria-hidden="true"></i>
+                    <span>Contact &amp; Advising</span>
+                  </a>
+                </div>
+
+                <div class="social-links" aria-label="Academic and research profiles">
+                  <a href="https://scholar.google.com/citations?user=1r-O1xIAAAAJ&hl=en&oi=ao" title="Google Scholar" aria-label="Google Scholar Profile" target="_blank" rel="noopener"><i class="bi bi-google" aria-hidden="true"></i></a>
+                  <a href="https://orcid.org/0000-0002-4233-2412" title="ORCID" aria-label="ORCID Researcher Profile" target="_blank" rel="noopener"><i class="bi bi-journal-check" aria-hidden="true"></i></a>
+                  <a href="https://www.researchgate.net/profile/Mohammad-Mahdi-Rezapour" title="ResearchGate" aria-label="ResearchGate Profile" target="_blank" rel="noopener"><i class="bi bi-mortarboard" aria-hidden="true"></i></a>
+                  <a href="https://github.com/mm-rezapour" title="GitHub" aria-label="GitHub Profile" target="_blank" rel="noopener"><i class="bi bi-github" aria-hidden="true"></i></a>
+                  <a href="https://x.com/mm_rezapour" title="X (Twitter)" aria-label="X (Twitter) Profile" target="_blank" rel="noopener"><i class="bi bi-twitter-x" aria-hidden="true"></i></a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </section><!-- /Hero Section -->
+
+
+<!-- About Section -->
+    <section id="about" class="about section" aria-labelledby="about-heading">
+
+      <!-- Section Title -->
+      <div class="container section-title" data-aos="fade-up">
+        <h2 id="about-heading">About Me</h2>
+        <p>Academic biography, research vision, and scholarly credentials.</p>
+      </div><!-- End Section Title -->
+
+      <div class="container">
+
+        <!-- Top Block: Portrait + Executive Academic Bio -->
+        <div class="row gy-4 align-items-center about-hero-row" data-aos="fade-up" data-aos-delay="100">
+          <div class="col-lg-4">
+            <div class="about-photo-wrap">
+              <div class="about-photo-frame">
+                <div class="about-photo-inner">
+                  <img src="assets/img/profile-img.jpg" loading="lazy" decoding="async" alt="Portrait of Dr. Mohammad Mahdi Rezapour, Assistant Professor of Software Engineering at University of Isfahan">
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-8">
+            <div class="about-lead">
+              <span class="about-kicker">Faculty Member • University of Isfahan</span>
+              <h3 class="about-subtitle">
+                Dr. Mohammad Mahdi Rezapour
+                <span class="about-persian-name" lang="fa" dir="rtl">(محمد مهدی رضاپور)</span>
+              </h3>
+              <p class="about-role">
+                Assistant Professor of Software Engineering — Natural Language Processing (NLP), Large Language Models (LLMs) &amp; Video Game AI
+              </p>
+
+              <div class="about-bio">
+                <p>
+                  I am an Assistant Professor at the Faculty of Computer Engineering, University of Isfahan, where my research bridges <strong>Natural Language Processing (NLP)</strong>, <strong>Large Language Models</strong>, and <strong>Intelligent Interactive Systems</strong>. I graduated first-rank in my Ph.D. from the University of Isfahan’s BigData Laboratory under the supervision of Prof. Mohammad Ali Nematbakhsh and Dr. Afsaneh Fatemi—publishing three Q1 journal articles, including one ranked in the top 1%.
+                </p>
+                <p>
+                  With over a decade of experience in data mining and applied AI, my work spans multiplayer online game analytics, social network intelligence, and large-scale industrial optimization for heavy manufacturing such as the steel sector. Alongside academic research, I am an experienced independent game developer who has led and shipped major projects using engines such as CryEngine.
+                </p>
+              </div>
+
+              <!-- Quick Action Badges -->
+              <div class="about-quick-status">
+                <span class="about-status-pill">
+                  <i class="bi bi-check-circle-fill" aria-hidden="true"></i>
+                  Open to Research &amp; Industrial Collaborations
+                </span>
+                <a href="https://comp.ui.ac.ir/" target="_blank" rel="noopener" class="about-dept-link">
+                  <i class="bi bi-building" aria-hidden="true"></i>
+                  <span>Faculty of Computer Engineering, UI</span>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div><!-- End Top Block -->
+
+        <!-- Middle Block: Core Research Interests -->
+        <div class="about-subblock" data-aos="fade-up" data-aos-delay="150">
+          <h3 class="about-block-title">Core Research Focus</h3>
+          <div class="row g-3">
+            <div class="col-md-6 col-lg-3">
+              <div class="about-focus-card">
+                <i class="bi bi-chat-square-text" aria-hidden="true"></i>
+                <h4>NLP &amp; Large Language Models</h4>
+                <p>Affective chat analysis, fine-tuned transformers, and domain-adaptive LLM applications.</p>
+              </div>
+            </div>
+            <div class="col-md-6 col-lg-3">
+              <div class="about-focus-card">
+                <i class="bi bi-controller" aria-hidden="true"></i>
+                <h4>Video Game AI &amp; Analytics</h4>
+                <p>Dynamic difficulty adjustment (ChatDDA), stealth skill assessment, and player behavior modeling.</p>
+              </div>
+            </div>
+            <div class="col-md-6 col-lg-3">
+              <div class="about-focus-card">
+                <i class="bi bi-search" aria-hidden="true"></i>
+                <h4>Information Retrieval</h4>
+                <p>Semantic document search architectures, ranking models, and relevance feedback systems.</p>
+              </div>
+            </div>
+            <div class="col-md-6 col-lg-3">
+              <div class="about-focus-card">
+                <i class="bi bi-gear-wide-connected" aria-hidden="true"></i>
+                <h4>Industrial AI &amp; Data Mining</h4>
+                <p>Real-time process optimization and computer vision for steel manufacturing and Industry 4.0.</p>
+              </div>
+            </div>
+          </div>
+        </div><!-- End Research Focus -->
+
+        <!-- Bottom Block: Academic Credentials & Scholarly Profiles -->
+        <div class="row g-4 about-subblock" data-aos="fade-up" data-aos-delay="200">
+          <!-- Academic Education -->
+          <div class="col-lg-6">
+            <div class="about-panel">
+              <h3 class="about-block-title">Academic Education</h3>
+              <ul class="about-edu-list">
+                <li>
+                  <div class="about-edu-badge">Ph.D.</div>
+                  <div>
+                    <strong>Computer Engineering (Software Engineering)</strong>
+                    <span>University of Isfahan — First-Rank Graduate (BigData Lab; Supervisors: Prof. M. A. Nematbakhsh &amp; Dr. A. Fatemi)</span>
+                  </div>
+                </li>
+                <li>
+                  <div class="about-edu-badge">M.Sc.</div>
+                  <div>
+                    <strong>Computer Engineering (Software Engineering)</strong>
+                    <span>Isfahan University of Technology (2016) — Supervisor: Dr. Maziar Palhang</span>
+                  </div>
+                </li>
+                <li>
+                  <div class="about-edu-badge">B.Sc.</div>
+                  <div>
+                    <strong>Computer Engineering (Software Engineering)</strong>
+                    <span>Malayer University (2014)</span>
+                  </div>
+                </li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Contact & Scholarly Profiles -->
+          <div class="col-lg-6">
+            <div class="about-panel">
+              <h3 class="about-block-title">Scholarly Profiles &amp; Direct Info</h3>
+              <ul class="about-info-grid">
+                <li>
+                  <i class="bi bi-geo-alt" aria-hidden="true"></i>
+                  <div>
+                    <span class="info-label">Location</span>
+                    <span class="info-value">Isfahan, Iran</span>
+                  </div>
+                </li>
+                <li>
+                  <i class="bi bi-envelope" aria-hidden="true"></i>
+                  <div>
+                    <span class="info-label">Email</span>
+                    <span class="info-value">mm.rezapour AT ec.iut.ac DOT ir</span>
+                  </div>
+                </li>
+                <li>
+                  <i class="bi bi-telephone" aria-hidden="true"></i>
+                  <div>
+                    <span class="info-label">Office Phone</span>
+                    <span class="info-value" dir="ltr">+98 31 3793 4537</span>
+                  </div>
+                </li>
+                <li>
+                  <i class="bi bi-calendar3" aria-hidden="true"></i>
+                  <div>
+                    <span class="info-label">Weekly Schedule</span>
+                    <a href="https://comp.ui.ac.ir/" target="_blank" rel="noopener" class="info-link">View Faculty Schedule (PDF)</a>
+                  </div>
+                </li>
+              </ul>
+
+              <div class="about-profile-links" aria-label="Academic and developer profiles">
+                <a href="https://scholar.google.com/citations?user=1r-O1xIAAAAJ&hl=en&oi=ao" target="_blank" rel="noopener" class="about-profile-chip">
+                  <i class="bi bi-google" aria-hidden="true"></i>
+                  <span>Google Scholar</span>
+                </a>
+                <a href="https://orcid.org/0000-0002-4233-2412" target="_blank" rel="noopener" class="about-profile-chip">
+                  <i class="bi bi-journal-check" aria-hidden="true"></i>
+                  <span>ORCID (Reviews)</span>
+                </a>
+                <a href="https://www.researchgate.net/profile/Mohammad-Mahdi-Rezapour" target="_blank" rel="noopener" class="about-profile-chip">
+                  <i class="bi bi-mortarboard" aria-hidden="true"></i>
+                  <span>ResearchGate</span>
+                </a>
+                <a href="https://github.com/mm-rezapour" target="_blank" rel="noopener" class="about-profile-chip">
+                  <i class="bi bi-github" aria-hidden="true"></i>
+                  <span>GitHub</span>
+                </a>
+                <a href="https://medium.com/@mm-rezapour" target="_blank" rel="noopener" class="about-profile-chip">
+                  <i class="bi bi-medium" aria-hidden="true"></i>
+                  <span>Medium Notes</span>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div><!-- End Bottom Block -->
 
       </div>
 
     </section><!-- /About Section -->
-
 
 
 <!-- News Section -->
@@ -843,159 +1118,316 @@
 
     </section><!-- /Resume Section -->
 
-	<!-- Portfolio Section -->
-	<section id="portfolio" class="portfolio section">
+<!-- Portfolio Section -->
+    <section id="portfolio" class="portfolio section" aria-labelledby="portfolio-heading">
 
-	  <!-- Section Title -->
-	  <div class="container section-title" data-aos="fade-up">
-		<h2>Projects</h2>
-	  </div><!-- End Section Title -->
+      <!-- Section Title -->
+      <div class="container section-title" data-aos="fade-up">
+        <h2 id="portfolio-heading">Research &amp; Engineering Portfolio</h2>
+        <p>Applied AI systems, NLP research prototypes, industrial partnerships, and interactive simulations.</p>
+      </div><!-- End Section Title -->
 
-	  <div class="container">
-		<p>This section showcases various projects completed by my students and myself. My own recent work has primarily focused on artificial intelligence, with applications in video games, social networks, and the steel industry. However, I also bring over 13 years of experience in designing and developing video games (particularly serious games), and you'll find some examples here. Furthermore, I have supervised student projects involving the development of information retrieval systems equipped with semantic search capabilities.</p>
+      <div class="container">
+        <p class="portfolio-intro" data-aos="fade-up">
+          Selected R&amp;D systems and interactive software developed through academic research, industrial contracts—including collaborations with Mobarakeh Steel Company—and graduate supervision. Beyond applied artificial intelligence across video games, semantic retrieval, and Industry 4.0, this archive highlights over 13 years of independent and serious game development.
+        </p>
 
+        <div class="isotope-layout" data-default-filter="*" data-layout="fitRows" data-sort="original-order">
 
-        <div class="isotope-layout" data-default-filter="*" data-layout="masonry" data-sort="original-order">
-
-          <ul class="portfolio-filters isotope-filters" data-aos="fade-up" data-aos-delay="100">
-            <li data-filter="*" class="filter-active">All</li>
-            <li data-filter=".filter-app">My Video Games</li>
-												<li data-filter=".filter-app02">My Students Games</li>
-            <li data-filter=".filter-product">NLP</li>
-            <li data-filter=".filter-branding">Industry 4.0</li>
+          <ul class="portfolio-filters isotope-filters" data-aos="fade-up" data-aos-delay="100" aria-label="Filter projects by domain">
+            <li data-filter="*" class="filter-active"><button type="button" class="portfolio-filter-btn">All Works</button></li>
+            <li data-filter=".filter-product"><button type="button" class="portfolio-filter-btn">NLP &amp; Game AI</button></li>
+            <li data-filter=".filter-branding"><button type="button" class="portfolio-filter-btn">Industry 4.0</button></li>
+            <li data-filter=".filter-app"><button type="button" class="portfolio-filter-btn">Serious &amp; Indie Games</button></li>
+            <li data-filter=".filter-app02"><button type="button" class="portfolio-filter-btn">Supervised Student Games</button></li>
           </ul><!-- End Portfolio Filters -->
 
           <div class="row gy-4 isotope-container" data-aos="fade-up" data-aos-delay="200">
 
-            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-app">
-              <img src="assets/img/m-portfolio/m-portfolio-1.webp" loading="lazy" decoding="async" class="img-fluid" alt="Screenshot of a stealth-based military serious game featuring a commando character">
-              <div class="portfolio-info">
-                <h4>Military Serious Game</h4>
-                <p>In this game, you play as a commando and you must eliminate enemy military base guards without triggering the alarm or alerting others.</p>
-                <a href="assets/img/m-portfolio/m-portfolio-1.webp" title="Military Serious Game" data-gallery="portfolio-gallery-app" class="glightbox preview-link"><i class="bi bi-zoom-in"></i></a>
-              </div>
-            </div><!-- End Portfolio Item -->
-
+            <!-- 1. DeepSkill -->
             <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-product">
-              <img src="assets/img/m-portfolio/m-portfolio-2.webp" loading="lazy" decoding="async" class="img-fluid" alt="Overview of DeepSkill, an AI-based player performance analysis system">
-              <div class="portfolio-info">
-                <h4>DeepSkill</h4>
-                <p>Deepskill is an AI-based system designed to assess the skills and performance of players in multiplayer games. This system can analyze a variety of behavioral and performance data from players, including not only standard metrics like paths traveled, teamwork, and damage dealt to opponents but also more complex data such as chat messages. It provides insights into player skills with an overall accuracy exceeding 96%. Three papers about this system have been published in top-tier Q1 journals.</p>
-                <a href="assets/img/m-portfolio/m-portfolio-2.webp" title="DeepSkill" data-gallery="portfolio-gallery-product" class="glightbox preview-link"><i class="bi bi-zoom-in"></i></a>
-                
-              </div>
+              <article class="portfolio-card">
+                <div class="portfolio-card-media">
+                  <img src="assets/img/m-portfolio/m-portfolio-2.webp" loading="lazy" decoding="async" class="img-fluid" alt="System architecture overview of DeepSkill, an AI-based multiplayer skill and chat analysis framework">
+                  <a href="assets/img/m-portfolio/m-portfolio-2.webp" title="DeepSkill — AI Player Skill &amp; Affective Chat Analytics" data-gallery="portfolio-gallery-product" class="glightbox portfolio-zoom-btn" aria-label="Enlarge preview of DeepSkill"><i class="bi bi-arrows-fullscreen" aria-hidden="true"></i></a>
+                </div>
+                <div class="portfolio-card-body">
+                  <div class="portfolio-card-meta">
+                    <span class="portfolio-badge portfolio-badge--ai">NLP &amp; Game AI</span>
+                    <span class="portfolio-tag">3 Q1 Publications</span>
+                  </div>
+                  <h3 class="portfolio-card-title">DeepSkill &amp; ChatDDA</h3>
+                  <p class="portfolio-card-desc">
+                    Multi-modal AI framework assessing player skill, teamwork, and perceived difficulty in multiplayer games via gameplay telemetry and transformer-based chat analysis (&gt;96% accuracy).
+                  </p>
+                  <div class="portfolio-card-footer">
+                    <a href="https://doi.org/10.1007/s11042-023-15796-x" target="_blank" rel="noopener" class="portfolio-link">
+                      <span>Springer Q1 Paper</span>
+                      <i class="bi bi-arrow-up-right" aria-hidden="true"></i>
+                    </a>
+                    <a href="news-dda-chat-paper.html" class="portfolio-link">
+                      <span>2026 IJHC Study</span>
+                      <i class="bi bi-arrow-right" aria-hidden="true"></i>
+                    </a>
+                  </div>
+                </div>
+              </article>
             </div><!-- End Portfolio Item -->
 
+            <!-- 2. OptimaSteel -->
             <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-branding">
-              <img src="assets/img/m-portfolio/m-portfolio-3.webp" loading="lazy" decoding="async" class="img-fluid" alt="OptimaSteel system interface for optimizing steel sheet pickling line speed">
-              <div class="portfolio-info">
-                <h4>OptimaSteel</h4>
-                <p>The AI-based system for optimizing sheet speed on the pickling line of a cold rolling steel unit is one of the products developed under the project contracted with Mobarakeh Steel Company in Esfahan. This system can maximize sheet speed on the pickling line using real-time data monitored from the steel slab rolling stages, ensuring that while the oxide layer on the sheets is thoroughly cleaned, the quality of the sheets is also maintained.</p>
-                <a href="assets/img/m-portfolio/m-portfolio-3.webp" title="OptimaSteel" data-gallery="portfolio-gallery-branding" class="glightbox preview-link"><i class="bi bi-zoom-in"></i></a>
-                
-              </div>
+              <article class="portfolio-card">
+                <div class="portfolio-card-media">
+                  <img src="assets/img/m-portfolio/m-portfolio-3.webp" loading="lazy" decoding="async" class="img-fluid" alt="OptimaSteel industrial AI interface for cold-rolling pickling line speed optimization">
+                  <a href="assets/img/m-portfolio/m-portfolio-3.webp" title="OptimaSteel — Pickling Line Speed Optimization System" data-gallery="portfolio-gallery-branding" class="glightbox portfolio-zoom-btn" aria-label="Enlarge preview of OptimaSteel"><i class="bi bi-arrows-fullscreen" aria-hidden="true"></i></a>
+                </div>
+                <div class="portfolio-card-body">
+                  <div class="portfolio-card-meta">
+                    <span class="portfolio-badge portfolio-badge--industry">Industry 4.0</span>
+                    <span class="portfolio-tag">Mobarakeh Steel Co.</span>
+                  </div>
+                  <h3 class="portfolio-card-title">OptimaSteel</h3>
+                  <p class="portfolio-card-desc">
+                    Industrial AI optimization engine deployed under contract with Mobarakeh Steel Company. Maximizes cold-rolling pickling line throughput using real-time slab rolling data while safeguarding surface cleanliness.
+                  </p>
+                  <div class="portfolio-card-footer">
+                    <span class="portfolio-status"><i class="bi bi-cpu" aria-hidden="true"></i> Deployed Industrial AI</span>
+                  </div>
+                </div>
+              </article>
             </div><!-- End Portfolio Item -->
 
-            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-app">
-              <img src="assets/img/m-portfolio/m-portfolio-4.webp" loading="lazy" decoding="async" class="img-fluid" alt="Gameplay scene from an educational puzzle game showing logic challenges">
-              <div class="portfolio-info">
-                <h4>Educational Serious Game</h4>
-                <p>In this game, you will engage in various puzzles, which you must solve using the hints provided within the game.</p>
-                <a href="assets/img/m-portfolio/m-portfolio-4.webp" title="Educational Serious Game" data-gallery="portfolio-gallery-app" class="glightbox preview-link"><i class="bi bi-zoom-in"></i></a>
-                
-              </div>
+            <!-- 3. SteelSight -->
+            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-branding">
+              <article class="portfolio-card">
+                <div class="portfolio-card-media">
+                  <img src="assets/img/m-portfolio/m-portfolio-9.webp" loading="lazy" decoding="async" class="img-fluid" alt="SteelSight computer vision interface detecting surface defects on rolled steel sheets">
+                  <a href="assets/img/m-portfolio/m-portfolio-9.webp" title="SteelSight — Real-Time Steel Surface Defect Detection" data-gallery="portfolio-gallery-branding" class="glightbox portfolio-zoom-btn" aria-label="Enlarge preview of SteelSight"><i class="bi bi-arrows-fullscreen" aria-hidden="true"></i></a>
+                </div>
+                <div class="portfolio-card-body">
+                  <div class="portfolio-card-meta">
+                    <span class="portfolio-badge portfolio-badge--industry">Industry 4.0</span>
+                    <span class="portfolio-tag">Computer Vision</span>
+                  </div>
+                  <h3 class="portfolio-card-title">SteelSight</h3>
+                  <p class="portfolio-card-desc">
+                    Real-time automated visual inspection system designed to detect, localize, and classify surface defects on steel sheets across continuous rolling stages for inline quality assurance.
+                  </p>
+                  <div class="portfolio-card-footer">
+                    <span class="portfolio-status"><i class="bi bi-eye" aria-hidden="true"></i> Quality Assurance AI</span>
+                  </div>
+                </div>
+              </article>
             </div><!-- End Portfolio Item -->
 
+            <!-- 4. Yafteh -->
             <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-product">
-              <img src="assets/img/m-portfolio/m-portfolio-5.webp" loading="lazy" decoding="async" class="img-fluid" alt="User interface of Yafteh, an AI-based Semantic Document Retrieval System">
-              <div class="portfolio-info">
-                <h4>Yafteh</h4>
-                <p>Our AI-based Document Retrieval System is designed to efficiently and accurately locate information within large volumes of data. Leveraging cutting-edge natural language processing techniques, the system understands and interprets user queries in a sophisticated manner, allowing it to retrieve relevant documents with high precision. By continually learning from interactions and feedback, our system optimizes search results over time, ensuring that users receive the most pertinent information quickly. This innovative approach not only saves time but also enhances productivity by enabling seamless access to critical data across various formats and sources.</p>
-                <a href="assets/img/m-portfolio/m-portfolio-5.webp" title="Yafteh" data-gallery="portfolio-gallery-product" class="glightbox preview-link"><i class="bi bi-zoom-in"></i></a>
-                
-              </div>
+              <article class="portfolio-card">
+                <div class="portfolio-card-media">
+                  <img src="assets/img/m-portfolio/m-portfolio-5.webp" loading="lazy" decoding="async" class="img-fluid" alt="Yafteh AI-powered semantic document retrieval and enterprise search interface">
+                  <a href="assets/img/m-portfolio/m-portfolio-5.webp" title="Yafteh — Semantic Document Retrieval System" data-gallery="portfolio-gallery-product" class="glightbox portfolio-zoom-btn" aria-label="Enlarge preview of Yafteh"><i class="bi bi-arrows-fullscreen" aria-hidden="true"></i></a>
+                </div>
+                <div class="portfolio-card-body">
+                  <div class="portfolio-card-meta">
+                    <span class="portfolio-badge portfolio-badge--ai">NLP &amp; IR</span>
+                    <span class="portfolio-tag">Semantic Search</span>
+                  </div>
+                  <h3 class="portfolio-card-title">Yafteh (یافته)</h3>
+                  <p class="portfolio-card-desc">
+                    Neural information retrieval engine engineered for large-scale document repositories. Leverages semantic query understanding and relevance feedback loops to deliver high-precision search across heterogeneous sources.
+                  </p>
+                  <div class="portfolio-card-footer">
+                    <span class="portfolio-status"><i class="bi bi-search" aria-hidden="true"></i> Supervised R&amp;D System</span>
+                  </div>
+                </div>
+              </article>
             </div><!-- End Portfolio Item -->
 
-            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-branding">
-              <img src="assets/img/m-portfolio/m-portfolio-6.webp" loading="lazy" decoding="async" class="img-fluid" alt="FabricSense AI application identifying textile and fabric types">
-              <div class="portfolio-info">
-                <h4>FabricSense</h4>
-                <p>Our Fabric Tissue Recognition System is an advanced technology designed to accurately identify and classify different types of fabric materials.</p>
-                <a href="assets/img/m-portfolio/m-portfolio-6.webp" title="FabricSense" data-gallery="portfolio-gallery-branding" class="glightbox preview-link"><i class="bi bi-zoom-in"></i></a>
-                
-              </div>
-            </div><!-- End Portfolio Item -->
-
-            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-app">
-              <img src="assets/img/m-portfolio/m-portfolio-7.webp" loading="lazy" decoding="async" class="img-fluid" alt="First-person shooter gameplay from Path to Paradise set in the Arvand Kenar operational area">
-              <div class="portfolio-info">
-                <h4>Path to Paradise</h4>
-                <p>"Path to Paradise" is a first-person shooter game that narrates the tale of a military operation during the Iran-Iraq war in the operational area of Arvand Kenar.</p>
-                <a href="assets/img/m-portfolio/m-portfolio-7.webp" title="Path to Paradise" data-gallery="portfolio-gallery-app" class="glightbox preview-link"><i class="bi bi-zoom-in"></i></a>
-                
-              </div>
-            </div><!-- End Portfolio Item -->
-												
-												<div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-app">
-              <img src="assets/img/m-portfolio/fav02.webp" loading="lazy" decoding="async" class="img-fluid" alt="Combat scene from Path to Paradise video game">
-              <div class="portfolio-info">
-                <h4>Path to Paradise</h4>
-                <p>Path to Paradise" is a first-person shooter game that narrates the tale of a military operation during the Iran-Iraq war in the operational area of Arvand Kenar.</p>
-                <a href="assets/img/m-portfolio/fav02.webp" title="Path to Paradise" data-gallery="portfolio-gallery-app" class="glightbox preview-link"><i class="bi bi-zoom-in"></i></a>
-                
-              </div>
-            </div><!-- End Portfolio Item -->
-												
-												<div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-app02">
-              <img src="assets/img/m-portfolio/blade01.webp" loading="lazy" decoding="async" class="img-fluid" alt="Character artwork and gameplay from the action game Blossom Blade">
-              <div class="portfolio-info">
-                <h4>Blossom Blade</h4>
-                <p>In this game, a girl whose parents were killed by evil agents the instant she was born seeks vengeance.</p>
-                <a href="assets/img/m-portfolio/blade01.webp" title="Blossom Blade" data-gallery="portfolio-gallery-app" class="glightbox preview-link"><i class="bi bi-zoom-in"></i></a>
-                
-              </div>
-            </div><!-- End Portfolio Item -->
-												
-												<div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-app02">
-              <img src="assets/img/m-portfolio/crazytaxi01.webp" loading="lazy" decoding="async" class="img-fluid" alt="Open-world driving gameplay from the Taxi Driver video game">
-              <div class="portfolio-info">
-                <h4>Taxi Driver</h4>
-                <p>In this game, you play as a taxi driver, where you can earn money to upgrade your vehicle or simply roam freely around the city.</p>
-                <a href="assets/img/m-portfolio/crazytaxi01.webp" title="Taxi Driver" data-gallery="portfolio-gallery-app" class="glightbox preview-link"><i class="bi bi-zoom-in"></i></a>
-                
-              </div>
-            </div><!-- End Portfolio Item -->
-												
-												<div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-app02">
-              <img src="assets/img/m-portfolio/tran01.webp" loading="lazy" decoding="async" class="img-fluid" alt="Atmospheric horror environment from the survival game Alone in Transylvania">
-              <div class="portfolio-info">
-                <h4>Alone in Transylvania</h4>
-                <p>"Alone in Transylvania" is a survival horror game set within the action-adventure genre, inspired by elements of fear and suspense. The storyline follows an individual who learns about an ancient treasure hidden in their grandfather's long-abandoned hotel. After discovering documents and evidence in their grandfather’s archives, they decide to seek the treasure. According to rumors, the hotel was cursed by their ancestor after his murder to ensure that no one would ever find it. Despite these ominous tales, the protagonist chooses to ignore them and pursue the treasure. However, upon entering the eerie and mysterious hotel, they encounter numerous challenges and realize that they must abandon thoughts of the treasure and focus solely on finding a way out...</p>
-                <a href="assets/img/m-portfolio/tran01.webp" title="Alone in Transylvania" data-gallery="portfolio-gallery-app" class="glightbox preview-link"><i class="bi bi-zoom-in"></i></a>
-                
-              </div>
-            </div><!-- End Portfolio Item -->
-
+            <!-- 5. Conversational AI -->
             <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-product">
-              <img src="assets/img/m-portfolio/m-portfolio-8.webp" loading="lazy" decoding="async" class="img-fluid" alt="Chat interface of an intelligent Conversational AI bot interacting with a user">
-              <div class="portfolio-info">
-                <h4>Conversational AI</h4>
-                <p>We offer an innovative conversational AI (chatbot) designed to revolutionize user interaction across various platforms. This advanced chatbot utilizes cutting-edge natural language processing algorithms to engage users in meaningful conversations, understand their needs, and provide accurate responses. It seamlessly integrates with existing systems, enhancing customer service, streamlining processes, and improving overall user satisfaction. Our product is customizable, allowing businesses to tailor its functionalities to meet specific industry requirements, ensuring a personalized experience for every user. Whether it's handling customer inquiries, guiding users through complex processes, or serving as a virtual assistant, our Conversational AI is an essential tool for businesses looking to enhance their digital communication strategies.</p>
-                <a href="assets/img/m-portfolio/m-portfolio-8.webp" title="Conversational AI" data-gallery="portfolio-gallery-product" class="glightbox preview-link"><i class="bi bi-zoom-in"></i></a>
-                
-              </div>
+              <article class="portfolio-card">
+                <div class="portfolio-card-media">
+                  <img src="assets/img/m-portfolio/m-portfolio-8.webp" loading="lazy" decoding="async" class="img-fluid" alt="Interface of a domain-adaptive NLP conversational assistant handling user queries">
+                  <a href="assets/img/m-portfolio/m-portfolio-8.webp" title="Conversational AI — Domain-Adaptive Dialogue System" data-gallery="portfolio-gallery-product" class="glightbox portfolio-zoom-btn" aria-label="Enlarge preview of Conversational AI"><i class="bi bi-arrows-fullscreen" aria-hidden="true"></i></a>
+                </div>
+                <div class="portfolio-card-body">
+                  <div class="portfolio-card-meta">
+                    <span class="portfolio-badge portfolio-badge--ai">NLP &amp; LLMs</span>
+                    <span class="portfolio-tag">Dialogue Systems</span>
+                  </div>
+                  <h3 class="portfolio-card-title">Conversational AI Framework</h3>
+                  <p class="portfolio-card-desc">
+                    Customizable NLP dialogue architecture built for intent recognition, multi-turn context tracking, and automated workflow assistance across institutional and enterprise service portals.
+                  </p>
+                  <div class="portfolio-card-footer">
+                    <span class="portfolio-status"><i class="bi bi-chat-dots" aria-hidden="true"></i> Applied NLP Prototype</span>
+                  </div>
+                </div>
+              </article>
             </div><!-- End Portfolio Item -->
 
+            <!-- 6. FabricSense -->
             <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-branding">
-              <img src="assets/img/m-portfolio/m-portfolio-9.webp" loading="lazy" decoding="async" class="img-fluid" alt="SteelSight AI system visualization for detecting surface defects on steel sheets">
-              <div class="portfolio-info">
-                <h4>SteelSight</h4>
-                <p>Our AI-based system for detecting surface defects in steel sheets enables real-time assurance of the quality of steel sheets across various sections of the rolling process. It allows for the rapid identification of any potential defects in the sheets.</p>
-                <a href="assets/img/m-portfolio/m-portfolio-9.webp" title="SteelSight" data-gallery="portfolio-gallery-branding" class="glightbox preview-link"><i class="bi bi-zoom-in"></i></a>
-                
-              </div>
+              <article class="portfolio-card">
+                <div class="portfolio-card-media">
+                  <img src="assets/img/m-portfolio/m-portfolio-6.webp" loading="lazy" decoding="async" class="img-fluid" alt="FabricSense mobile AI application classifying textile weave and material type">
+                  <a href="assets/img/m-portfolio/m-portfolio-6.webp" title="FabricSense — Automated Textile &amp; Weave Recognition" data-gallery="portfolio-gallery-branding" class="glightbox portfolio-zoom-btn" aria-label="Enlarge preview of FabricSense"><i class="bi bi-arrows-fullscreen" aria-hidden="true"></i></a>
+                </div>
+                <div class="portfolio-card-body">
+                  <div class="portfolio-card-meta">
+                    <span class="portfolio-badge portfolio-badge--industry">Industry 4.0</span>
+                    <span class="portfolio-tag">Material Classification</span>
+                  </div>
+                  <h3 class="portfolio-card-title">FabricSense</h3>
+                  <p class="portfolio-card-desc">
+                    Automated pattern and texture recognition system engineered to classify textile weaves and fabric compositions rapidly for smart manufacturing and quality inspection.
+                  </p>
+                  <div class="portfolio-card-footer">
+                    <span class="portfolio-status"><i class="bi bi-grid-3x3" aria-hidden="true"></i> Applied Vision System</span>
+                  </div>
+                </div>
+              </article>
             </div><!-- End Portfolio Item -->
-												
+
+            <!-- 7. Path to Paradise (Scene 1) -->
+            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-app">
+              <article class="portfolio-card">
+                <div class="portfolio-card-media">
+                  <img src="assets/img/m-portfolio/m-portfolio-7.webp" loading="lazy" decoding="async" class="img-fluid" alt="First-person tactical gameplay from Path to Paradise set in Arvand Kenar">
+                  <a href="assets/img/m-portfolio/m-portfolio-7.webp" title="Path to Paradise — Tactical First-Person Shooter" data-gallery="portfolio-gallery-app" class="glightbox portfolio-zoom-btn" aria-label="Enlarge preview of Path to Paradise"><i class="bi bi-arrows-fullscreen" aria-hidden="true"></i></a>
+                </div>
+                <div class="portfolio-card-body">
+                  <div class="portfolio-card-meta">
+                    <span class="portfolio-badge portfolio-badge--game">Indie Game</span>
+                    <span class="portfolio-tag">Historical FPS</span>
+                  </div>
+                  <h3 class="portfolio-card-title">Path to Paradise</h3>
+                  <p class="portfolio-card-desc">
+                    Narrative-driven first-person shooter depicting a historical military operation in the Arvand Kenar operational theater during the Iran–Iraq war, featuring custom level design and AI combat scripting.
+                  </p>
+                </div>
+              </article>
+            </div><!-- End Portfolio Item -->
+
+            <!-- 8. Path to Paradise (Combat Showcase) -->
+            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-app">
+              <article class="portfolio-card">
+                <div class="portfolio-card-media">
+                  <img src="assets/img/m-portfolio/fav02.webp" loading="lazy" decoding="async" class="img-fluid" alt="Combat environment and lighting showcase from Path to Paradise">
+                  <a href="assets/img/m-portfolio/fav02.webp" title="Path to Paradise — Environment &amp; Combat Showcase" data-gallery="portfolio-gallery-app" class="glightbox portfolio-zoom-btn" aria-label="Enlarge combat scene of Path to Paradise"><i class="bi bi-arrows-fullscreen" aria-hidden="true"></i></a>
+                </div>
+                <div class="portfolio-card-body">
+                  <div class="portfolio-card-meta">
+                    <span class="portfolio-badge portfolio-badge--game">Indie Game</span>
+                    <span class="portfolio-tag">Combat &amp; Level Design</span>
+                  </div>
+                  <h3 class="portfolio-card-title">Path to Paradise: Combat Arena</h3>
+                  <p class="portfolio-card-desc">
+                    Environmental storytelling and tactical encounter sequence from <em>Path to Paradise</em>, demonstrating real-time lighting, terrain modeling, and squad-level AI behavior.
+                  </p>
+                </div>
+              </article>
+            </div><!-- End Portfolio Item -->
+
+            <!-- 9. Military Serious Game -->
+            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-app">
+              <article class="portfolio-card">
+                <div class="portfolio-card-media">
+                  <img src="assets/img/m-portfolio/m-portfolio-1.webp" loading="lazy" decoding="async" class="img-fluid" alt="Stealth-based military serious game featuring tactical infiltration">
+                  <a href="assets/img/m-portfolio/m-portfolio-1.webp" title="Tactical Stealth Serious Game" data-gallery="portfolio-gallery-app" class="glightbox portfolio-zoom-btn" aria-label="Enlarge preview of Military Serious Game"><i class="bi bi-arrows-fullscreen" aria-hidden="true"></i></a>
+                </div>
+                <div class="portfolio-card-body">
+                  <div class="portfolio-card-meta">
+                    <span class="portfolio-badge portfolio-badge--game">Serious Game</span>
+                    <span class="portfolio-tag">Stealth Simulation</span>
+                  </div>
+                  <h3 class="portfolio-card-title">Tactical Stealth Simulation</h3>
+                  <p class="portfolio-card-desc">
+                    Scenario-based stealth serious game where players operate as a commando tasked with neutralizing hostile perimeter guards without triggering base-wide alert states.
+                  </p>
+                </div>
+              </article>
+            </div><!-- End Portfolio Item -->
+
+            <!-- 10. Educational Serious Game -->
+            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-app">
+              <article class="portfolio-card">
+                <div class="portfolio-card-media">
+                  <img src="assets/img/m-portfolio/m-portfolio-4.webp" loading="lazy" decoding="async" class="img-fluid" alt="Interactive puzzle challenge inside an educational serious game">
+                  <a href="assets/img/m-portfolio/m-portfolio-4.webp" title="Educational Logic &amp; Puzzle Serious Game" data-gallery="portfolio-gallery-app" class="glightbox portfolio-zoom-btn" aria-label="Enlarge preview of Educational Serious Game"><i class="bi bi-arrows-fullscreen" aria-hidden="true"></i></a>
+                </div>
+                <div class="portfolio-card-body">
+                  <div class="portfolio-card-meta">
+                    <span class="portfolio-badge portfolio-badge--game">Serious Game</span>
+                    <span class="portfolio-tag">Game-Based Learning</span>
+                  </div>
+                  <h3 class="portfolio-card-title">Educational Puzzle Simulation</h3>
+                  <p class="portfolio-card-desc">
+                    Interactive learning environment structured around progressive logic puzzles and contextual in-game scaffolding hints designed to cultivate problem-solving skills.
+                  </p>
+                </div>
+              </article>
+            </div><!-- End Portfolio Item -->
+
+            <!-- 11. Blossom Blade (Student Project) -->
+            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-app02">
+              <article class="portfolio-card">
+                <div class="portfolio-card-media">
+                  <img src="assets/img/m-portfolio/blade01.webp" loading="lazy" decoding="async" class="img-fluid" alt="Character design and action combat gameplay from Blossom Blade">
+                  <a href="assets/img/m-portfolio/blade01.webp" title="Blossom Blade — Student Action Game Project" data-gallery="portfolio-gallery-app02" class="glightbox portfolio-zoom-btn" aria-label="Enlarge preview of Blossom Blade"><i class="bi bi-arrows-fullscreen" aria-hidden="true"></i></a>
+                </div>
+                <div class="portfolio-card-body">
+                  <div class="portfolio-card-meta">
+                    <span class="portfolio-badge portfolio-badge--student">Student Project</span>
+                    <span class="portfolio-tag">Action Adventure</span>
+                  </div>
+                  <h3 class="portfolio-card-title">Blossom Blade</h3>
+                  <p class="portfolio-card-desc">
+                    Supervised student action title following a young protagonist on a stylized quest for vengeance against the dark forces responsible for her parents' loss.
+                  </p>
+                </div>
+              </article>
+            </div><!-- End Portfolio Item -->
+
+            <!-- 12. Taxi Driver (Student Project) -->
+            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-app02">
+              <article class="portfolio-card">
+                <div class="portfolio-card-media">
+                  <img src="assets/img/m-portfolio/crazytaxi01.webp" loading="lazy" decoding="async" class="img-fluid" alt="Open-world city driving gameplay from the student project Taxi Driver">
+                  <a href="assets/img/m-portfolio/crazytaxi01.webp" title="Taxi Driver — Student Open-World Driving Game" data-gallery="portfolio-gallery-app02" class="glightbox portfolio-zoom-btn" aria-label="Enlarge preview of Taxi Driver"><i class="bi bi-arrows-fullscreen" aria-hidden="true"></i></a>
+                </div>
+                <div class="portfolio-card-body">
+                  <div class="portfolio-card-meta">
+                    <span class="portfolio-badge portfolio-badge--student">Student Project</span>
+                    <span class="portfolio-tag">Open-World Driving</span>
+                  </div>
+                  <h3 class="portfolio-card-title">Taxi Driver</h3>
+                  <p class="portfolio-card-desc">
+                    Supervised open-world urban driving simulation featuring mission-based fare progression, vehicle upgrade mechanics, and free-roam city navigation.
+                  </p>
+                </div>
+              </article>
+            </div><!-- End Portfolio Item -->
+
+            <!-- 13. Alone in Transylvania (Student Project) -->
+            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-app02">
+              <article class="portfolio-card">
+                <div class="portfolio-card-media">
+                  <img src="assets/img/m-portfolio/tran01.webp" loading="lazy" decoding="async" class="img-fluid" alt="Atmospheric survival horror environment from Alone in Transylvania">
+                  <a href="assets/img/m-portfolio/tran01.webp" title="Alone in Transylvania — Student Survival Horror Game" data-gallery="portfolio-gallery-app02" class="glightbox portfolio-zoom-btn" aria-label="Enlarge preview of Alone in Transylvania"><i class="bi bi-arrows-fullscreen" aria-hidden="true"></i></a>
+                </div>
+                <div class="portfolio-card-body">
+                  <div class="portfolio-card-meta">
+                    <span class="portfolio-badge portfolio-badge--student">Student Project</span>
+                    <span class="portfolio-tag">Survival Horror</span>
+                  </div>
+                  <h3 class="portfolio-card-title">Alone in Transylvania</h3>
+                  <p class="portfolio-card-desc">
+                    Supervised action-adventure survival horror experience set in an abandoned ancestral hotel, combining environmental puzzle-solving and suspenseful escape mechanics.
+                  </p>
+                </div>
+              </article>
+            </div><!-- End Portfolio Item -->
 
           </div><!-- End Portfolio Container -->
 
@@ -1005,190 +1437,330 @@
 
     </section><!-- /Portfolio Section -->
 
-    <!-- Services Section -->
-    <section id="services" class="services section">
+<!-- Teaching & Courses Section -->
+    <section id="services" class="services section" aria-labelledby="courses-heading">
 
       <!-- Section Title -->
       <div class="container section-title" data-aos="fade-up">
-        <h2>Courses</h2>
-        <p>The following are some of the courses I teach at the University of Isfahan.</p>
+        <h2 id="courses-heading">Teaching &amp; Courses</h2>
+        <p>Undergraduate and graduate courses taught at the Faculty of Computer Engineering, University of Isfahan.</p>
       </div><!-- End Section Title -->
 
       <div class="container">
+        <p class="courses-intro" data-aos="fade-up">
+          My teaching philosophy integrates rigorous theoretical foundations with hands-on systems engineering and research-driven projects—preparing students to design intelligent software, scalable data architectures, and interactive virtual worlds.
+        </p>
 
         <div class="row gy-4">
 
+          <!-- Course 1: Deep Learning -->
           <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="100">
-            <div class="service-item item-cyan position-relative">
-              <div class="icon">
-                <svg width="100" height="100" viewBox="0 0 600 600" xmlns="http://www.w3.org/2000/svg">
-                  <path stroke="none" stroke-width="0" fill="#f5f5f5" d="M300,521.0016835830174C376.1290562159157,517.8887921683347,466.0731472004068,529.7835943286574,510.70327084640275,468.03025145048787C554.3714126377745,407.6079735673963,508.03601936045806,328.9844924480964,491.2728898941984,256.3432110539036C474.5976632858925,184.082847569629,479.9380746630129,96.60480741107993,416.23090153303,58.64404602377083C348.86323505073057,18.502131276798302,261.93793281208167,40.57373210992963,193.5410806939664,78.93577620505333C130.42746243093433,114.334589627462,98.30271207620316,179.96522072025542,76.75703585869454,249.04625023123273C51.97151888228291,328.5150500222984,13.704378332031375,421.85034740162234,66.52175969318436,486.19268352777647C119.04800174914682,550.1803526380478,217.28368757567262,524.383925680826,300,521.0016835830174"></path>
-                </svg>
-                <i class="bi bi-nvidia"></i>
+            <article class="course-card course-card--cyan">
+              <div class="course-card-header">
+                <div class="course-icon" aria-hidden="true">
+                  <i class="bi bi-cpu"></i>
+                </div>
+                <span class="course-level">Graduate (M.Sc. &amp; Ph.D.)</span>
               </div>
-              <a href="#" class="stretched-link">
-                <h3>Deep Learning</h3>
-              </a>
-              <p>Deep Learning uses artificial neural networks with multiple layers to learn complex patterns from data, enabling computers to automatically extract features and make predictions in tasks like image recognition and language processing.</p>
-            </div>
-          </div><!-- End Service Item -->
+              <h3 class="course-title">Deep Learning &amp; Generative AI</h3>
+              <p class="course-desc">
+                Explores multi-layer neural architectures, automated representation learning, and modern Generative AI—with dedicated emphasis on Large Language Models (LLMs) and building transformer models from scratch.
+              </p>
+              <div class="course-details">
+                <p class="course-refs">
+                  <strong>Core Texts:</strong> Prince (2024), Raschka (2024), Rivas (2020)
+                </p>
+                <ul class="course-topics" aria-label="Key topics">
+                  <li>Neural Architectures</li>
+                  <li>Generative AI</li>
+                  <li>LLMs</li>
+                </ul>
+              </div>
+            </article>
+          </div><!-- End Course Card -->
 
+          <!-- Course 2: Video Game Design -->
+          <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="150">
+            <article class="course-card course-card--orange">
+              <div class="course-card-header">
+                <div class="course-icon" aria-hidden="true">
+                  <i class="bi bi-joystick"></i>
+                </div>
+                <span class="course-level">Studio &amp; Project-Based</span>
+              </div>
+              <h3 class="course-title">Video Game Design</h3>
+              <p class="course-desc">
+                Covers the full lifecycle of interactive game creation—from concept formulation and core mechanics to gameplay programming and interactive design—culminating in playable student prototypes.
+              </p>
+              <div class="course-details">
+                <ul class="course-topics" aria-label="Key topics">
+                  <li>Game Mechanics</li>
+                  <li>Interactive Design</li>
+                  <li>Gameplay Systems</li>
+                </ul>
+              </div>
+            </article>
+          </div><!-- End Course Card -->
+
+          <!-- Course 3: Information Retrieval -->
           <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="200">
-            <div class="service-item item-orange position-relative">
-              <div class="icon">
-                <svg width="100" height="100" viewBox="0 0 600 600" xmlns="http://www.w3.org/2000/svg">
-                  <path stroke="none" stroke-width="0" fill="#f5f5f5" d="M300,582.0697525312426C382.5290701553225,586.8405444964366,449.9789794690241,525.3245884688669,502.5850820975895,461.55621195738473C556.606425686781,396.0723002908107,615.8543463187945,314.28637112970534,586.6730223649479,234.56875336149918C558.9533121215079,158.8439757836574,454.9685369536778,164.00468322053177,381.49747125262974,130.76875717737553C312.15926192815925,99.40240125094834,248.97055460311594,18.661163978235184,179.8680185752513,50.54337015887873C110.5421016452524,82.52863877960104,119.82277516462835,180.83849132639028,109.12597500060166,256.43424936330496C100.08760227029461,320.3096726198365,92.17705696193138,384.0621239912766,124.79988738764834,439.7174275375508C164.83382741302287,508.01625554203684,220.96474134820875,577.5009287672846,300,582.0697525312426"></path>
-                </svg>
-                <i class="bi bi-joystick"></i>
+            <article class="course-card course-card--teal">
+              <div class="course-card-header">
+                <div class="course-icon" aria-hidden="true">
+                  <i class="bi bi-search"></i>
+                </div>
+                <span class="course-level">Software &amp; AI Systems</span>
               </div>
-              <a href="#" class="stretched-link">
-                <h3>Video Game Design</h3>
-              </a>
-              <p>The course teaches students the essential elements of creating video games, from concept development to basic programming and interactive design. Through hands-on projects, participants learn to transform creative ideas into engaging digital experiences.</p>
-            </div>
-          </div><!-- End Service Item -->
+              <h3 class="course-title">Information Retrieval</h3>
+              <p class="course-desc">
+                Examines the science of search engines and large-scale text retrieval, including inverted indexing, query processing, ranking algorithms, and evaluation metrics such as precision and recall.
+              </p>
+              <div class="course-details">
+                <ul class="course-topics" aria-label="Key topics">
+                  <li>Indexing</li>
+                  <li>Ranking Models</li>
+                  <li>Search Evaluation</li>
+                </ul>
+              </div>
+            </article>
+          </div><!-- End Course Card -->
 
+          <!-- Course 4: Fundamentals of Data Science -->
+          <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="250">
+            <article class="course-card course-card--red">
+              <div class="course-card-header">
+                <div class="course-icon" aria-hidden="true">
+                  <i class="bi bi-bar-chart-line"></i>
+                </div>
+                <span class="course-level">Core Analytics</span>
+              </div>
+              <h3 class="course-title">Fundamentals of Data Science</h3>
+              <p class="course-desc">
+                Introduces end-to-end analytical workflows across disciplines—spanning data wrangling, exploratory visualization, statistical inference, and foundational machine learning for evidence-based insights.
+              </p>
+              <div class="course-details">
+                <ul class="course-topics" aria-label="Key topics">
+                  <li>Data Wrangling</li>
+                  <li>Statistical Analysis</li>
+                  <li>Machine Learning</li>
+                </ul>
+              </div>
+            </article>
+          </div><!-- End Course Card -->
+
+          <!-- Course 5: Fundamentals of Database Design -->
           <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="300">
-            <div class="service-item item-teal position-relative">
-              <div class="icon">
-                <svg width="100" height="100" viewBox="0 0 600 600" xmlns="http://www.w3.org/2000/svg">
-                  <path stroke="none" stroke-width="0" fill="#f5f5f5" d="M300,541.5067337569781C382.14930387511276,545.0595476570109,479.8736841581634,548.3450877840088,526.4010558755058,480.5488172755941C571.5218469581645,414.80211281144784,517.5187510058486,332.0715597781072,496.52539010469104,255.14436215662573C477.37192572678356,184.95920475031193,473.57363656557914,105.61284051026155,413.0603344069578,65.22779650032875C343.27470386102294,18.654635553484475,251.2091493199835,5.337323636656869,175.0934190732945,40.62881213300186C97.87086631185822,76.43348514350839,51.98124368387456,156.15599469081315,36.44837278890362,239.84606092416172C21.716077023791087,319.22268207091537,43.775223500013084,401.1760424656574,96.891909868211,461.97329694683043C147.22146801428983,519.5804099606455,223.5754009179313,538.201503339737,300,541.5067337569781"></path>
-                </svg>
-                <i class="bi bi-search"></i>
+            <article class="course-card course-card--indigo">
+              <div class="course-card-header">
+                <div class="course-icon" aria-hidden="true">
+                  <i class="bi bi-database"></i>
+                </div>
+                <span class="course-level">Core Engineering</span>
               </div>
-              <a href="#" class="stretched-link">
-                <h3>Information Retrieval</h3>
-			  </a>	
-              <p>Information Retrieval (IR) focuses on the science of searching for and finding relevant information within large collections of data. The course covers essential concepts like indexing, query processing, ranking algorithms, and evaluation metrics such as precision and recall. Students learn how modern search engines work and how to effectively organize and retrieve information from vast databases.</p>
-            </div>
-          </div><!-- End Service Item -->
-
-          <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="400">
-            <div class="service-item item-red position-relative">
-              <div class="icon">
-                <svg width="100" height="100" viewBox="0 0 600 600" xmlns="http://www.w3.org/2000/svg">
-                  <path stroke="none" stroke-width="0" fill="#f5f5f5" d="M300,503.46388370962813C374.79870501325706,506.71871716319447,464.8034551963731,527.1746412648533,510.4981551193396,467.86667711651364C555.9287308511215,408.9015244558933,512.6030010748507,327.5744911775523,490.211057578863,256.5855673507754C471.097692560561,195.9906835881958,447.69079081568157,138.11976852964426,395.19560036434837,102.3242989838813C329.3053358748298,57.3949838291264,248.02791733380457,8.279543830951368,175.87071277845988,42.242879143198664C103.41431057327972,76.34704239035025,93.79494320519305,170.9812938413882,81.28167332365135,250.07896920659033C70.17666984294237,320.27484674793965,64.84698225790005,396.69656628748305,111.28512138212992,450.4950937839243C156.20124167950087,502.5303643271138,231.32542653798444,500.4755392045468,300,503.46388370962813"></path>
-                </svg>
-                <i class="bi bi-file-binary"></i>
+              <h3 class="course-title">Fundamentals of Database Design</h3>
+              <p class="course-desc">
+                Establishes rigorous principles for designing structured, reliable data storage architectures—covering conceptual modeling, normalization techniques, and performance optimization strategies.
+              </p>
+              <div class="course-details">
+                <ul class="course-topics" aria-label="Key topics">
+                  <li>Data Modeling</li>
+                  <li>Normalization</li>
+                  <li>Query Optimization</li>
+                </ul>
               </div>
-              <a href="#" class="stretched-link">
-                <h3>Fundamentals of Data Science</h3>
-              </a>
-              <p>Fundamentals of Data Science introduces the fundamental principles and techniques essential for understanding and working with data in various disciplines, equipping students with the skills needed to analyze and derive insights from data effectively. This course covers topics ranging from data wrangling and visualization to statistical analysis and machine learning basics.</p>			  
-            </div>
-          </div><!-- End Service Item -->
+            </article>
+          </div><!-- End Course Card -->
 
-          <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="500">
-            <div class="service-item item-indigo position-relative">
-              <div class="icon">
-                <svg width="100" height="100" viewBox="0 0 600 600" xmlns="http://www.w3.org/2000/svg">
-                  <path stroke="none" stroke-width="0" fill="#f5f5f5" d="M300,532.3542879108572C369.38199826031484,532.3153073249985,429.10787420159085,491.63046689027357,474.5244479745417,439.17860296908856C522.8885846962883,383.3225815378663,569.1668002868075,314.3205725914397,550.7432151929288,242.7694973846089C532.6665558377875,172.5657663291529,456.2379748765914,142.6223662098291,390.3689995646985,112.34683881706744C326.66090330228417,83.06452184765237,258.84405631176094,53.51806209861945,193.32584062364296,78.48882559362697C121.61183558270385,105.82097193414197,62.805066853699245,167.19869350419734,48.57481801355237,242.6138429142374C34.843463184063346,315.3850353017275,76.69343916112496,383.4422959591041,125.22947124332185,439.3748458443577C170.7312796277747,491.8107796887764,230.57421082200815,532.3932930995766,300,532.3542879108572"></path>
-                </svg>
-                <i class="bi bi-database"></i>
+          <!-- Course 6: Python Programming -->
+          <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="350">
+            <article class="course-card course-card--pink">
+              <div class="course-card-header">
+                <div class="course-icon" aria-hidden="true">
+                  <i class="bi bi-code-slash"></i>
+                </div>
+                <span class="course-level">Programming Foundations</span>
               </div>
-              <a href="#" class="stretched-link">
-                <h3>Fundamentals of Database Design</h3>
-              </a>
-              <p>The course covers essential principles and practices for creating efficient and well-structured databases, providing a solid foundation for designing robust data storage solutions. Students will learn key concepts in database design, normalization techniques, and best practices for optimizing database performance.</p>
-            </div>
-          </div><!-- End Service Item -->
-
-          <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="600">
-            <div class="service-item item-pink position-relative">
-              <div class="icon">
-                <svg width="100" height="100" viewBox="0 0 600 600" xmlns="http://www.w3.org/2000/svg">
-                  <path stroke="none" stroke-width="0" fill="#f5f5f5" d="M300,566.797414625762C385.7384707136149,576.1784315230908,478.7894351017131,552.8928747891023,531.9192734346935,484.94944893311C584.6109503024035,417.5663521118492,582.489472248146,322.67544863468447,553.9536738515405,242.03673114598146C529.1557734026468,171.96086150256528,465.24506316201064,127.66468636344209,395.9583748389544,100.7403814666027C334.2173773831606,76.7482773500951,269.4350130405921,84.62216499799875,207.1952322260088,107.2889140133804C132.92018162631612,134.33871894543012,41.79353780512637,160.00259165414826,22.644507872594943,236.69541883565114C3.319112789854554,314.0945973066697,72.72355303640163,379.243833228382,124.04198916343866,440.3218312028393C172.9286146004772,498.5055451809895,224.45579914871206,558.5317968840102,300,566.797414625762"></path>
-                </svg>
-                <i class="bi bi-code-slash"></i>
+              <h3 class="course-title">Python Programming</h3>
+              <p class="course-desc">
+                Builds fluency in Python for software and scientific computing, covering core syntax, data structures, control flow, modular functions, and object-oriented programming best practices.
+              </p>
+              <div class="course-details">
+                <ul class="course-topics" aria-label="Key topics">
+                  <li>Data Structures</li>
+                  <li>OOP</li>
+                  <li>Clean Code</li>
+                </ul>
               </div>
-              <a href="#" class="stretched-link">
-                <h3>Python Programming</h3>
-              </a>
-              <p>This course introduces students to one of the most popular and versatile programming languages in the world. It covers essential concepts like variables, data structures, control flow, functions, and object-oriented programming, enabling learners to write efficient and readable code for various applications.</p>
-            </div>
-          </div><!-- End Service Item -->
+            </article>
+          </div><!-- End Course Card -->
 
-        </div>
+        </div><!-- End Courses Grid -->
+
+        <!-- Academic Schedule & Mentorship Callout -->
+        <aside class="courses-callout" data-aos="fade-up" data-aos-delay="150" aria-label="Office hours and student mentorship">
+          <div class="courses-callout-text">
+            <h3>Prospective Students &amp; Course Syllabi</h3>
+            <p>
+              Students interested in thesis supervision (NLP, LLMs, Game AI, or Industrial AI), course syllabi, or office hours can consult the Faculty of Computer Engineering schedule or reach out directly.
+            </p>
+          </div>
+          <div class="courses-callout-actions">
+            <a href="https://comp.ui.ac.ir/" target="_blank" rel="noopener" class="courses-btn courses-btn--outline">
+              <i class="bi bi-calendar3" aria-hidden="true"></i>
+              <span>Faculty Schedule</span>
+            </a>
+            <a href="#contact" class="courses-btn courses-btn--primary">
+              <i class="bi bi-envelope" aria-hidden="true"></i>
+              <span>Contact / Advising</span>
+            </a>
+          </div>
+        </aside>
 
       </div>
 
-    </section><!-- /Services Section -->
-
-    <!-- Contact Section -->
-    <section id="contact" class="contact section">
+    </section><!-- /Teaching & Courses Section -->
+	
+<!-- Contact Section -->
+    <section id="contact" class="contact section" aria-labelledby="contact-heading">
 
       <!-- Section Title -->
       <div class="container section-title" data-aos="fade-up">
-        <h2>Contact</h2>
-        <p>You can get in touch with me through the following ways:</p>
+        <h2 id="contact-heading">Contact &amp; Collaborations</h2>
+        <p>Inquiries regarding graduate supervision, research collaborations, peer review, and industrial AI projects.</p>
       </div><!-- End Section Title -->
 
-      <div class="container" data-aos="fade" data-aos-delay="100">
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
 
-        <div class="row gy-4">
+        <div class="row g-4 align-items-stretch">
 
-          <div class="col-lg-4">
-            <div class="info-item d-flex">
-              <i class="bi bi-geo-alt flex-shrink-0"></i>
-              <div>
-                <h3>Address</h3>
-                <p>Room 117, Faculty of Computer Engineering, University of Isfahan, Hazarjarib Street, Isfahan City, Isfahan Province, Iran</p>
+          <!-- Left Column: Academic Contact Card -->
+          <div class="col-lg-5">
+            <aside class="contact-info-card" aria-label="Faculty contact details">
+              <div class="contact-card-header">
+                <h3>Academic Office &amp; Direct Channels</h3>
+                <p>
+                  Prospective M.Sc./Ph.D. students, academic collaborators, and industry partners are welcome to reach out via the form or official university channels.
+                </p>
               </div>
-            </div><!-- End Info Item -->
 
-            <div class="info-item d-flex">
-              <i class="bi bi-telephone flex-shrink-0"></i>
-              <div>
-                <h3>Call Me</h3>
-                <p>+98 3137934537</p>
+              <ul class="contact-info-list">
+                <li class="info-item">
+                  <div class="info-icon" aria-hidden="true">
+                    <i class="bi bi-geo-alt"></i>
+                  </div>
+                  <div>
+                    <h4>Office Address</h4>
+                    <p>Room 117, Faculty of Computer Engineering, University of Isfahan, Hazarjarib Street, Isfahan, Iran</p>
+                  </div>
+                </li>
+
+                <li class="info-item">
+                  <div class="info-icon" aria-hidden="true">
+                    <i class="bi bi-telephone"></i>
+                  </div>
+                  <div>
+                    <h4>Office Telephone</h4>
+                    <p><a href="tel:+983137934537" dir="ltr">+98 31 3793 4537</a></p>
+                  </div>
+                </li>
+
+                <li class="info-item">
+                  <div class="info-icon" aria-hidden="true">
+                    <i class="bi bi-envelope"></i>
+                  </div>
+                  <div>
+                    <h4>Academic Email</h4>
+                    <p dir="ltr">mm.rezapour AT ec.iut.ac DOT ir</p>
+                  </div>
+                </li>
+
+                <li class="info-item">
+                  <div class="info-icon" aria-hidden="true">
+                    <i class="bi bi-clock"></i>
+                  </div>
+                  <div>
+                    <h4>Office Hours &amp; Schedule</h4>
+                    <p>
+                      <a href="https://comp.ui.ac.ir/" target="_blank" rel="noopener">
+                        View University of Isfahan Weekly Schedule (PDF)
+                      </a>
+                    </p>
+                  </div>
+                </li>
+              </ul>
+
+              <div class="contact-guidance">
+                <h4><i class="bi bi-info-circle" aria-hidden="true"></i> Note for Prospective Students</h4>
+                <p>
+                  When emailing about thesis supervision (NLP, LLMs, or Video Game AI), please briefly outline your academic background and research interests.
+                </p>
               </div>
-            </div><!-- End Info Item -->
+            </aside>
+          </div><!-- End Contact Info Card -->
 
-            <div class="info-item d-flex">
-              <i class="bi bi-envelope flex-shrink-0"></i>
-              <div>
-                <h3>Email Me</h3>
-                <p>mm.rezapour A.T ec.iut.ac DOT ir</p>
+          <!-- Right Column: Accessible Contact Form -->
+          <div class="col-lg-7">
+            <div class="contact-form-card">
+              <div class="contact-form-header">
+                <h3>Send a Direct Message</h3>
+                <p>Messages are delivered directly to my inbox. Please provide a clear subject line for faster response.</p>
               </div>
-            </div><!-- End Info Item -->
 
-          </div>
+              <form action="https://api.web3forms.com/submit" method="POST" id="contact-form" class="php-email-form">
 
+                <input type="hidden" name="access_key" value="954cac1d-3cf1-4494-aee7-a569273992f1">
+                <input type="checkbox" name="botcheck" class="hidden" style="display: none;" tabindex="-1" autocomplete="off">
 
-          <div class="col-lg-8">
-            <form action="https://api.web3forms.com/submit" method="POST" id="contact-form" class="php-email-form" data-aos="fade-up" data-aos-delay="200">
-              
-              <input type="hidden" name="access_key" value="954cac1d-3cf1-4494-aee7-a569273992f1">
-			  <input type="checkbox" name="botcheck" class="hidden" style="display: none;">
+                <div class="row g-3">
 
-              <div class="row gy-4">
+                  <div class="col-md-6">
+                    <label for="contact-name" class="contact-label">Full Name <span aria-hidden="true">*</span></label>
+                    <input type="text" id="contact-name" name="name" class="form-control" placeholder="e.g., Dr. / Eng. Sara Ahmadi" autocomplete="name" required>
+                  </div>
 
-                <div class="col-md-6">
-                  <input type="text" name="name" class="form-control" placeholder="Your Name" required="">
+                  <div class="col-md-6">
+                    <label for="contact-email" class="contact-label">Email Address <span aria-hidden="true">*</span></label>
+                    <input type="email" id="contact-email" name="email" class="form-control" placeholder="name@institution.edu" autocomplete="email" required>
+                  </div>
+
+                  <div class="col-md-6">
+                    <label for="contact-type" class="contact-label">Inquiry Category</label>
+                    <select id="contact-type" name="inquiry_type" class="form-select">
+                      <option value="Research Collaboration">Research Collaboration &amp; Grants</option>
+                      <option value="Thesis Supervision">Prospective Student / Thesis Supervision</option>
+                      <option value="Industry AI Project">Industrial AI &amp; Consulting</option>
+                      <option value="Editorial & Peer Review">Journal Editorial &amp; Peer Review</option>
+                      <option value="Course & Advising">Course &amp; Office Hours Inquiry</option>
+                      <option value="General">General Inquiry</option>
+                    </select>
+                  </div>
+
+                  <div class="col-md-6">
+                    <label for="contact-subject" class="contact-label">Subject <span aria-hidden="true">*</span></label>
+                    <input type="text" id="contact-subject" name="subject" class="form-control" placeholder="Concise topic of your message" required>
+                  </div>
+
+                  <div class="col-12">
+                    <label for="contact-message" class="contact-label">Message <span aria-hidden="true">*</span></label>
+                    <textarea id="contact-message" name="message" class="form-control" rows="6" placeholder="Please share relevant details, institutional affiliation, or project context..." required></textarea>
+                  </div>
+
+                  <div class="col-12">
+                    <div class="loading" id="form-loading" role="status" aria-live="polite" style="display: none;">Sending your message...</div>
+                    <div class="error-message" id="form-error" role="alert" aria-live="assertive" style="display: none;"></div>
+                    <div class="sent-message" id="form-success" role="status" aria-live="polite" style="display: none;">Your message has been sent successfully. Thank you for reaching out!</div>
+                  </div>
+
+                  <div class="col-12 contact-submit-row">
+                    <button type="submit" class="contact-submit-btn">
+                      <i class="bi bi-send" aria-hidden="true"></i>
+                      <span>Send Message</span>
+                    </button>
+                  </div>
+
                 </div>
-
-                <div class="col-md-6 ">
-                  <input type="email" class="form-control" name="email" placeholder="Your Email" required="">
-                </div>
-
-                <div class="col-md-12">
-                  <input type="text" class="form-control" name="subject" placeholder="Subject" required="">
-                </div>
-
-                <div class="col-md-12">
-                  <textarea class="form-control" name="message" rows="6" placeholder="Message" required=""></textarea>
-                </div>
-
-                <div class="col-md-12 text-center">
-                  <div class="loading" id="form-loading" style="display: none;">Loading</div>
-                  <div class="error-message" id="form-error" style="display: none;"></div>
-                  <div class="sent-message" id="form-success" style="display: none;">Your message has been sent. Thank you!</div>
-
-                  <button type="submit">Send Message</button>
-                </div>
-
-              </div>
-            </form>
+              </form>
+            </div>
           </div><!-- End Contact Form -->
 
         </div>
@@ -1199,10 +1771,15 @@
 
   </main>
 
-	<footer id="footer" class="footer position-relative light-background">
+	 <footer id="footer" class="footer position-relative light-background">
 		<div class="container">
-		  <h3 class="sitename">Dr. Mohammad Mahdi Rezapour</h3>
-		  <p>Assistant Professor of Software Engineering, University of Isfahan — NLP, LLMs &amp; Video Game AI</p>
+		  <div class="footer-profile">
+			<img src="assets/img/mohammad-mahdi-rezapour.webp" width="92" height="92" loading="lazy" decoding="async" class="footer-profile-img" alt="Dr. Mohammad Mahdi Rezapour">
+			<div class="footer-profile-text">
+			  <h3 class="sitename">Dr. Mohammad Mahdi Rezapour</h3>
+			  <p>Assistant Professor of Software Engineering, University of Isfahan — NLP, LLMs &amp; Video Game AI</p>
+			</div>
+		  </div>
 		  <div class="social-links d-flex justify-content-center">
 			<a href="https://scholar.google.com/citations?user=1r-O1xIAAAAJ&hl=en&oi=ao" title="Google Scholar" target="_blank" rel="noopener"><i class="bi bi-google"></i></a>
 			<a href="https://x.com/mm_rezapour" title="X (Twitter)" target="_blank" rel="noopener"><i class="bi bi-twitter-x"></i></a>
@@ -1255,6 +1832,16 @@
 		  window.Typed.prototype = OriginalTyped.prototype;
 		}
 	  </script>
+	  
+		<script>
+			// کاهش offset پیش‌فرض AOS از 120 به 20 برای جلوگیری از جا ماندن بخش‌های انتهای صفحه
+			if (window.AOS && typeof window.AOS.init === 'function') {
+			  const originalAosInit = window.AOS.init.bind(window.AOS);
+			  window.AOS.init = function (options) {
+				return originalAosInit(Object.assign({ offset: 20 }, options || {}));
+			  };
+			}
+		</script>
 
   <!-- Main JS File -->
   <script src="assets/js/main.js"></script>
@@ -1339,24 +1926,56 @@
 	  });
 	</script>
 	
-	<script>
-	  document.addEventListener('DOMContentLoaded', () => {
-		const refreshAOS = () => {
-		  if (typeof AOS !== 'undefined') {
-			AOS.refresh();
-		  }
-		};
+<script>
+    document.addEventListener('DOMContentLoaded', () => {
+      let refreshTimer = null;
+      const scheduleAosRefresh = () => {
+        if (typeof AOS === 'undefined') return;
+        clearTimeout(refreshTimer);
+        refreshTimer = setTimeout(() => {
+          AOS.refresh();
+        }, 120);
+      };
 
-		// Refresh once Isotope images finish laying out
-		const grid = document.querySelector('.isotope-container');
-		if (grid && typeof imagesLoaded !== 'undefined') {
-		  imagesLoaded(grid, refreshAOS);
-		}
+      // ۱. بازمحاسبه خودکار AOS با هرگونه تغییر ارتفاع (فیلتر Isotope، لود فونت‌ها و تصاویر Lazy)
+      const mainEl = document.querySelector('main');
+      if (mainEl && 'ResizeObserver' in window) {
+        const mainResizeObserver = new ResizeObserver(scheduleAosRefresh);
+        mainResizeObserver.observe(mainEl);
+      }
 
-		// Quick fallback refresh without waiting for external fonts/scripts
-		setTimeout(refreshAOS, 600);
-	  });
-	</script>
+      if (document.fonts && document.fonts.ready) {
+        document.fonts.ready.then(scheduleAosRefresh);
+      }
+
+      const grid = document.querySelector('.isotope-container');
+      if (grid && typeof imagesLoaded !== 'undefined') {
+        imagesLoaded(grid, scheduleAosRefresh);
+      }
+
+      // ۲. شبکه ایمنی با IntersectionObserver: هیچ بخشی در دید کاربر نباید روی opacity: 0 باقی بماند
+      if ('IntersectionObserver' in window) {
+        const aosElements = document.querySelectorAll('[data-aos]');
+        const aosFallbackObserver = new IntersectionObserver(
+          (entries, observer) => {
+            entries.forEach((entry) => {
+              if (!entry.isIntersecting) return;
+              const el = entry.target;
+              setTimeout(() => {
+                if (!el.classList.contains('aos-animate')) {
+                  el.classList.add('aos-animate', 'aos-force-visible');
+                }
+                observer.unobserve(el);
+              }, 180);
+            });
+          },
+          { threshold: 0.01 }
+        );
+
+        aosElements.forEach((el) => aosFallbackObserver.observe(el));
+      }
+    });
+  </script>
 	
 	
 <script>

@@ -12,6 +12,7 @@
 
   <!-- Canonical & Bidirectional Hreflang -->
   <link rel="canonical" href="https://mehdirezapour.ir/fa" />
+  <link rel="preload" as="image" href="assets/img/hero-bg.jpg" fetchpriority="high">
   <link rel="alternate" hreflang="fa" href="https://mehdirezapour.ir/fa" />
   <link rel="alternate" hreflang="en" href="https://mehdirezapour.ir/" />
   <link rel="alternate" hreflang="x-default" href="https://mehdirezapour.ir/" />
@@ -89,6 +90,10 @@
         "isPartOf": {
           "@id": "https://mehdirezapour.ir/#website"
         },
+		"primaryImageOfPage": {
+		  "@type": "ImageObject",
+		  "url": "https://mehdirezapour.ir/assets/img/profile-img.jpg"
+		},		
         "mainEntity": {
           "@id": "https://mehdirezapour.ir/#person"
         }
@@ -134,6 +139,46 @@
           { "@type": "CollegeOrUniversity", "name": "دانشگاه اصفهان" },
           { "@type": "CollegeOrUniversity", "name": "دانشگاه صنعتی اصفهان" },
           { "@type": "CollegeOrUniversity", "name": "دانشگاه ملایر" }
+        ],
+		"award": "رتبه اول آموزشی دوره دکتری مهندسی کامپیوتر، دانشگاه اصفهان",
+        "telephone": "+98-31-37934537",
+        "workLocation": {
+          "@type": "Place",
+          "name": "دانشکده مهندسی کامپیوتر دانشگاه اصفهان",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "اتاق ۱۱۷، دانشکده مهندسی کامپیوتر، خیابان هزارجریب",
+            "addressLocality": "اصفهان",
+            "addressCountry": "IR"
+          }
+        },
+        "hasCredential": [
+          {
+            "@type": "EducationalOccupationalCredential",
+            "credentialCategory": "degree",
+            "name": "دکتری مهندسی کامپیوتر (نرم‌افزار)",
+            "recognizedBy": { "@id": "https://mehdirezapour.ir/#university-of-isfahan" }
+          },
+          {
+            "@type": "EducationalOccupationalCredential",
+            "credentialCategory": "degree",
+            "name": "کارشناسی ارشد مهندسی کامپیوتر",
+            "dateCreated": "2016",
+            "recognizedBy": {
+              "@type": "CollegeOrUniversity",
+              "name": "دانشگاه صنعتی اصفهان"
+            }
+          },
+          {
+            "@type": "EducationalOccupationalCredential",
+            "credentialCategory": "degree",
+            "name": "کارشناسی مهندسی کامپیوتر",
+            "dateCreated": "2014",
+            "recognizedBy": {
+              "@type": "CollegeOrUniversity",
+              "name": "دانشگاه ملایر"
+            }
+          }
         ],
         "knowsAbout": [
           "پردازش زبان طبیعی",
@@ -228,6 +273,95 @@
     ]
   }
   </script>
+  
+  <!-- Structured Data: University Courses Taught (Persian) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ItemList",
+    "@id": "https://mehdirezapour.ir/fa#courses",
+    "name": "دروس تدریس‌شده توسط دکتر محمد مهدی رضاپور در دانشگاه اصفهان",
+    "inLanguage": "fa",
+    "url": "https://mehdirezapour.ir/fa#services",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "item": {
+          "@type": "Course",
+          "name": "یادگیری عمیق و هوش مصنوعی مولد",
+          "description": "درس تحصیلات تکمیلی شامل بررسی شبکه‌های عصبی چندلایه، هوش مصنوعی مولد (Generative AI)، مدل‌های زبانی بزرگ (LLMs) و پیاده‌سازی معماری ترنسفورمر.",
+          "educationalLevel": "تحصیلات تکمیلی (کارشناسی ارشد و دکتری)",
+          "inLanguage": "fa",
+          "provider": { "@id": "https://mehdirezapour.ir/#university-of-isfahan" },
+          "instructor": { "@id": "https://mehdirezapour.ir/#person" }
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "item": {
+          "@type": "Course",
+          "name": "طراحی بازی‌های رایانه‌ای",
+          "description": "آموزش چرخه کامل خلق بازی‌های ویدیویی از ایده‌پردازی و طراحی مکانیک‌ها تا برنامه‌نویسی هسته بازی و طراحی تعاملی همراه با پروژه‌های عملی.",
+          "inLanguage": "fa",
+          "provider": { "@id": "https://mehdirezapour.ir/#university-of-isfahan" },
+          "instructor": { "@id": "https://mehdirezapour.ir/#person" }
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "item": {
+          "@type": "Course",
+          "name": "بازیابی اطلاعات (Information Retrieval)",
+          "description": "بررسی علم جستجو در کلان‌مجموعه‌های متنی و سازوکار موتورهای جستجوی مدرن؛ شامل نمایه‌سازی، پردازش پرس‌وجو، الگوریتم‌های رتبه‌بندی و معیارهای دقت و فراخوانی.",
+          "inLanguage": "fa",
+          "provider": { "@id": "https://mehdirezapour.ir/#university-of-isfahan" },
+          "instructor": { "@id": "https://mehdirezapour.ir/#person" }
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 4,
+        "item": {
+          "@type": "Course",
+          "name": "مبانی علوم داده",
+          "description": "آشنایی با چرخه کامل تحلیل داده شامل پاک‌سازی و آماده‌سازی داده، مصورسازی، تحلیل‌های آماری و مبانی یادگیری ماشین.",
+          "inLanguage": "fa",
+          "provider": { "@id": "https://mehdirezapour.ir/#university-of-isfahan" },
+          "instructor": { "@id": "https://mehdirezapour.ir/#person" }
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 5,
+        "item": {
+          "@type": "Course",
+          "name": "مبانی طراحی پایگاه داده",
+          "description": "آموزش اصول مهندسی طراحی پایگاه‌های داده کارآمد و پایدار؛ شامل مدل‌سازی مفهومی، تکنیک‌های نرمال‌سازی و بهینه‌سازی کارایی.",
+          "inLanguage": "fa",
+          "provider": { "@id": "https://mehdirezapour.ir/#university-of-isfahan" },
+          "instructor": { "@id": "https://mehdirezapour.ir/#person" }
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 6,
+        "item": {
+          "@type": "Course",
+          "name": "برنامه‌نویسی پایتون",
+          "description": "ایجاد تسلط عملی بر زبان پایتون شامل ساختارهای داده، کنترل جریان، توابع ماژولار و اصول برنامه‌نویسی شی‌ءگرا (OOP).",
+          "inLanguage": "fa",
+          "provider": { "@id": "https://mehdirezapour.ir/#university-of-isfahan" },
+          "instructor": { "@id": "https://mehdirezapour.ir/#person" }
+        }
+      }
+    ]
+  }
+  </script>
+  
+  
 </head>
 
 <body class="index-page">
@@ -258,29 +392,51 @@
   <main class="main">
 
 <!-- Hero Section -->
-    <section id="hero" class="hero section light-background">
+    <section id="hero" class="hero section light-background" aria-labelledby="hero-name-fa">
 
-      <img src="assets/img/hero-bg.jpg" alt="" fetchpriority="high" decoding="async">
-	  
-<div class="hero-cloud-light" aria-hidden="true"></div>
-<div class="hero-atmosphere" aria-hidden="true">
-  <div class="flare-stage">
-    <canvas id="daylightFlareCanvas" width="640" height="400"></canvas>
-  </div>
-</div>
+      <img src="assets/img/hero-bg.jpg" alt="" aria-hidden="true" fetchpriority="high" decoding="sync">
+
+      <div class="hero-cloud-light" aria-hidden="true"></div>
+      <div class="hero-atmosphere" aria-hidden="true">
+        <div class="flare-stage">
+          <canvas id="daylightFlareCanvas" width="640" height="400"></canvas>
+        </div>
+      </div>
 
       <div class="container-fluid px-3 px-lg-5">
         <div class="row justify-content-start">
-          <div class="col-12 col-md-4">
+          <div class="col-12 col-sm-10 col-md-8 col-lg-6 col-xl-5">
             <div class="hero-box">
               <div class="hero-box-inner">
-                <h1>محمد مهدی رضاپور</h1>
-                <p>استادیار مهندسی نرم‌افزار | <span class="typed" data-typed-items="پژوهشگر NLP و LLM,توسعه‌دهنده و پژوهشگر بازی‌های ویدیویی,متخصص هوش مصنوعی">پژوهشگر NLP و LLM</span></p>
-                <div class="social-links">
-                  <a href="https://scholar.google.com/citations?user=1r-O1xIAAAAJ&hl=en&oi=ao" title="گوگل اسکالر (Google Scholar)" target="_blank" rel="noopener"><i class="bi bi-google"></i></a>
-                  <a href="https://x.com/mm_rezapour" title="ایکس (X)" target="_blank" rel="noopener"><i class="bi bi-twitter-x"></i></a>
-                  <a href="https://orcid.org/0000-0002-4233-2412" title="ORCID" target="_blank" rel="noopener"><i class="bi bi-journal-check"></i></a>
-                  <a href="https://www.researchgate.net/profile/Mohammad-Mahdi-Rezapour" title="ریسرچ‌گیت (ResearchGate)" target="_blank" rel="noopener"><i class="bi bi-mortarboard"></i></a>
+                <span class="hero-affiliation">
+                  <i class="bi bi-mortarboard-fill" aria-hidden="true"></i>
+                  دانشکده مهندسی کامپیوتر • دانشگاه اصفهان
+                </span>
+
+                <h1 id="hero-name-fa">دکتر محمد مهدی رضاپور</h1>
+
+                <p class="hero-subtitle">
+                  استادیار مهندسی نرم‌افزار |
+                  <span class="typed" data-typed-items="پژوهشگر NLP و مدل‌های زبانی بزرگ, پژوهشگر و توسعه‌دهنده بازی‌های ویدیویی, متخصص هوش مصنوعی صنعتی">پژوهشگر NLP و مدل‌های زبانی بزرگ</span>
+                </p>
+
+                <div class="hero-actions">
+                  <a href="#resume" class="hero-btn hero-btn--primary">
+                    <i class="bi bi-journal-text" aria-hidden="true"></i>
+                    <span>مقالات و رزومه</span>
+                  </a>
+                  <a href="#contact" class="hero-btn hero-btn--outline">
+                    <i class="bi bi-envelope" aria-hidden="true"></i>
+                    <span>تماس و همکاری</span>
+                  </a>
+                </div>
+
+                <div class="social-links" aria-label="پروفایل‌های علمی و تخصصی">
+                  <a href="https://scholar.google.com/citations?user=1r-O1xIAAAAJ&hl=en&oi=ao" title="گوگل اسکالر (Google Scholar)" aria-label="پروفایل گوگل اسکالر" target="_blank" rel="noopener"><i class="bi bi-google" aria-hidden="true"></i></a>
+                  <a href="https://orcid.org/0000-0002-4233-2412" title="ORCID" aria-label="پروفایل ORCID" target="_blank" rel="noopener"><i class="bi bi-journal-check" aria-hidden="true"></i></a>
+                  <a href="https://www.researchgate.net/profile/Mohammad-Mahdi-Rezapour" title="ریسرچ‌گیت (ResearchGate)" aria-label="پروفایل ریسرچ‌گیت" target="_blank" rel="noopener"><i class="bi bi-mortarboard" aria-hidden="true"></i></a>
+                  <a href="https://github.com/mm-rezapour" title="گیت‌هاب (GitHub)" aria-label="پروفایل گیت‌هاب" target="_blank" rel="noopener"><i class="bi bi-github" aria-hidden="true"></i></a>
+                  <a href="https://x.com/mm_rezapour" title="ایکس (X)" aria-label="صفحه ایکس" target="_blank" rel="noopener"><i class="bi bi-twitter-x" aria-hidden="true"></i></a>
                 </div>
               </div>
             </div>
@@ -290,74 +446,192 @@
 
     </section><!-- /Hero Section -->
 
-    <!-- About Section -->
-    <section id="about" class="about section">
+<!-- About Section -->
+    <section id="about" class="about section" aria-labelledby="about-heading-fa">
 
       <!-- Section Title -->
       <div class="container section-title" data-aos="fade-up">
-       <h2>درباره من</h2>
+        <h2 id="about-heading-fa">درباره من</h2>
+        <p>معرفی علمی، مسیر تحصیلی و محورهای اصلی پژوهش و توسعه</p>
       </div><!-- End Section Title -->
-	  <div class="container" data-aos="fade-up">
 
-		<p>سلام، خوش آمدید! من محمد مهدی رضاپور هستم، عضو هیئت علمی دانشکده مهندسی کامپیوتر دانشگاه اصفهان. مسیر آکادمیک من در رشته مهندسی کامپیوتر با اخذ مدرک کارشناسی از دانشگاه ملایر (۲۰۱۴) آغاز شد و در ادامه، مقطع کارشناسی ارشد را در دانشگاه صنعتی اصفهان (۲۰۱۶) تحت هدایت دکتر مازیار پالهنگ با موفقیت پشت سر گذاشتم. سپس دوره دکتری خودم را در دانشگاه اصفهان، با کسب رتبه اول آموزشی و انتشار 3 مقاله در مجلات Q1 (شامل یک مقاله در مجلات یک درصد برتر) و تحت راهنمایی دکتر محمدعلی نعمت‌بخش و دکتر افسانه فاطمی در آزمایشگاه کلان داده (BigData) به پایان رساندم.</p>
-		
-		<p>بیش از یک دهه است که تمرکز حرفه‌ای من در زمینه داده‌کاوی و توسعه راهکارهای هوش مصنوعی معطوف شده است؛ مسیری که طیف وسیعی از چالش‌ها، از تحلیل بازی‌های آنلاین و شبکه‌های اجتماعی گرفته تا بهینه‌سازی در صنایع سنگین همچون فولاد را در بر می‌گیرد. اما دنیای من تنها به دانشگاه محدود نمی‌شود؛ اشتیاق من به خلق دنیاهای مجازی باعث شده تا به عنوان یک توسعه‌دهنده بازی مستقل نیز فعالیت داشته باشم و با بهره‌گیری از ابزارهایی نظیر CryEngine، چندین پروژه بزرگ را با موفقیت اجرا کنم. </p>
-		
-        <p>علایق پژوهشی اصلی من در حال حاضر حول محورهای زیر است (اگرچه همیشه در حال بررسی موضوعات جدید هستم):</p>
-		<ul>
-		  <li>پردازش زبان طبیعی (NLP) و مدل‌های زبانی بزرگ (LLMs)</li>
-		  <li>هوش مصنوعی در بازی‌های رایانه‌ای و تحلیل رفتار بازیکن</li>
-		  <li>بازیابی اطلاعات (Information Retrieval) و سیستم‌های جستجوی معنایی</li>
-		  <li>هوش مصنوعی صنعتی و داده‌کاوی در مقیاس کلان</li>
-		</ul>
-	   </div>
+      <div class="container">
 
-
-      
-
-      <div class="container" data-aos="fade-up" data-aos-delay="100">
-
-        <div class="row gy-4 justify-content-center">
+        <!-- بخش بالا: پرتره اختصاصی + معرفی علمی و اجرایی -->
+        <div class="row gy-4 align-items-center about-hero-row" data-aos="fade-up" data-aos-delay="100">
           <div class="col-lg-4">
-            <img src="assets/img/profile-img.jpg" loading="lazy" decoding="async" class="img-fluid" alt="تصویر پرتره دکتر محمد مهدی رضاپور، استادیار مهندسی نرم‌افزار">
+            <div class="about-photo-wrap">
+              <div class="about-photo-frame">
+                <div class="about-photo-inner">
+                  <img src="assets/img/profile-img.jpg" loading="lazy" decoding="async" alt="تصویر پرتره دکتر محمد مهدی رضاپور، استادیار دانشکده مهندسی کامپیوتر دانشگاه اصفهان">
+                </div>
+              </div>
+            </div>
           </div>
-			<div class="col-lg-8 content">
-			  <h2>استادیار مهندسی کامپیوتر | پژوهشگر پردازش زبان طبیعی (NLP) و هوش مصنوعی بازی‌های رایانه‌ای</h2>
-			  <p class="fst-italic py-3">
 
-			  </p>
-			  <div class="row">
-				<div class="col-lg-6">
-				  <ul>
-					<li><i class="bi bi-chevron-left"></i> <strong>تاریخ تولد:</strong> <span>۶ دی ۱۳۷۰</span></li>
-					<li><i class="bi bi-chevron-left"></i> <strong>مدرک:</strong> <span>دکتری مهندسی کامپیوتر (نرم‌افزار)</span></li>
-					<li><i class="bi bi-chevron-left"></i> <strong>ایمیل:</strong> <span>mm.rezapour AT ec.iut.ac DOT ir</span></li>
-					<li><i class="bi bi-chevron-left"></i> <strong>تلفن:</strong> <span>۹۸۳۱۳۷۹۳۴۵۳۷+</span></li>
-					<li><i class="bi bi-chevron-left"></i> <strong>شهر:</strong> <span>اصفهان، ایران</span></li>
-				  </ul>
-				</div>
-				<div class="col-lg-6">
-				  <ul>
-					<li><i class="bi bi-chevron-left"></i> <strong>آدرس:</strong> <a href="https://comp.ui.ac.ir/" target="_blank">وب‌سایت</a></li>
-					<li><i class="bi bi-chevron-left"></i> <strong>برنامه هفتگی:</strong> <a href="https://comp.ui.ac.ir/" target="_blank">مشاهده برنامه (PDF)</a></li>
-					<li><i class="bi bi-chevron-left"></i> <strong>ریسرچ‌گیت:</strong> <a href="https://www.researchgate.net/profile/Mohammad-Mahdi-Rezapour" target="_blank">فعالیت‌های پژوهشی</a></li>
-					<li><i class="bi bi-chevron-left"></i> <strong>گوگل اسکالر:</strong> <a href="https://scholar.google.com/citations?user=1r-O1xIAAAAJ&hl=en&oi=ao" target="_blank">آخرین مقالات</a></li>
-					<li><i class="bi bi-chevron-left"></i> <strong>مدیوم:</strong> <a href="https://medium.com/@mm-rezapour" target="_blank">آخرین یادداشت‌ها</a></li>
-					<li><i class="bi bi-chevron-left"></i> <strong>ORCID:</strong> <a href="https://orcid.org/0000-0002-4233-2412" target="_blank">داوری‌ مجلات</a></li>
-					<li><i class="bi bi-chevron-left"></i> <strong>وضعیت پروژه:</strong> <span>آماده همکاری</span></li>
-				  </ul>
-				</div>
-			  </div>
-			  <p class="py-3">
-				اطلاعات دقیق در مورد انتشارات من را می‌توانید در گوگل اسکالر (آخرین مقالات) و ریسرچ‌گیت (کلیه فعالیت‌های پژوهشی) بیابید. پروفایل ORCID من سوابق داوری برای مجلات علمی و همکاری‌های ویراستاری را نشان می‌دهد. برای مطالعه آخرین یادداشت‌هایم می‌توانید به صفحه مدیوم من مراجعه کنید و جهت برقراری ارتباط، از طریق ایمیل با من در تماس باشید یا برنامه هفتگی دانشگاه اصفهان را بررسی نمایید. در حال حاضر آماده پذیرش پروژه‌های جدید هستم.
-			  </p>
-			</div>
-        </div>
+          <div class="col-lg-8">
+            <div class="about-lead">
+              <span class="about-kicker">عضو هیئت علمی • دانشگاه اصفهان</span>
+              <h3 class="about-subtitle">دکتر محمد مهدی رضاپور</h3>
+              <p class="about-role">
+                استادیار دانشکده مهندسی کامپیوتر (گروه نرم‌افزار) — متخصص پردازش زبان طبیعی (NLP)، مدل‌های زبانی بزرگ (LLM) و هوش مصنوعی در بازی‌های رایانه‌ای
+              </p>
+
+              <div class="about-bio">
+                <p>
+                  عضو هیئت علمی دانشکده مهندسی کامپیوتر دانشگاه اصفهان هستم و پژوهش‌هایم بر پیوند میان <strong>پردازش زبان طبیعی (NLP)</strong>، <strong>مدل‌های زبانی بزرگ</strong> و <strong>سامانه‌های هوشمند تعاملی</strong> متمرکز است. دوره دکتری خود را با کسب رتبه اول آموزشی و انتشار ۳ مقاله در مجلات Q1 (شامل یک مقاله در مجلات یک درصد برتر) تحت راهنمایی دکتر محمدعلی نعمت‌بخش و دکتر افسانه فاطمی در آزمایشگاه کلان‌داده (BigData) دانشگاه اصفهان به پایان رساندم.
+                </p>
+                <p>
+                  بیش از یک دهه تمرکز حرفه‌ای من بر داده‌کاوی و توسعه راهکارهای عملی هوش مصنوعی بوده است؛ مسیری که از تحلیل رفتار بازیکنان در بازی‌های آنلاین و شبکه‌های اجتماعی تا بهینه‌سازی فرآیندها در صنایع سنگین همچون صنعت فولاد را در بر می‌گیرد. در کنار فعالیت دانشگاهی، به عنوان توسعه‌دهنده مستقل بازی نیز با بهره‌گیری از موتورهایی نظیر CryEngine چندین پروژه بزرگ را با موفقیت اجرا کرده‌ام.
+                </p>
+              </div>
+
+              <!-- وضعیت همکاری و لینک دانشکده -->
+              <div class="about-quick-status">
+                <span class="about-status-pill">
+                  <i class="bi bi-check-circle-fill" aria-hidden="true"></i>
+                  آماده همکاری در پروژه‌های پژوهشی و صنعتی
+                </span>
+                <a href="https://comp.ui.ac.ir/" target="_blank" rel="noopener" class="about-dept-link">
+                  <i class="bi bi-building" aria-hidden="true"></i>
+                  <span>دانشکده مهندسی کامپیوتر دانشگاه اصفهان</span>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div><!-- End Top Block -->
+
+        <!-- بخش میانی: محورهای اصلی پژوهش -->
+        <div class="about-subblock" data-aos="fade-up" data-aos-delay="150">
+          <h3 class="about-block-title">محورهای اصلی پژوهش</h3>
+          <div class="row g-3">
+            <div class="col-md-6 col-lg-3">
+              <div class="about-focus-card">
+                <i class="bi bi-chat-square-text" aria-hidden="true"></i>
+                <h4>پردازش زبان طبیعی و LLMها</h4>
+                <p>تحلیل هیجانی متون و چت، تنظیم دقیق مدل‌های ترنسفورمر و کاربردهای مدل‌های زبانی بزرگ.</p>
+              </div>
+            </div>
+            <div class="col-md-6 col-lg-3">
+              <div class="about-focus-card">
+                <i class="bi bi-controller" aria-hidden="true"></i>
+                <h4>هوش مصنوعی در بازی‌ها</h4>
+                <p>تنظیم پویای سختی بازی (ChatDDA)، ارزیابی پنهان مهارت و مدل‌سازی رفتار بازیکنان.</p>
+              </div>
+            </div>
+            <div class="col-md-6 col-lg-3">
+              <div class="about-focus-card">
+                <i class="bi bi-search" aria-hidden="true"></i>
+                <h4>بازیابی اطلاعات و جستجوی معنایی</h4>
+                <p>معماری‌های جستجوی عصبی اسناد، مدل‌های رتبه‌بندی و بهینه‌سازی بازخورد ارتباط.</p>
+              </div>
+            </div>
+            <div class="col-md-6 col-lg-3">
+              <div class="about-focus-card">
+                <i class="bi bi-gear-wide-connected" aria-hidden="true"></i>
+                <h4>هوش مصنوعی صنعتی و داده‌کاوی</h4>
+                <p>بهینه‌سازی بلادرنگ خطوط تولید و بینایی ماشین در صنعت فولاد و نسل چهارم صنعت.</p>
+              </div>
+            </div>
+          </div>
+        </div><!-- End Research Focus -->
+
+        <!-- بخش پایانی: سوابق تحصیلی و پروفایل‌های علمی -->
+        <div class="row g-4 about-subblock" data-aos="fade-up" data-aos-delay="200">
+          <!-- تحصیلات دانشگاهی -->
+          <div class="col-lg-6">
+            <div class="about-panel">
+              <h3 class="about-block-title">تحصیلات دانشگاهی</h3>
+              <ul class="about-edu-list">
+                <li>
+                  <div class="about-edu-badge">دکتری</div>
+                  <div>
+                    <strong>مهندسی کامپیوتر (نرم‌افزار)</strong>
+                    <span>دانشگاه اصفهان — رتبه اول آموزشی (آزمایشگاه BigData؛ اساتید راهنما: دکتر نعمت‌بخش و دکتر فاطمی)</span>
+                  </div>
+                </li>
+                <li>
+                  <div class="about-edu-badge">ارشد</div>
+                  <div>
+                    <strong>مهندسی کامپیوتر (نرم‌افزار)</strong>
+                    <span>دانشگاه صنعتی اصفهان (۱۳۹۵ / ۲۰۱۶) — استاد راهنما: دکتر مازیار پالهنگ</span>
+                  </div>
+                </li>
+                <li>
+                  <div class="about-edu-badge">کارشناسی</div>
+                  <div>
+                    <strong>مهندسی کامپیوتر (نرم‌افزار)</strong>
+                    <span>دانشگاه ملایر (۱۳۹۳ / ۲۰۱۴)</span>
+                  </div>
+                </li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- پروفایل‌های پژوهشی و اطلاعات تماس -->
+          <div class="col-lg-6">
+            <div class="about-panel">
+              <h3 class="about-block-title">پروفایل‌های پژوهشی و ارتباط مستقیم</h3>
+              <ul class="about-info-grid">
+                <li>
+                  <i class="bi bi-geo-alt" aria-hidden="true"></i>
+                  <div>
+                    <span class="info-label">موقعیت</span>
+                    <span class="info-value">اصفهان، ایران</span>
+                  </div>
+                </li>
+                <li>
+                  <i class="bi bi-envelope" aria-hidden="true"></i>
+                  <div>
+                    <span class="info-label">ایمیل دانشگاهی</span>
+                    <span class="info-value" dir="ltr">mm.rezapour AT ec.iut.ac DOT ir</span>
+                  </div>
+                </li>
+                <li>
+                  <i class="bi bi-telephone" aria-hidden="true"></i>
+                  <div>
+                    <span class="info-label">تلفن دفتر</span>
+                    <span class="info-value" dir="ltr">+98 31 3793 4537</span>
+                  </div>
+                </li>
+                <li>
+                  <i class="bi bi-calendar3" aria-hidden="true"></i>
+                  <div>
+                    <span class="info-label">برنامه هفتگی</span>
+                    <a href="https://comp.ui.ac.ir/" target="_blank" rel="noopener" class="info-link">مشاهده برنامه هفتگی دانشکده (PDF)</a>
+                  </div>
+                </li>
+              </ul>
+
+              <div class="about-profile-links" aria-label="پیوند به پروفایل‌های علمی و تخصصی">
+                <a href="https://scholar.google.com/citations?user=1r-O1xIAAAAJ&hl=en&oi=ao" target="_blank" rel="noopener" class="about-profile-chip">
+                  <i class="bi bi-google" aria-hidden="true"></i>
+                  <span>گوگل اسکالر (مقالات)</span>
+                </a>
+                <a href="https://orcid.org/0000-0002-4233-2412" target="_blank" rel="noopener" class="about-profile-chip">
+                  <i class="bi bi-journal-check" aria-hidden="true"></i>
+                  <span>ORCID (سوابق داوری)</span>
+                </a>
+                <a href="https://www.researchgate.net/profile/Mohammad-Mahdi-Rezapour" target="_blank" rel="noopener" class="about-profile-chip">
+                  <i class="bi bi-mortarboard" aria-hidden="true"></i>
+                  <span>ریسرچ‌گیت</span>
+                </a>
+                <a href="https://github.com/mm-rezapour" target="_blank" rel="noopener" class="about-profile-chip">
+                  <i class="bi bi-github" aria-hidden="true"></i>
+                  <span>گیت‌هاب (GitHub)</span>
+                </a>
+                <a href="https://medium.com/@mm-rezapour" target="_blank" rel="noopener" class="about-profile-chip">
+                  <i class="bi bi-medium" aria-hidden="true"></i>
+                  <span>یادداشت‌های مدیوم</span>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div><!-- End Bottom Block -->
 
       </div>
 
     </section><!-- /About Section -->
-
 
 
 <!-- News Section -->
@@ -734,158 +1008,316 @@
     </section><!-- /Resume Section -->
 
 
-    <!-- Portfolio Section -->
-    <section id="portfolio" class="portfolio section">
+<!-- Portfolio Section -->
+    <section id="portfolio" class="portfolio section" aria-labelledby="portfolio-heading-fa">
 
       <!-- Section Title -->
       <div class="container section-title" data-aos="fade-up">
-        <h2>پروژه‌ها</h2>
+        <h2 id="portfolio-heading-fa">پروژه‌ها و دستاوردهای پژوهشی</h2>
+        <p>سامانه‌های هوش مصنوعی، نمونه‌های اولیه پردازش زبان طبیعی، پروژه‌های صنعتی و بازی‌های رایانه‌ای</p>
       </div><!-- End Section Title -->
-	  <div class="container" data-aos="fade-up">
-        <p>این بخش شامل پروژه‌های مختلفی است که توسط من و دانشجویانم انجام شده است. تمرکز کارهای اخیر من عمدتاً بر روی هوش مصنوعی با کاربردهایی در بازی‌های رایانه‌ای، شبکه‌های اجتماعی و صنعت فولاد بوده است. با این حال، من همچنین بیش از ۱۳ سال تجربه در طراحی و توسعه بازی‌های ویدئویی (به ویژه بازی‌های جدی) دارم که نمونه‌هایی از آن‌ها را در اینجا خواهید دید. علاوه بر این، پروژه‌های دانشجویی در زمینه توسعه سیستم‌های بازیابی اطلاعات مجهز به قابلیت‌های جستجوی معنایی را سرپرستی کرده‌ام.</p>
 
-        <div class="isotope-layout" data-default-filter="*" data-layout="masonry" data-sort="original-order">
+      <div class="container">
+        <p class="portfolio-intro" data-aos="fade-up">
+          مجموعه زیر گزیده‌ای از سامانه‌های تحقیقاتی، پروژه‌های صنعتی (از جمله قراردادهای پژوهشی با شرکت فولاد مبارکه اصفهان) و آثار تعاملی است که توسط اینجانب یا تحت سرپرستی بنده در دانشگاه اصفهان اجرا شده است. افزون بر پژوهش‌های متمرکز بر هوش مصنوعی در بازی‌های ویدیویی، بازیابی معنایی اطلاعات و صنعت نسل چهارم، بیش از ۱۳ سال تجربه در طراحی و تولید بازی‌های رایانه‌ای و بازی‌های جدی نیز در این بخش منعکس شده است.
+        </p>
 
-          <ul class="portfolio-filters isotope-filters" data-aos="fade-up" data-aos-delay="100">
-            <li data-filter="*" class="filter-active">همه</li>
-            <li data-filter=".filter-app">بازی‌های ویدئویی من</li>
-            <li data-filter=".filter-app02">بازی‌های دانشجویان من</li>
-            <li data-filter=".filter-product">پردازش زبان طبیعی (NLP)</li>
-            <li data-filter=".filter-branding">صنعت نسل ۴ (Industry 4.0)</li>
+        <div class="isotope-layout" data-default-filter="*" data-layout="fitRows" data-sort="original-order">
+
+          <ul class="portfolio-filters isotope-filters" data-aos="fade-up" data-aos-delay="100" aria-label="فیلتر پروژه‌ها بر اساس حوزه تخصصی">
+            <li data-filter="*" class="filter-active"><button type="button" class="portfolio-filter-btn">همه پروژه‌ها</button></li>
+            <li data-filter=".filter-product"><button type="button" class="portfolio-filter-btn">پردازش زبان طبیعی و هوش مصنوعی بازی</button></li>
+            <li data-filter=".filter-branding"><button type="button" class="portfolio-filter-btn">صنعت نسل ۴ (Industry 4.0)</button></li>
+            <li data-filter=".filter-app"><button type="button" class="portfolio-filter-btn">بازی‌های جدی و مستقل من</button></li>
+            <li data-filter=".filter-app02"><button type="button" class="portfolio-filter-btn">بازی‌های دانشجویان من</button></li>
           </ul><!-- End Portfolio Filters -->
 
           <div class="row gy-4 isotope-container" data-aos="fade-up" data-aos-delay="200">
 
-            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-app">
-              <img src="assets/img/m-portfolio/m-portfolio-1.webp" loading="lazy" decoding="async" class="img-fluid" alt="اسکرین‌شات از یک بازی جدی نظامی در سبک مخفی‌کاری با حضور شخصیت کماندو">
-              <div class="portfolio-info">
-                <h4>بازی جدی نظامی</h4>
-                <p>در این بازی، شما در نقش یک کماندو بازی می‌کنید و باید نگهبانان پایگاه نظامی دشمن را بدون به صدا درآوردن آژیر خطر یا آگاه کردن دیگران از بین ببرید.</p>
-                <a href="assets/img/m-portfolio/m-portfolio-1.webp" title="Military Serious Game" data-gallery="portfolio-gallery-app" class="glightbox preview-link"><i class="bi bi-zoom-in"></i></a>
-                
-              </div>
-            </div><!-- End Portfolio Item -->
-
+            <!-- 1. DeepSkill -->
             <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-product">
-              <img src="assets/img/m-portfolio/m-portfolio-2.webp" loading="lazy" decoding="async" class="img-fluid" alt="نمای کلی از چارچوب مهارت سنجی دیپ‌اسکیل، سیستم مبتنی بر هوش مصنوعی برای تحلیل عملکرد بازیکنان">
-              <div class="portfolio-info">
-                <h4>DeepSkill (دیپ‌اسکیل)</h4>
-                <p>دیپ‌اسکیل یک سیستم مبتنی بر هوش مصنوعی است که برای ارزیابی مهارت‌ها و عملکرد بازیکنان در بازی‌های چندنفره طراحی شده است. این سیستم می‌تواند انواع داده‌های رفتاری و عملکردی بازیکنان، از جمله معیارهای استاندارد مانند مسیرهای طی شده، کار تیمی و میزان آسیب به حریفان و همچنین داده‌های پیچیده‌تر مانند پیام‌های چت را تحلیل کند. این سیستم با دقت بالای ۹۶ درصد بینش‌هایی در مورد مهارت‌های بازیکن ارائه می‌دهد. سه مقاله در مورد این سیستم در مجلات معتبر Q1 منتشر شده است.</p>
-                <a href="assets/img/m-portfolio/m-portfolio-2.webp" title="DeepSkill" data-gallery="portfolio-gallery-product" class="glightbox preview-link"><i class="bi bi-zoom-in"></i></a>
-                
-              </div>
+              <article class="portfolio-card">
+                <div class="portfolio-card-media">
+                  <img src="assets/img/m-portfolio/m-portfolio-2.webp" loading="lazy" decoding="async" class="img-fluid" alt="معماری سیستم دیپ‌اسکیل برای ارزیابی هوشمند مهارت بازیکنان و تحلیل چت در بازی‌های چندنفره">
+                  <a href="assets/img/m-portfolio/m-portfolio-2.webp" title="DeepSkill — سامانه هوش مصنوعی مهارت‌سنجی و تحلیل رفتار بازیکن" data-gallery="portfolio-gallery-product" class="glightbox portfolio-zoom-btn" aria-label="بزرگ‌نمایی تصویر پروژه دیپ‌اسکیل"><i class="bi bi-arrows-fullscreen" aria-hidden="true"></i></a>
+                </div>
+                <div class="portfolio-card-body">
+                  <div class="portfolio-card-meta">
+                    <span class="portfolio-badge portfolio-badge--ai">NLP و هوش مصنوعی بازی</span>
+                    <span class="portfolio-tag">۳ مقاله Q1</span>
+                  </div>
+                  <h3 class="portfolio-card-title">دیپ‌اسکیل (DeepSkill و ChatDDA)</h3>
+                  <p class="portfolio-card-desc">
+                    چارچوب هوش مصنوعی چندوجهی برای ارزیابی مهارت، کار تیمی و سختی ادراک‌شده بازیکنان در بازی‌های چندنفره از طریق تله‌متری گیم‌پلی و تحلیل پیام‌های چت با مدل‌های ترنسفورمر (دقت بالای ۹۶٪).
+                  </p>
+                  <div class="portfolio-card-footer">
+                    <a href="https://doi.org/10.1007/s11042-023-15796-x" target="_blank" rel="noopener" class="portfolio-link">
+                      <span>مقاله Springer Q1</span>
+                      <i class="bi bi-box-arrow-up-left" aria-hidden="true"></i>
+                    </a>
+                    <a href="news-dda-chat-paper-fa.html" class="portfolio-link">
+                      <span>پژوهش ۱۴۰۴</span>
+                      <i class="bi bi-arrow-left" aria-hidden="true"></i>
+                    </a>
+                  </div>
+                </div>
+              </article>
             </div><!-- End Portfolio Item -->
 
+            <!-- 2. OptimaSteel -->
             <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-branding">
-              <img src="assets/img/m-portfolio/m-portfolio-3.webp" loading="lazy" decoding="async" class="img-fluid" alt="رابط کاربری سیستم اپتیما استیل برای بهینه‌سازی سرعت خط اسیدشویی ورق‌های فولادی">
-              <div class="portfolio-info">
-                <h4>OptimaSteel (اپتیما استیل)</h4>
-                <p>سیستم مبتنی بر هوش مصنوعی برای بهینه‌سازی سرعت ورق در خط اسیدشویی نورد سرد، یکی از محصولات توسعه یافته تحت قرارداد با شرکت فولاد مبارکه اصفهان است. این سیستم می‌تواند سرعت ورق در خط اسیدشویی را با استفاده از داده‌های بلادرنگ مراحل نورد تختال فولادی به حداکثر برساند و اطمینان حاصل کند که ضمن تمیز شدن کامل لایه اکسیدی روی ورق‌ها، کیفیت ورق‌ها نیز حفظ شود.</p>
-                <a href="assets/img/m-portfolio/m-portfolio-3.webp" title="OptimaSteel" data-gallery="portfolio-gallery-branding" class="glightbox preview-link"><i class="bi bi-zoom-in"></i></a>
-                
-              </div>
+              <article class="portfolio-card">
+                <div class="portfolio-card-media">
+                  <img src="assets/img/m-portfolio/m-portfolio-3.webp" loading="lazy" decoding="async" class="img-fluid" alt="رابط کاربری سامانه اپتیما استیل برای بهینه‌سازی سرعت خط اسیدشویی ورق‌های فولادی">
+                  <a href="assets/img/m-portfolio/m-portfolio-3.webp" title="OptimaSteel — بهینه‌سازی هوشمند خط اسیدشویی نورد سرد" data-gallery="portfolio-gallery-branding" class="glightbox portfolio-zoom-btn" aria-label="بزرگ‌نمایی تصویر پروژه اپتیما استیل"><i class="bi bi-arrows-fullscreen" aria-hidden="true"></i></a>
+                </div>
+                <div class="portfolio-card-body">
+                  <div class="portfolio-card-meta">
+                    <span class="portfolio-badge portfolio-badge--industry">صنعت نسل ۴</span>
+                    <span class="portfolio-tag">فولاد مبارکه اصفهان</span>
+                  </div>
+                  <h3 class="portfolio-card-title">اپتیما استیل (OptimaSteel)</h3>
+                  <p class="portfolio-card-desc">
+                    سامانه صنعتی مبتنی بر هوش مصنوعی توسعه‌یافته تحت قرارداد با شرکت فولاد مبارکه اصفهان. با تحلیل داده‌های بلادرنگ نورد تختال، سرعت خط اسیدشویی را با حفظ کامل کیفیت سطح ورق بیشینه می‌سازد.
+                  </p>
+                  <div class="portfolio-card-footer">
+                    <span class="portfolio-status"><i class="bi bi-cpu" aria-hidden="true"></i> سامانه صنعتی عملیاتی</span>
+                  </div>
+                </div>
+              </article>
             </div><!-- End Portfolio Item -->
 
-            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-app">
-              <img src="assets/img/m-portfolio/m-portfolio-4.webp" loading="lazy" decoding="async" class="img-fluid" alt="صحنه‌ای از گیم‌پلی یک بازی پازل آموزشی که چالش‌های منطقی را نمایش می‌دهد">
-              <div class="portfolio-info">
-                <h4>بازی جدی آموزشی</h4>
-                <p>در این بازی، شما با معماهای مختلفی روبرو می‌شوید که باید با استفاده از راهنمایی‌های ارائه شده در داخل بازی آن‌ها را حل کنید.</p>
-                <a href="assets/img/m-portfolio/m-portfolio-4.webp" title="Educational Serious Game" data-gallery="portfolio-gallery-app" class="glightbox preview-link"><i class="bi bi-zoom-in"></i></a>
-                
-              </div>
+            <!-- 3. SteelSight -->
+            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-branding">
+              <article class="portfolio-card">
+                <div class="portfolio-card-media">
+                  <img src="assets/img/m-portfolio/m-portfolio-9.webp" loading="lazy" decoding="async" class="img-fluid" alt="خروجی سامانه بینایی ماشین استیل‌سایت در تشخیص بلادرنگ عیوب سطحی ورق‌های فولادی">
+                  <a href="assets/img/m-portfolio/m-portfolio-9.webp" title="SteelSight — تشخیص بلادرنگ عیوب سطحی ورق فولادی" data-gallery="portfolio-gallery-branding" class="glightbox portfolio-zoom-btn" aria-label="بزرگ‌نمایی تصویر پروژه استیل‌سایت"><i class="bi bi-arrows-fullscreen" aria-hidden="true"></i></a>
+                </div>
+                <div class="portfolio-card-body">
+                  <div class="portfolio-card-meta">
+                    <span class="portfolio-badge portfolio-badge--industry">صنعت نسل ۴</span>
+                    <span class="portfolio-tag">بینایی ماشین</span>
+                  </div>
+                  <h3 class="portfolio-card-title">استیل‌سایت (SteelSight)</h3>
+                  <p class="portfolio-card-desc">
+                    سامانه بازرسی بصری بلادرنگ برای شناسایی، مکان‌یابی و دسته‌بندی عیوب سطحی ورق‌های فولادی در مقاطع مختلف فرآیند نورد به منظور تضمین پیوسته کیفیت محصول.
+                  </p>
+                  <div class="portfolio-card-footer">
+                    <span class="portfolio-status"><i class="bi bi-eye" aria-hidden="true"></i> کنترل کیفیت هوشمند</span>
+                  </div>
+                </div>
+              </article>
             </div><!-- End Portfolio Item -->
 
+            <!-- 4. Yafteh -->
             <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-product">
-              <img src="assets/img/m-portfolio/m-portfolio-5.webp" loading="lazy" decoding="async" class="img-fluid" alt="رابط کاربری سامانه یافته، سیستم بازیابی اسناد معنایی مبتنی بر هوش مصنوعی">
-              <div class="portfolio-info">
-                <h4>یافته (Yafteh)</h4>
-                <p>سیستم بازیابی اسناد مبتنی بر هوش مصنوعی ما برای یافتن کارآمد و دقیق اطلاعات در حجم زیادی از داده‌ها طراحی شده است. با بهره‌گیری از تکنیک‌های پیشرفته پردازش زبان طبیعی، این سیستم پرسش‌های کاربر را به شیوه‌ای پیچیده درک و تفسیر می‌کند و امکان بازیابی اسناد مرتبط را با دقت بالا فراهم می‌سازد. با یادگیری مداوم از تعاملات و بازخوردها، سیستم ما نتایج جستجو را در طول زمان بهینه می‌کند.</p>
-                <a href="assets/img/m-portfolio/m-portfolio-5.webp" title="Yafteh" data-gallery="portfolio-gallery-product" class="glightbox preview-link"><i class="bi bi-zoom-in"></i></a>
-                
-              </div>
+              <article class="portfolio-card">
+                <div class="portfolio-card-media">
+                  <img src="assets/img/m-portfolio/m-portfolio-5.webp" loading="lazy" decoding="async" class="img-fluid" alt="رابط کاربری سامانه بازیابی معنایی اسناد یافته مبتنی بر پردازش زبان طبیعی">
+                  <a href="assets/img/m-portfolio/m-portfolio-5.webp" title="یافته (Yafteh) — سامانه بازیابی معنایی اسناد" data-gallery="portfolio-gallery-product" class="glightbox portfolio-zoom-btn" aria-label="بزرگ‌نمایی تصویر سامانه یافته"><i class="bi bi-arrows-fullscreen" aria-hidden="true"></i></a>
+                </div>
+                <div class="portfolio-card-body">
+                  <div class="portfolio-card-meta">
+                    <span class="portfolio-badge portfolio-badge--ai">NLP و بازیابی اطلاعات</span>
+                    <span class="portfolio-tag">جستجوی معنایی</span>
+                  </div>
+                  <h3 class="portfolio-card-title">سامانه یافته (Yafteh)</h3>
+                  <p class="portfolio-card-desc">
+                    موتور بازیابی عصبی اسناد برای مخازن حجیم متنی که با درک معنایی پرس‌وجوی کاربر و یادگیری از بازخوردهای تعاملی، اسناد مرتبط را با دقت بالا از منابع متنوع استخراج می‌کند.
+                  </p>
+                  <div class="portfolio-card-footer">
+                    <span class="portfolio-status"><i class="bi bi-search" aria-hidden="true"></i> پروژه پژوهشی هدایت‌شده</span>
+                  </div>
+                </div>
+              </article>
             </div><!-- End Portfolio Item -->
 
-            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-branding">
-              <img src="assets/img/m-portfolio/m-portfolio-6.webp" loading="lazy" decoding="async" class="img-fluid" alt="اپلیکیشن هوشمند فابریک‌سنس در حال شناسایی نوع بافت و جنس پارچه">
-              <div class="portfolio-info">
-                <h4>FabricSense (فابریک‌سنس)</h4>
-                <p>سیستم تشخیص بافت پارچه ما یک فناوری پیشرفته است که برای شناسایی و طبقه‌بندی دقیق انواع مختلف مواد پارچه‌ای طراحی شده است.</p>
-                <a href="assets/img/m-portfolio/m-portfolio-6.webp" title="FabricSense" data-gallery="portfolio-gallery-branding" class="glightbox preview-link"><i class="bi bi-zoom-in"></i></a>
-                
-              </div>
-            </div><!-- End Portfolio Item -->
-
-            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-app">
-              <img src="assets/img/m-portfolio/m-portfolio-7.webp" loading="lazy" decoding="async" class="img-fluid" alt="گیم‌پلی بازی تیراندازی اول شخص مسیر بهشت در منطقه عملیاتی اروندکنار">
-              <div class="portfolio-info">
-                <h4>مسیر بهشت (Path to Paradise)</h4>
-                <p>"مسیر بهشت" یک بازی تیراندازی اول شخص است که داستان یک عملیات نظامی در طول جنگ ایران و عراق در منطقه عملیاتی اروندکنار را روایت می‌کند.</p>
-                <a href="assets/img/m-portfolio/m-portfolio-7.webp" title="Path to Paradise" data-gallery="portfolio-gallery-app" class="glightbox preview-link"><i class="bi bi-zoom-in"></i></a>
-                
-              </div>
-            </div><!-- End Portfolio Item -->
-                                                
-            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-app">
-              <img src="assets/img/m-portfolio/fav02.webp" loading="lazy" decoding="async" class="img-fluid" alt="صحنه نبرد و تیراندازی از بازی رایانه‌ای مسیر بهشت">
-              <div class="portfolio-info">
-                <h4>مسیر بهشت</h4>
-                <p>"مسیر بهشت" یک بازی تیراندازی اول شخص است که داستان یک عملیات نظامی در طول جنگ ایران و عراق در منطقه عملیاتی اروندکنار را روایت می‌کند.</p>
-                <a href="assets/img/m-portfolio/fav02.webp" title="Path to Paradise" data-gallery="portfolio-gallery-app" class="glightbox preview-link"><i class="bi bi-zoom-in"></i></a>
-                
-              </div>
-            </div><!-- End Portfolio Item -->
-                                                
-            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-app02">
-              <img src="assets/img/m-portfolio/blade01.webp" loading="lazy" decoding="async" class="img-fluid" alt="طراحی شخصیت و نمای گیم‌پلی از بازی اکشن تیغه شکوفه (Blossom Blade)">
-              <div class="portfolio-info">
-                <h4>Blossom Blade (تیغه شکوفه)</h4>
-                <p>در این بازی، دختری که والدینش در لحظه تولد او توسط ماموران شیطانی کشته شده‌اند، به دنبال انتقام است.</p>
-                <a href="assets/img/m-portfolio/blade01.webp" title="Blossom Blade" data-gallery="portfolio-gallery-app" class="glightbox preview-link"><i class="bi bi-zoom-in"></i></a>
-                
-              </div>
-            </div><!-- End Portfolio Item -->
-                                                
-            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-app02">
-              <img src="assets/img/m-portfolio/crazytaxi01.webp" loading="lazy" decoding="async" class="img-fluid" alt="گیم‌پلی رانندگی جهان‌باز در شهر از بازی ویدئویی راننده تاکسی">
-              <div class="portfolio-info">
-                <h4>Taxi Driver (راننده تاکسی)</h4>
-                <p>در این بازی شما در نقش یک راننده تاکسی بازی می‌کنید که می‌توانید برای ارتقای وسیله نقلیه خود درآمد کسب کنید یا به سادگی آزادانه در شهر پرسه بزنید.</p>
-                <a href="assets/img/m-portfolio/crazytaxi01.webp" title="Taxi Driver" data-gallery="portfolio-gallery-app" class="glightbox preview-link"><i class="bi bi-zoom-in"></i></a>
-                
-              </div>
-            </div><!-- End Portfolio Item -->
-                                                
-            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-app02">
-              <img src="assets/img/m-portfolio/tran01.webp" loading="lazy" decoding="async" class="img-fluid" alt="محیط ترسناک و اتمسفریک از بازی بقا و ماجراجویی تنها در ترانسیلوانیا">
-              <div class="portfolio-info">
-                <h4>Alone in Transylvania (تنها در ترانسیلوانیا)</h4>
-                <p>"تنها در ترانسیلوانیا" یک بازی ترس و بقا در ژانر اکشن-ماجراجویی است که با عناصر ترس و تعلیق آمیخته شده است. داستان درباره فردی است که از وجود گنجی باستانی در هتل متروکه پدربزرگش باخبر می‌شود. پس از یافتن اسناد و مدارک در بایگانی پدربزرگ، تصمیم می‌گیرد به دنبال گنج برود. طبق شایعات، این هتل توسط جد او پس از قتلش نفرین شده تا هیچ کس نتواند آن را پیدا کند. با وجود این داستان‌های شوم، قهرمان داستان تصمیم می‌گیرد آن‌ها را نادیده بگیرد. اما پس از ورود به هتل مرموز و ترسناک، با چالش‌های متعددی روبرو می‌شود و درمی‌یابد که باید فکر گنج را رها کرده و تنها بر یافتن راهی برای خروج تمرکز کند...</p>
-                <a href="assets/img/m-portfolio/tran01.webp" title="Alone in Transylvania" data-gallery="portfolio-gallery-app" class="glightbox preview-link"><i class="bi bi-zoom-in"></i></a>
-                
-              </div>
-            </div><!-- End Portfolio Item -->
-
+            <!-- 5. Conversational AI -->
             <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-product">
-              <img src="assets/img/m-portfolio/m-portfolio-8.webp" loading="lazy" decoding="async" class="img-fluid" alt="رابط چت یک ربات هوش مصنوعی مکالمه‌ای هوشمند در حال گفتگو با کاربر">
-              <div class="portfolio-info">
-                <h4>Conversational AI (هوش مصنوعی مکالمه‌ای)</h4>
-                <p>ما یک هوش مصنوعی مکالمه‌ای (چت‌بات) نوآورانه ارائه می‌دهیم که برای متحول کردن تعامل کاربر در پلتفرم‌های مختلف طراحی شده است. این چت‌بات پیشرفته از الگوریتم‌های مدرن پردازش زبان طبیعی برای برقراری مکالمات معنادار با کاربران، درک نیازهای آن‌ها و ارائه پاسخ‌های دقیق استفاده می‌کند. این سیستم به طور یکپارچه با سیستم‌های موجود ادغام می‌شود، خدمات مشتری را بهبود می‌بخشد، فرآیندها را ساده می‌کند و رضایت کلی کاربر را افزایش می‌دهد.</p>
-                <a href="assets/img/m-portfolio/m-portfolio-8.webp" title="Conversational AI" data-gallery="portfolio-gallery-product" class="glightbox preview-link"><i class="bi bi-zoom-in"></i></a>
-                
-              </div>
+              <article class="portfolio-card">
+                <div class="portfolio-card-media">
+                  <img src="assets/img/m-portfolio/m-portfolio-8.webp" loading="lazy" decoding="async" class="img-fluid" alt="رابط گفتگوی دستیار هوشمند مکالمه‌ای مبتنی بر پردازش زبان طبیعی">
+                  <a href="assets/img/m-portfolio/m-portfolio-8.webp" title="هوش مصنوعی مکالمه‌ای — سامانه پاسخ‌گویی تطبیق‌پذیر" data-gallery="portfolio-gallery-product" class="glightbox portfolio-zoom-btn" aria-label="بزرگ‌نمایی تصویر پروژه هوش مصنوعی مکالمه‌ای"><i class="bi bi-arrows-fullscreen" aria-hidden="true"></i></a>
+                </div>
+                <div class="portfolio-card-body">
+                  <div class="portfolio-card-meta">
+                    <span class="portfolio-badge portfolio-badge--ai">NLP و LLM</span>
+                    <span class="portfolio-tag">سیستم‌های محاوره‌ای</span>
+                  </div>
+                  <h3 class="portfolio-card-title">چارچوب هوش مصنوعی مکالمه‌ای</h3>
+                  <p class="portfolio-card-desc">
+                    معماری محاوره‌ای قابل سفارشی‌سازی بر پایه الگوریتم‌های پیشرفته NLP برای تشخیص نیت کاربر، ردیابی بافت گفتگو و خودکارسازی راهنمایی و پشتیبانی در سامانه‌های سازمانی.
+                  </p>
+                  <div class="portfolio-card-footer">
+                    <span class="portfolio-status"><i class="bi bi-chat-dots" aria-hidden="true"></i> نمونه اولیه کاربردی NLP</span>
+                  </div>
+                </div>
+              </article>
             </div><!-- End Portfolio Item -->
 
+            <!-- 6. FabricSense -->
             <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-branding">
-              <img src="assets/img/m-portfolio/m-portfolio-9.webp" loading="lazy" decoding="async" class="img-fluid" alt="تصویر خروجی سیستم هوش مصنوعی استیل‌سایت برای تشخیص عیوب سطحی ورق‌های فولادی">
-              <div class="portfolio-info">
-                <h4>SteelSight (استیل‌سایت)</h4>
-                <p>سیستم مبتنی بر هوش مصنوعی ما برای تشخیص عیوب سطحی ورق‌های فولادی، امکان تضمین بلادرنگ کیفیت ورق‌ها را در بخش‌های مختلف فرآیند نورد فراهم می‌کند. این سیستم امکان شناسایی سریع هرگونه نقص احتمالی در ورق‌ها را میسر می‌سازد.</p>
-                <a href="assets/img/m-portfolio/m-portfolio-9.webp" title="SteelSight" data-gallery="portfolio-gallery-branding" class="glightbox preview-link"><i class="bi bi-zoom-in"></i></a>
-                
-              </div>
+              <article class="portfolio-card">
+                <div class="portfolio-card-media">
+                  <img src="assets/img/m-portfolio/m-portfolio-6.webp" loading="lazy" decoding="async" class="img-fluid" alt="اپلیکیشن هوشمند فابریک‌سنس در حال شناسایی بافت و جنس پارچه">
+                  <a href="assets/img/m-portfolio/m-portfolio-6.webp" title="FabricSense — سامانه تشخیص هوشمند بافت و جنس پارچه" data-gallery="portfolio-gallery-branding" class="glightbox portfolio-zoom-btn" aria-label="بزرگ‌نمایی تصویر پروژه فابریک‌سنس"><i class="bi bi-arrows-fullscreen" aria-hidden="true"></i></a>
+                </div>
+                <div class="portfolio-card-body">
+                  <div class="portfolio-card-meta">
+                    <span class="portfolio-badge portfolio-badge--industry">صنعت نسل ۴</span>
+                    <span class="portfolio-tag">طبقه‌بندی بافت</span>
+                  </div>
+                  <h3 class="portfolio-card-title">فابریک‌سنس (FabricSense)</h3>
+                  <p class="portfolio-card-desc">
+                    فناوری تشخیص و طبقه‌بندی خودکار الگو و جنس پارچه با تکیه بر پردازش تصویر و یادگیری ماشین جهت تسریع بازرسی و کنترل کیفیت در خطوط نساجی.
+                  </p>
+                  <div class="portfolio-card-footer">
+                    <span class="portfolio-status"><i class="bi bi-grid-3x3" aria-hidden="true"></i> سامانه بینایی کاربردی</span>
+                  </div>
+                </div>
+              </article>
             </div><!-- End Portfolio Item -->
-                                                
+
+            <!-- 7. Path to Paradise (Scene 1) -->
+            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-app">
+              <article class="portfolio-card">
+                <div class="portfolio-card-media">
+                  <img src="assets/img/m-portfolio/m-portfolio-7.webp" loading="lazy" decoding="async" class="img-fluid" alt="نمایی از گیم‌پلی تیراندازی اول‌شخص بازی مسیر بهشت در منطقه اروندکنار">
+                  <a href="assets/img/m-portfolio/m-portfolio-7.webp" title="مسیر بهشت — بازی تیراندازی اول‌شخص" data-gallery="portfolio-gallery-app" class="glightbox portfolio-zoom-btn" aria-label="بزرگ‌نمایی تصویر بازی مسیر بهشت"><i class="bi bi-arrows-fullscreen" aria-hidden="true"></i></a>
+                </div>
+                <div class="portfolio-card-body">
+                  <div class="portfolio-card-meta">
+                    <span class="portfolio-badge portfolio-badge--game">بازی مستقل</span>
+                    <span class="portfolio-tag">تیراندازی اول‌شخص</span>
+                  </div>
+                  <h3 class="portfolio-card-title">مسیر بهشت (Path to Paradise)</h3>
+                  <p class="portfolio-card-desc">
+                    بازی تیراندازی اول‌شخص روایتگر یکی از عملیات‌های دفاع مقدس در منطقه عملیاتی اروندکنار، شامل طراحی مراحل اختصاصی و اسکریپت‌نویسی هوش مصنوعی نبرد.
+                  </p>
+                </div>
+              </article>
+            </div><!-- End Portfolio Item -->
+
+            <!-- 8. Path to Paradise (Combat Showcase) -->
+            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-app">
+              <article class="portfolio-card">
+                <div class="portfolio-card-media">
+                  <img src="assets/img/m-portfolio/fav02.webp" loading="lazy" decoding="async" class="img-fluid" alt="صحنه نبرد و نورپردازی محیطی از بازی رایانه‌ای مسیر بهشت">
+                  <a href="assets/img/m-portfolio/fav02.webp" title="مسیر بهشت — نمایش محیط نبرد و طراحی مرحله" data-gallery="portfolio-gallery-app" class="glightbox portfolio-zoom-btn" aria-label="بزرگ‌نمایی صحنه نبرد مسیر بهشت"><i class="bi bi-arrows-fullscreen" aria-hidden="true"></i></a>
+                </div>
+                <div class="portfolio-card-body">
+                  <div class="portfolio-card-meta">
+                    <span class="portfolio-badge portfolio-badge--game">بازی مستقل</span>
+                    <span class="portfolio-tag">طراحی مرحله و نبرد</span>
+                  </div>
+                  <h3 class="portfolio-card-title">مسیر بهشت: سکانس نبرد تاکتیکی</h3>
+                  <p class="portfolio-card-desc">
+                    بخش دیگری از روایت محیطی و درگیری‌های تاکتیکی بازی <em>مسیر بهشت</em> با تمرکز بر نورپردازی بلادرنگ، مدل‌سازی عوارض زمین و رفتار هوش مصنوعی هم‌تیمی‌ها و دشمنان.
+                  </p>
+                </div>
+              </article>
+            </div><!-- End Portfolio Item -->
+
+            <!-- 9. Military Serious Game -->
+            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-app">
+              <article class="portfolio-card">
+                <div class="portfolio-card-media">
+                  <img src="assets/img/m-portfolio/m-portfolio-1.webp" loading="lazy" decoding="async" class="img-fluid" alt="اسکرین‌شات از بازی جدی نظامی در سبک مخفی‌کاری تاکتیکی">
+                  <a href="assets/img/m-portfolio/m-portfolio-1.webp" title="شبیه‌ساز تاکتیکی مخفی‌کاری — بازی جدی نظامی" data-gallery="portfolio-gallery-app" class="glightbox portfolio-zoom-btn" aria-label="بزرگ‌نمایی تصویر بازی جدی نظامی"><i class="bi bi-arrows-fullscreen" aria-hidden="true"></i></a>
+                </div>
+                <div class="portfolio-card-body">
+                  <div class="portfolio-card-meta">
+                    <span class="portfolio-badge portfolio-badge--game">بازی جدی</span>
+                    <span class="portfolio-tag">شبیه‌سازی مخفی‌کاری</span>
+                  </div>
+                  <h3 class="portfolio-card-title">شبیه‌ساز تاکتیکی مخفی‌کاری</h3>
+                  <p class="portfolio-card-desc">
+                    بازی جدی مبتنی بر سناریو که در آن بازیکن در نقش کماندو باید نگهبانان پایگاه دشمن را بدون فعال‌سازی سامانه هشدار و آگاه‌سازی سایر نیروها از پیش رو بردارد.
+                  </p>
+                </div>
+              </article>
+            </div><!-- End Portfolio Item -->
+
+            <!-- 10. Educational Serious Game -->
+            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-app">
+              <article class="portfolio-card">
+                <div class="portfolio-card-media">
+                  <img src="assets/img/m-portfolio/m-portfolio-4.webp" loading="lazy" decoding="async" class="img-fluid" alt="صحنه‌ای از معماهای منطقی یک بازی جدی آموزشی">
+                  <a href="assets/img/m-portfolio/m-portfolio-4.webp" title="بازی جدی آموزشی — چالش‌های معمایی و منطقی" data-gallery="portfolio-gallery-app" class="glightbox portfolio-zoom-btn" aria-label="بزرگ‌نمایی تصویر بازی جدی آموزشی"><i class="bi bi-arrows-fullscreen" aria-hidden="true"></i></a>
+                </div>
+                <div class="portfolio-card-body">
+                  <div class="portfolio-card-meta">
+                    <span class="portfolio-badge portfolio-badge--game">بازی جدی</span>
+                    <span class="portfolio-tag">یادگیری مبتنی بر بازی</span>
+                  </div>
+                  <h3 class="portfolio-card-title">بازی جدی معمایی و آموزشی</h3>
+                  <p class="portfolio-card-desc">
+                    محیط یادگیری تعاملی مبتنی بر معماهای منطقی پلکانی و راهنمایی‌های متنی درون‌بازی برای تقویت مهارت حل مسئله و استدلال ساختاریافته.
+                  </p>
+                </div>
+              </article>
+            </div><!-- End Portfolio Item -->
+
+            <!-- 11. Blossom Blade (Student Project) -->
+            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-app02">
+              <article class="portfolio-card">
+                <div class="portfolio-card-media">
+                  <img src="assets/img/m-portfolio/blade01.webp" loading="lazy" decoding="async" class="img-fluid" alt="طراحی شخصیت و نمای گیم‌پلی از بازی دانشجویی تیغه شکوفه">
+                  <a href="assets/img/m-portfolio/blade01.webp" title="Blossom Blade (تیغه شکوفه) — پروژه بازی‌سازی دانشجویی" data-gallery="portfolio-gallery-app02" class="glightbox portfolio-zoom-btn" aria-label="بزرگ‌نمایی تصویر بازی تیغه شکوفه"><i class="bi bi-arrows-fullscreen" aria-hidden="true"></i></a>
+                </div>
+                <div class="portfolio-card-body">
+                  <div class="portfolio-card-meta">
+                    <span class="portfolio-badge portfolio-badge--student">پروژه دانشجویی</span>
+                    <span class="portfolio-tag">اکشن ماجراجویی</span>
+                  </div>
+                  <h3 class="portfolio-card-title">تیغه شکوفه (Blossom Blade)</h3>
+                  <p class="portfolio-card-desc">
+                    پروژه دانشجویی هدایت‌شده در ژانر اکشن که داستان دختری را در مسیر انتقام از عاملان اهریمنی قتل والدینش در بدو تولد روایت می‌کند.
+                  </p>
+                </div>
+              </article>
+            </div><!-- End Portfolio Item -->
+
+            <!-- 12. Taxi Driver (Student Project) -->
+            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-app02">
+              <article class="portfolio-card">
+                <div class="portfolio-card-media">
+                  <img src="assets/img/m-portfolio/crazytaxi01.webp" loading="lazy" decoding="async" class="img-fluid" alt="گیم‌پلی رانندگی جهان‌باز در شهر از پروژه دانشجویی راننده تاکسی">
+                  <a href="assets/img/m-portfolio/crazytaxi01.webp" title="Taxi Driver (راننده تاکسی) — شبیه‌ساز رانندگی جهان‌باز" data-gallery="portfolio-gallery-app02" class="glightbox portfolio-zoom-btn" aria-label="بزرگ‌نمایی تصویر بازی راننده تاکسی"><i class="bi bi-arrows-fullscreen" aria-hidden="true"></i></a>
+                </div>
+                <div class="portfolio-card-body">
+                  <div class="portfolio-card-meta">
+                    <span class="portfolio-badge portfolio-badge--student">پروژه دانشجویی</span>
+                    <span class="portfolio-tag">رانندگی جهان‌باز</span>
+                  </div>
+                  <h3 class="portfolio-card-title">راننده تاکسی (Taxi Driver)</h3>
+                  <p class="portfolio-card-desc">
+                    پروژه دانشجویی شبیه‌سازی رانندگی شهری در محیط جهان‌باز با قابلیت کسب درآمد از مأموریت‌ها، ارتقای خودرو و گشت‌وگذار آزاد در سطح شهر.
+                  </p>
+                </div>
+              </article>
+            </div><!-- End Portfolio Item -->
+
+            <!-- 13. Alone in Transylvania (Student Project) -->
+            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-app02">
+              <article class="portfolio-card">
+                <div class="portfolio-card-media">
+                  <img src="assets/img/m-portfolio/tran01.webp" loading="lazy" decoding="async" class="img-fluid" alt="محیط اتمسفریک بازی بقا و ماجراجویی تنها در ترانسیلوانیا">
+                  <a href="assets/img/m-portfolio/tran01.webp" title="Alone in Transylvania — پروژه دانشجویی ترس و بقا" data-gallery="portfolio-gallery-app02" class="glightbox portfolio-zoom-btn" aria-label="بزرگ‌نمایی تصویر بازی تنها در ترانسیلوانیا"><i class="bi bi-arrows-fullscreen" aria-hidden="true"></i></a>
+                </div>
+                <div class="portfolio-card-body">
+                  <div class="portfolio-card-meta">
+                    <span class="portfolio-badge portfolio-badge--student">پروژه دانشجویی</span>
+                    <span class="portfolio-tag">ترس و بقا</span>
+                  </div>
+                  <h3 class="portfolio-card-title">تنها در ترانسیلوانیا (Alone in Transylvania)</h3>
+                  <p class="portfolio-card-desc">
+                    بازی اکشن‌ماجراجویی در ژانر ترس و بقا درباره جستجوی گنجی نفرین‌شده در هتلی متروکه که قهرمان داستان را ناگزیر به حل معماها برای یافتن راه خروج می‌سازد.
+                  </p>
+                </div>
+              </article>
+            </div><!-- End Portfolio Item -->
 
           </div><!-- End Portfolio Container -->
 
@@ -894,192 +1326,332 @@
       </div>
 
     </section><!-- /Portfolio Section -->
-
-    <!-- Services Section -->
-    <section id="services" class="services section">
+	
+<!-- Teaching & Courses Section -->
+    <section id="services" class="services section" aria-labelledby="courses-heading-fa">
 
       <!-- Section Title -->
       <div class="container section-title" data-aos="fade-up">
-        <h2>دروس</h2>
-        <p>موارد زیر برخی از دروسی است که من در دانشگاه اصفهان تدریس می‌کنم.</p>
+        <h2 id="courses-heading-fa">تدریس و دروس دانشگاهی</h2>
+        <p>دروس ارائه‌شده در مقاطع کارشناسی و تحصیلات تکمیلی دانشکده مهندسی کامپیوتر دانشگاه اصفهان</p>
       </div><!-- End Section Title -->
 
       <div class="container">
+        <p class="courses-intro" data-aos="fade-up">
+          رویکرد آموزشی اینجانب بر پیوند میان مبانی نظری دقیق، مهندسی سیستم‌های عملی و پروژه‌های پژوهش‌محور استوار است تا دانشجویان توانایی طراحی سامانه‌های هوشمند، معماری‌های داده مقیاس‌پذیر و محیط‌های تعاملی را کسب کنند.
+        </p>
 
         <div class="row gy-4">
 
+          <!-- درس ۱: یادگیری عمیق -->
           <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="100">
-            <div class="service-item item-cyan position-relative">
-              <div class="icon">
-                <svg width="100" height="100" viewBox="0 0 600 600" xmlns="http://www.w3.org/2000/svg">
-                  <path stroke="none" stroke-width="0" fill="#f5f5f5" d="M300,521.0016835830174C376.1290562159157,517.8887921683347,466.0731472004068,529.7835943286574,510.70327084640275,468.03025145048787C554.3714126377745,407.6079735673963,508.03601936045806,328.9844924480964,491.2728898941984,256.3432110539036C474.5976632858925,184.082847569629,479.9380746630129,96.60480741107993,416.23090153303,58.64404602377083C348.86323505073057,18.502131276798302,261.93793281208167,40.57373210992963,193.5410806939664,78.93577620505333C130.42746243093433,114.334589627462,98.30271207620316,179.96522072025542,76.75703585869454,249.04625023123273C51.97151888228291,328.5150500222984,13.704378332031375,421.85034740162234,66.52175969318436,486.19268352777647C119.04800174914682,550.1803526380478,217.28368757567262,524.383925680826,300,521.0016835830174"></path>
-                </svg>
-                <i class="bi bi-nvidia"></i>
+            <article class="course-card course-card--cyan">
+              <div class="course-card-header">
+                <div class="course-icon" aria-hidden="true">
+                  <i class="bi bi-cpu"></i>
+                </div>
+                <span class="course-level">تحصیلات تکمیلی (ارشد و دکتری)</span>
               </div>
-              <a href="#" class="stretched-link">
-                <h3>یادگیری عمیق (Deep Learning)</h3>
-              </a>
-              <p>یادگیری عمیق از شبکه‌های عصبی مصنوعی با لایه‌های متعدد برای یادگیری الگوهای پیچیده از داده‌ها استفاده می‌کند و به رایانه‌ها امکان می‌دهد ویژگی‌ها را به طور خودکار استخراج کرده و در وظایفی مانند تشخیص تصویر و پردازش زبان پیش‌بینی انجام دهند.</p>
-            </div>
-          </div><!-- End Service Item -->
+              <h3 class="course-title">یادگیری عمیق و هوش مصنوعی مولد</h3>
+              <p class="course-desc">
+                بررسی شبکه‌های عصبی چندلایه، استخراج خودکار بازنمایی‌ها و رویکردهای نوین هوش مصنوعی مولد (Generative AI) با تمرکز ویژه بر مدل‌های زبانی بزرگ (LLMs) و پیاده‌سازی معماری ترنسفورمر.
+              </p>
+              <div class="course-details">
+                <p class="course-refs">
+                  <strong>منابع اصلی:</strong> Prince (2024)، Raschka (2024)، Rivas (2020)
+                </p>
+                <ul class="course-topics" aria-label="سرفصل‌های کلیدی">
+                  <li>شبکه‌های عصبی عمیق</li>
+                  <li>هوش مصنوعی مولد</li>
+                  <li>مدل‌های زبانی بزرگ</li>
+                </ul>
+              </div>
+            </article>
+          </div><!-- End Course Card -->
 
+          <!-- درس ۲: طراحی بازی‌های رایانه‌ای -->
+          <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="150">
+            <article class="course-card course-card--orange">
+              <div class="course-card-header">
+                <div class="course-icon" aria-hidden="true">
+                  <i class="bi bi-joystick"></i>
+                </div>
+                <span class="course-level">پروژه‌محور و عملی</span>
+              </div>
+              <h3 class="course-title">طراحی بازی‌های رایانه‌ای</h3>
+              <p class="course-desc">
+                آموزش چرخه کامل خلق بازی‌های ویدیویی از ایده‌پردازی و طراحی مکانیک‌ها تا برنامه‌نویسی هسته بازی و طراحی تعاملی، همراه با اجرای پروژه‌های عملی و ساخت نمونه‌های قابل بازی.
+              </p>
+              <div class="course-details">
+                <ul class="course-topics" aria-label="سرفصل‌های کلیدی">
+                  <li>مکانیک بازی</li>
+                  <li>طراحی تعاملی</li>
+                  <li>پیاده‌سازی گیم‌پلی</li>
+                </ul>
+              </div>
+            </article>
+          </div><!-- End Course Card -->
+
+          <!-- درس ۳: بازیابی اطلاعات -->
           <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="200">
-            <div class="service-item item-orange position-relative">
-              <div class="icon">
-                <svg width="100" height="100" viewBox="0 0 600 600" xmlns="http://www.w3.org/2000/svg">
-                  <path stroke="none" stroke-width="0" fill="#f5f5f5" d="M300,582.0697525312426C382.5290701553225,586.8405444964366,449.9789794690241,525.3245884688669,502.5850820975895,461.55621195738473C556.606425686781,396.0723002908107,615.8543463187945,314.28637112970534,586.6730223649479,234.56875336149918C558.9533121215079,158.8439757836574,454.9685369536778,164.00468322053177,381.49747125262974,130.76875717737553C312.15926192815925,99.40240125094834,248.97055460311594,18.661163978235184,179.8680185752513,50.54337015887873C110.5421016452524,82.52863877960104,119.82277516462835,180.83849132639028,109.12597500060166,256.43424936330496C100.08760227029461,320.3096726198365,92.17705696193138,384.0621239912766,124.79988738764834,439.7174275375508C164.83382741302287,508.01625554203684,220.96474134820875,577.5009287672846,300,582.0697525312426"></path>
-                </svg>
-                <i class="bi bi-joystick"></i>
+            <article class="course-card course-card--teal">
+              <div class="course-card-header">
+                <div class="course-icon" aria-hidden="true">
+                  <i class="bi bi-search"></i>
+                </div>
+                <span class="course-level">سیستم‌های نرم‌افزاری و جستجو</span>
               </div>
-              <a href="#" class="stretched-link">
-                <h3>طراحی بازی‌های رایانه‌ای</h3>
-              </a>
-              <p>این دوره به دانشجویان عناصر اساسی خلق بازی‌های ویدئویی، از توسعه مفهوم تا برنامه‌نویسی پایه و طراحی تعاملی را آموزش می‌دهد. از طریق پروژه‌های عملی، شرکت‌کنندگان یاد می‌گیرند که ایده‌های خلاقانه را به تجربیات دیجیتالی جذاب تبدیل کنند.</p>
-            </div>
-          </div><!-- End Service Item -->
+              <h3 class="course-title">بازیابی اطلاعات (Information Retrieval)</h3>
+              <p class="course-desc">
+                بررسی علم جستجو در کلان‌مجموعه‌های متنی و سازوکار موتورهای جستجوی مدرن؛ شامل نمایه‌سازی، پردازش پرس‌وجو، الگوریتم‌های رتبه‌بندی و معیارهای ارزیابی نظیر دقت و فراخوانی.
+              </p>
+              <div class="course-details">
+                <ul class="course-topics" aria-label="سرفصل‌های کلیدی">
+                  <li>نمایه‌سازی</li>
+                  <li>الگوریتم‌های رتبه‌بندی</li>
+                  <li>دقت و فراخوانی</li>
+                </ul>
+              </div>
+            </article>
+          </div><!-- End Course Card -->
 
+          <!-- درس ۴: مبانی علوم داده -->
+          <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="250">
+            <article class="course-card course-card--red">
+              <div class="course-card-header">
+                <div class="course-icon" aria-hidden="true">
+                  <i class="bi bi-bar-chart-line"></i>
+                </div>
+                <span class="course-level">تحلیل و استخراج دانش</span>
+              </div>
+              <h3 class="course-title">مبانی علوم داده</h3>
+              <p class="course-desc">
+                آشنایی با چرخه کامل تحلیل داده در حوزه‌های میان‌رشته‌ای؛ شامل پاک‌سازی و آماده‌سازی داده، مصورسازی، تحلیل‌های آماری و مبانی یادگیری ماشین برای استخراج بینش‌های دقیق از داده.
+              </p>
+              <div class="course-details">
+                <ul class="course-topics" aria-label="سرفصل‌های کلیدی">
+                  <li>آماده‌سازی و مصورسازی</li>
+                  <li>تحلیل آماری</li>
+                  <li>مبانی یادگیری ماشین</li>
+                </ul>
+              </div>
+            </article>
+          </div><!-- End Course Card -->
+
+          <!-- درس ۵: مبانی طراحی پایگاه داده -->
           <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="300">
-            <div class="service-item item-teal position-relative">
-              <div class="icon">
-                <svg width="100" height="100" viewBox="0 0 600 600" xmlns="http://www.w3.org/2000/svg">
-                  <path stroke="none" stroke-width="0" fill="#f5f5f5" d="M300,541.5067337569781C382.14930387511276,545.0595476570109,479.8736841581634,548.3450877840088,526.4010558755058,480.5488172755941C571.5218469581645,414.80211281144784,517.5187510058486,332.0715597781072,496.52539010469104,255.14436215662573C477.37192572678356,184.95920475031193,473.57363656557914,105.61284051026155,413.0603344069578,65.22779650032875C343.27470386102294,18.654635553484475,251.2091493199835,5.337323636656869,175.0934190732945,40.62881213300186C97.87086631185822,76.43348514350839,51.98124368387456,156.15599469081315,36.44837278890362,239.84606092416172C21.716077023791087,319.22268207091537,43.775223500013084,401.1760424656574,96.891909868211,461.97329694683043C147.22146801428983,519.5804099606455,223.5754009179313,538.201503339737,300,541.5067337569781"></path>
-                </svg>
-                <i class="bi bi-search"></i>
+            <article class="course-card course-card--indigo">
+              <div class="course-card-header">
+                <div class="course-icon" aria-hidden="true">
+                  <i class="bi bi-database"></i>
+                </div>
+                <span class="course-level">مهندسی و معماری داده</span>
               </div>
-              <a href="#" class="stretched-link">
-                <h3>بازیابی اطلاعات (IR)</h3>
-              </a>    
-              <p>بازیابی اطلاعات (IR) بر علم جستجو و یافتن اطلاعات مرتبط در مجموعه‌های بزرگ داده متمرکز است. این دوره مفاهیم اساسی مانند نمایه‌سازی، پردازش پرس‌وجو، الگوریتم‌های رتبه‌بندی و معیارهای ارزیابی مانند دقت و فراخوانی را پوشش می‌دهد.</p>
-            </div>
-          </div><!-- End Service Item -->
-
-          <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="400">
-            <div class="service-item item-red position-relative">
-              <div class="icon">
-                <svg width="100" height="100" viewBox="0 0 600 600" xmlns="http://www.w3.org/2000/svg">
-                  <path stroke="none" stroke-width="0" fill="#f5f5f5" d="M300,503.46388370962813C374.79870501325706,506.71871716319447,464.8034551963731,527.1746412648533,510.4981551193396,467.86667711651364C555.9287308511215,408.9015244558933,512.6030010748507,327.5744911775523,490.211057578863,256.5855673507754C471.097692560561,195.9906835881958,447.69079081568157,138.11976852964426,395.19560036434837,102.3242989838813C329.3053358748298,57.3949838291264,248.02791733380457,8.279543830951368,175.87071277845988,42.242879143198664C103.41431057327972,76.34704239035025,93.79494320519305,170.9812938413882,81.28167332365135,250.07896920659033C70.17666984294237,320.27484674793965,64.84698225790005,396.69656628748305,111.28512138212992,450.4950937839243C156.20124167950087,502.5303643271138,231.32542653798444,500.4755392045468,300,503.46388370962813"></path>
-                </svg>
-                <i class="bi bi-file-binary"></i>
+              <h3 class="course-title">مبانی طراحی پایگاه داده</h3>
+              <p class="course-desc">
+                آموزش اصول ساختاری و مهندسی برای طراحی پایگاه‌های داده کارآمد و پایدار؛ شامل مدل‌سازی مفهومی، تکنیک‌های نرمال‌سازی، یکپارچگی داده و بهینه‌سازی کارایی پرس‌وجوها.
+              </p>
+              <div class="course-details">
+                <ul class="course-topics" aria-label="سرفصل‌های کلیدی">
+                  <li>مدل‌سازی داده</li>
+                  <li>نرمال‌سازی</li>
+                  <li>بهینه‌سازی کارایی</li>
+                </ul>
               </div>
-              <a href="#" class="stretched-link">
-                <h3>مبانی علوم داده</h3>
-              </a>
-              <p>مبانی علوم داده، اصول و تکنیک‌های اساسی ضروری برای درک و کار با داده‌ها در رشته‌های مختلف را معرفی می‌کند و دانشجویان را به مهارت‌های مورد نیاز برای تحلیل و استخراج بینش از داده‌ها مجهز می‌سازد.</p>
-            </div>
-          </div><!-- End Service Item -->
+            </article>
+          </div><!-- End Course Card -->
 
-          <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="500">
-            <div class="service-item item-indigo position-relative">
-              <div class="icon">
-                <svg width="100" height="100" viewBox="0 0 600 600" xmlns="http://www.w3.org/2000/svg">
-                  <path stroke="none" stroke-width="0" fill="#f5f5f5" d="M300,532.3542879108572C369.38199826031484,532.3153073249985,429.10787420159085,491.63046689027357,474.5244479745417,439.17860296908856C522.8885846962883,383.3225815378663,569.1668002868075,314.3205725914397,550.7432151929288,242.7694973846089C532.6665558377875,172.5657663291529,456.2379748765914,142.6223662098291,390.3689995646985,112.34683881706744C326.66090330228417,83.06452184765237,258.84405631176094,53.51806209861945,193.32584062364296,78.48882559362697C121.61183558270385,105.82097193414197,62.805066853699245,167.19869350419734,48.57481801355237,242.6138429142374C34.843463184063346,315.3850353017275,76.69343916112496,383.4422959591041,125.22947124332185,439.3748458443577C170.7312796277747,491.8107796887764,230.57421082200815,532.3932930995766,300,532.3542879108572"></path>
-                </svg>
-                <i class="bi bi-database"></i>
+          <!-- درس ۶: برنامه‌نویسی پایتون -->
+          <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="350">
+            <article class="course-card course-card--pink">
+              <div class="course-card-header">
+                <div class="course-icon" aria-hidden="true">
+                  <i class="bi bi-code-slash"></i>
+                </div>
+                <span class="course-level">مبانی برنامه‌نویسی</span>
               </div>
-              <a href="#" class="stretched-link">
-                <h3>مبانی طراحی پایگاه داده</h3>
-              </a>
-              <p>این درس اصول و شیوه‌های اساسی برای ایجاد پایگاه‌های داده کارآمد و خوش‌ساختار را پوشش می‌دهد و پایه‌ای محکم برای طراحی راهکارهای ذخیره‌سازی داده فراهم می‌کند. دانشجویان مفاهیم کلیدی در طراحی پایگاه داده، تکنیک‌های نرمال‌سازی و بهترین روش‌ها برای بهینه‌سازی عملکرد پایگاه داده را خواهند آموخت.</p>
-            </div>
-          </div><!-- End Service Item -->
-
-          <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="600">
-            <div class="service-item item-pink position-relative">
-              <div class="icon">
-                <svg width="100" height="100" viewBox="0 0 600 600" xmlns="http://www.w3.org/2000/svg">
-                  <path stroke="none" stroke-width="0" fill="#f5f5f5" d="M300,566.797414625762C385.7384707136149,576.1784315230908,478.7894351017131,552.8928747891023,531.9192734346935,484.94944893311C584.6109503024035,417.5663521118492,582.489472248146,322.67544863468447,553.9536738515405,242.03673114598146C529.1557734026468,171.96086150256528,465.24506316201064,127.66468636344209,395.9583748389544,100.7403814666027C334.2173773831606,76.7482773500951,269.4350130405921,84.62216499799875,207.1952322260088,107.2889140133804C132.92018162631612,134.33871894543012,41.79353780512637,160.00259165414826,22.644507872594943,236.69541883565114C3.319112789854554,314.0945973066697,72.72355303640163,379.243833228382,124.04198916343866,440.3218312028393C172.9286146004772,498.5055451809895,224.45579914871206,558.5317968840102,300,566.797414625762"></path>
-                </svg>
-                <i class="bi bi-code-slash"></i>
+              <h3 class="course-title">برنامه‌نویسی پایتون</h3>
+              <p class="course-desc">
+                ایجاد تسلط عملی بر زبان پایتون برای توسعه نرم‌افزار و محاسبات علمی؛ با پوشش ساختارهای داده، کنترل جریان، توابع ماژولار و اصول برنامه‌نویسی شی‌ءگرا جهت نگارش کدهای خوانا و بهینه.
+              </p>
+              <div class="course-details">
+                <ul class="course-topics" aria-label="سرفصل‌های کلیدی">
+                  <li>ساختارهای داده</li>
+                  <li>شی‌ءگرایی (OOP)</li>
+                  <li>کدنویسی بهینه</li>
+                </ul>
               </div>
-              <a href="#" class="stretched-link">
-                <h3>برنامه‌نویسی پایتون</h3>
-              </a>
-              <p>این دوره دانشجویان را با یکی از محبوب‌ترین و پرکاربردترین زبان‌های برنامه‌نویسی جهان آشنا می‌کند. این دوره مفاهیم اساسی مانند متغیرها، ساختارهای داده، کنترل جریان، توابع و برنامه‌نویسی شی‌ءگرا را پوشش می‌دهد.</p>
-            </div>
-          </div><!-- End Service Item -->
+            </article>
+          </div><!-- End Course Card -->
 
-        </div>
+        </div><!-- End Courses Grid -->
+
+        <!-- Academic Schedule & Mentorship Callout -->
+        <aside class="courses-callout" data-aos="fade-up" data-aos-delay="150" aria-label="برنامه هفتگی و راهنمایی دانشجویان">
+          <div class="courses-callout-text">
+            <h3>دانشجویان متقاضی، سیلابس دروس و ساعات مشاوره</h3>
+            <p>
+              دانشجویان گرامی علاقه‌مند به اخذ پایان‌نامه و پروژه (در حوزه‌های NLP، مدل‌های زبانی بزرگ، هوش مصنوعی بازی یا صنعت) یا اطلاع از ساعات حضور هفتگی می‌توانند برنامه دانشکده را بررسی کرده یا پیام ارسال نمایند.
+            </p>
+          </div>
+          <div class="courses-callout-actions">
+            <a href="https://comp.ui.ac.ir/" target="_blank" rel="noopener" class="courses-btn courses-btn--outline">
+              <i class="bi bi-calendar3" aria-hidden="true"></i>
+              <span>برنامه هفتگی دانشکده</span>
+            </a>
+            <a href="#contact" class="courses-btn courses-btn--primary">
+              <i class="bi bi-envelope" aria-hidden="true"></i>
+              <span>تماس و هماهنگی</span>
+            </a>
+          </div>
+        </aside>
 
       </div>
 
-    </section><!-- /Services Section -->
+    </section><!-- /Teaching & Courses Section -->
 
-    <!-- Contact Section -->
-    <section id="contact" class="contact section">
+
+<!-- Contact Section -->
+    <section id="contact" class="contact section" aria-labelledby="contact-heading-fa">
 
       <!-- Section Title -->
       <div class="container section-title" data-aos="fade-up">
-        <h2>تماس</h2>
-        <p>می‌توانید از طریق روش‌های زیر با من در ارتباط باشید:</p>
+        <h2 id="contact-heading-fa">تماس و همکاری‌های علمی</h2>
+        <p>ارتباط جهت راهنمایی پایان‌نامه، همکاری‌های پژوهشی، داوری مقالات و پروژه‌های هوش مصنوعی صنعتی</p>
       </div><!-- End Section Title -->
 
-      <div class="container" data-aos="fade" data-aos-delay="100">
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
 
-        <div class="row gy-4">
+        <div class="row g-4 align-items-stretch">
 
-          <div class="col-lg-4">
-            <div class="info-item d-flex">
-              <i class="bi bi-geo-alt flex-shrink-0"></i>
-              <div>
-                <h3>آدرس</h3>
-                <p>اتاق ۱۱۷، دانشکده مهندسی کامپیوتر، دانشگاه اصفهان، خیابان هزارجریب، شهر اصفهان، استان اصفهان، ایران</p>
+          <!-- ستون اطلاعات تماس دانشگاهی -->
+          <div class="col-lg-5">
+            <aside class="contact-info-card" aria-label="اطلاعات تماس دفتر دانشگاهی">
+              <div class="contact-card-header">
+                <h3>دفتر دانشگاهی و راه‌های ارتباطی</h3>
+                <p>
+                  دانشجویان متقاضی تحصیلات تکمیلی، پژوهشگران و همکاران صنعتی می‌توانند از طریق فرم روبه‌رو یا کانال‌های رسمی دانشگاه با اینجانب در تماس باشند.
+                </p>
               </div>
-            </div><!-- End Info Item -->
 
-            <div class="info-item d-flex">
-              <i class="bi bi-telephone flex-shrink-0"></i>
-              <div>
-                <h3>تلفن تماس</h3>
-                <p>۹۸۳۱۳۷۹۳۴۵۳۷+</p>
+              <ul class="contact-info-list">
+                <li class="info-item">
+                  <div class="info-icon" aria-hidden="true">
+                    <i class="bi bi-geo-alt"></i>
+                  </div>
+                  <div>
+                    <h4>آدرس دفتر</h4>
+                    <p>اتاق ۱۱۷، دانشکده مهندسی کامپیوتر، دانشگاه اصفهان، خیابان هزارجریب، اصفهان، ایران</p>
+                  </div>
+                </li>
+
+                <li class="info-item">
+                  <div class="info-icon" aria-hidden="true">
+                    <i class="bi bi-telephone"></i>
+                  </div>
+                  <div>
+                    <h4>تلفن دفتر</h4>
+                    <p><a href="tel:+983137934537" dir="ltr">+98 31 3793 4537</a></p>
+                  </div>
+                </li>
+
+                <li class="info-item">
+                  <div class="info-icon" aria-hidden="true">
+                    <i class="bi bi-envelope"></i>
+                  </div>
+                  <div>
+                    <h4>ایمیل دانشگاهی</h4>
+                    <p dir="ltr">mm.rezapour AT ec.iut.ac DOT ir</p>
+                  </div>
+                </li>
+
+                <li class="info-item">
+                  <div class="info-icon" aria-hidden="true">
+                    <i class="bi bi-clock"></i>
+                  </div>
+                  <div>
+                    <h4>برنامه هفتگی و ساعات مشاوره</h4>
+                    <p>
+                      <a href="https://comp.ui.ac.ir/" target="_blank" rel="noopener">
+                        مشاهده برنامه هفتگی دانشکده مهندسی کامپیوتر (PDF)
+                      </a>
+                    </p>
+                  </div>
+                </li>
+              </ul>
+
+              <div class="contact-guidance">
+                <h4><i class="bi bi-info-circle" aria-hidden="true"></i> راهنمای دانشجویان متقاضی پایان‌نامه</h4>
+                <p>
+                  در صورت ارسال پیام برای اخذ پایان‌نامه یا پروژه در حوزه‌های NLP، مدل‌های زبانی بزرگ و هوش مصنوعی بازی‌ها، لطفاً خلاصه‌ای از سوابق و علایق پژوهشی خود را ذکر فرمایید.
+                </p>
               </div>
-            </div><!-- End Info Item -->
+            </aside>
+          </div><!-- End Contact Info Card -->
 
-            <div class="info-item d-flex">
-              <i class="bi bi-envelope flex-shrink-0"></i>
-              <div>
-                <h3>ایمیل</h3>
-                <p>mm.rezapour A.T ec.iut.ac DOT ir</p>
+          <!-- ستون فرم تماس دسترس‌پذیر -->
+          <div class="col-lg-7">
+            <div class="contact-form-card">
+              <div class="contact-form-header">
+                <h3>ارسال مستقیم پیام</h3>
+                <p>پیام شما مستقیماً به صندوق ایمیل اینجانب ارسال می‌شود. لطفاً موضوع پیام را دقیق وارد نمایید.</p>
               </div>
-            </div><!-- End Info Item -->
 
-          </div>
+              <form action="https://api.web3forms.com/submit" method="POST" id="contact-form" class="php-email-form">
 
-          <div class="col-lg-8">
-            <form action="https://api.web3forms.com/submit" method="POST" id="contact-form" class="php-email-form" data-aos="fade-up" data-aos-delay="200">
-              
-              <input type="hidden" name="access_key" value="954cac1d-3cf1-4494-aee7-a569273992f1">
-              
-              <input type="checkbox" name="botcheck" class="hidden" style="display: none;">
+                <input type="hidden" name="access_key" value="954cac1d-3cf1-4494-aee7-a569273992f1">
+                <input type="checkbox" name="botcheck" class="hidden" style="display: none;" tabindex="-1" autocomplete="off">
 
-              <div class="row gy-4">
+                <div class="row g-3">
 
-                <div class="col-md-6">
-                  <input type="text" name="name" class="form-control" placeholder="نام شما" required="">
+                  <div class="col-md-6">
+                    <label for="contact-name-fa" class="contact-label">نام و نام خانوادگی <span aria-hidden="true">*</span></label>
+                    <input type="text" id="contact-name-fa" name="name" class="form-control" placeholder="مثلاً: سارا احمدی" autocomplete="name" required>
+                  </div>
+
+                  <div class="col-md-6">
+                    <label for="contact-email-fa" class="contact-label">ایمیل <span aria-hidden="true">*</span></label>
+                    <input type="email" id="contact-email-fa" name="email" class="form-control" dir="ltr" placeholder="name@university.ac.ir" autocomplete="email" required>
+                  </div>
+
+                  <div class="col-md-6">
+                    <label for="contact-type-fa" class="contact-label">حوزه پیام</label>
+                    <select id="contact-type-fa" name="inquiry_type" class="form-select">
+                      <option value="همکاری پژوهشی">همکاری پژوهشی و مقالات</option>
+                      <option value="پایان‌نامه و تحصیلات تکمیلی">مشاوره و اخذ پایان‌نامه / پروژه</option>
+                      <option value="پروژه صنعتی و هوش مصنوعی">پروژه‌های صنعتی و مشاوره هوش مصنوعی</option>
+                      <option value="داوری و امور ویراستاری">داوری مجلات و کمیته علمی</option>
+                      <option value="امور دروس و ساعات حضور">پرسش درباره دروس و برنامه هفتگی</option>
+                      <option value="سایر موارد">سایر موارد</option>
+                    </select>
+                  </div>
+
+                  <div class="col-md-6">
+                    <label for="contact-subject-fa" class="contact-label">موضوع <span aria-hidden="true">*</span></label>
+                    <input type="text" id="contact-subject-fa" name="subject" class="form-control" placeholder="عنوان کوتاه و شفاف پیام" required>
+                  </div>
+
+                  <div class="col-12">
+                    <label for="contact-message-fa" class="contact-label">متن پیام <span aria-hidden="true">*</span></label>
+                    <textarea id="contact-message-fa" name="message" class="form-control" rows="6" placeholder="لطفاً جزئیات درخواست، وابستگی دانشگاهی/سازمانی یا زمینه پروژه را بنویسید..." required></textarea>
+                  </div>
+
+                  <div class="col-12">
+                    <div class="loading" id="form-loading" role="status" aria-live="polite" style="display: none;">در حال ارسال پیام...</div>
+                    <div class="error-message" id="form-error" role="alert" aria-live="assertive" style="display: none;"></div>
+                    <div class="sent-message" id="form-success" role="status" aria-live="polite" style="display: none;">پیام شما با موفقیت ارسال شد. سپاسگزارم!</div>
+                  </div>
+
+                  <div class="col-12 contact-submit-row">
+                    <button type="submit" class="contact-submit-btn">
+                      <i class="bi bi-send" aria-hidden="true"></i>
+                      <span>ارسال پیام</span>
+                    </button>
+                  </div>
+
                 </div>
-
-                <div class="col-md-6 ">
-                  <input type="email" class="form-control" name="email" placeholder="ایمیل شما" required="">
-                </div>
-
-                <div class="col-md-12">
-                  <input type="text" class="form-control" name="subject" placeholder="موضوع" required="">
-                </div>
-
-                <div class="col-md-12">
-                  <textarea class="form-control" name="message" rows="6" placeholder="پیام" required=""></textarea>
-                </div>
-
-                <div class="col-md-12 text-center">
-                  <!-- پیام‌های وضعیت با آی‌دی‌های جدید و استایل اصلی قالب -->
-                  <div class="loading" id="form-loading" style="display: none;">در حال ارسال</div>
-                  <div class="error-message" id="form-error" style="display: none;"></div>
-                  <div class="sent-message" id="form-success" style="display: none;">پیام شما ارسال شد. متشکرم!</div>
-
-                  <button type="submit">ارسال پیام</button>
-                </div>
-
-              </div>
-            </form>
+              </form>
+            </div>
           </div><!-- End Contact Form -->
 
         </div>
@@ -1090,10 +1662,15 @@
 
   </main>
 
-	<footer id="footer" class="footer position-relative light-background">
+	 <footer id="footer" class="footer position-relative light-background">
 		<div class="container">
-		  <h3 class="sitename">دکتر محمد مهدی رضاپور</h3>
-		  <p>استادیار دانشکده مهندسی کامپیوتر دانشگاه اصفهان — پردازش زبان طبیعی، LLM و هوش مصنوعی بازی‌های رایانه‌ای</p>
+		  <div class="footer-profile">
+			<img src="assets/img/mohammad-mahdi-rezapour.webp" width="92" height="92" loading="lazy" decoding="async" class="footer-profile-img" alt="دکتر محمد مهدی رضاپور">
+			<div class="footer-profile-text">
+			  <h3 class="sitename">دکتر محمد مهدی رضاپور</h3>
+			  <p>استادیار دانشکده مهندسی کامپیوتر دانشگاه اصفهان — پردازش زبان طبیعی، LLM و هوش مصنوعی بازی‌های رایانه‌ای</p>
+			</div>
+		  </div>
 		  <div class="social-links d-flex justify-content-center">
 			<a href="https://scholar.google.com/citations?user=1r-O1xIAAAAJ&hl=en&oi=ao" title="Google Scholar" target="_blank" rel="noopener"><i class="bi bi-google"></i></a>
 			<a href="https://x.com/mm_rezapour" title="X (Twitter)" target="_blank" rel="noopener"><i class="bi bi-twitter-x"></i></a>
@@ -1145,6 +1722,33 @@
 		  window.Typed.prototype = OriginalTyped.prototype;
 		}
 	  </script>
+	  
+		<script>
+			// تنظیم خودکار جهت راست‌به‌چپ (RTL) برای چیدمان Isotope بدون نیاز به دستکاری main.js
+			if (typeof window.Isotope === 'function') {
+			  const OriginalIsotope = window.Isotope;
+			  const WrappedIsotope = function (elem, options) {
+				const isRTL = document.documentElement.getAttribute('dir') === 'rtl' ||
+							  getComputedStyle(document.documentElement).direction === 'rtl';
+				const mergedOptions = Object.assign({ originLeft: !isRTL }, options || {});
+				return new OriginalIsotope(elem, mergedOptions);
+			  };
+			  WrappedIsotope.prototype = OriginalIsotope.prototype;
+			  Object.assign(WrappedIsotope, OriginalIsotope);
+			  window.Isotope = WrappedIsotope;
+			}
+		  </script>
+		  
+		  
+		<script>
+			// کاهش offset پیش‌فرض AOS از 120 به 20 برای جلوگیری از جا ماندن بخش‌های انتهای صفحه
+			if (window.AOS && typeof window.AOS.init === 'function') {
+			  const originalAosInit = window.AOS.init.bind(window.AOS);
+			  window.AOS.init = function (options) {
+				return originalAosInit(Object.assign({ offset: 20 }, options || {}));
+			  };
+			}
+		</script>
 
   <!-- Main JS File -->
   <script src="assets/js/main.js"></script>
@@ -1309,24 +1913,56 @@
 	  });
 	</script>
 	
-	<script>
-	  document.addEventListener('DOMContentLoaded', () => {
-		const refreshAOS = () => {
-		  if (typeof AOS !== 'undefined') {
-			AOS.refresh();
-		  }
-		};
+<script>
+    document.addEventListener('DOMContentLoaded', () => {
+      let refreshTimer = null;
+      const scheduleAosRefresh = () => {
+        if (typeof AOS === 'undefined') return;
+        clearTimeout(refreshTimer);
+        refreshTimer = setTimeout(() => {
+          AOS.refresh();
+        }, 120);
+      };
 
-		// Refresh once Isotope images finish laying out
-		const grid = document.querySelector('.isotope-container');
-		if (grid && typeof imagesLoaded !== 'undefined') {
-		  imagesLoaded(grid, refreshAOS);
-		}
+      // ۱. بازمحاسبه خودکار AOS با هرگونه تغییر ارتفاع (فیلتر Isotope، لود فونت‌ها و تصاویر Lazy)
+      const mainEl = document.querySelector('main');
+      if (mainEl && 'ResizeObserver' in window) {
+        const mainResizeObserver = new ResizeObserver(scheduleAosRefresh);
+        mainResizeObserver.observe(mainEl);
+      }
 
-		// Quick fallback refresh without waiting for external fonts/scripts
-		setTimeout(refreshAOS, 600);
-	  });
-	</script>
+      if (document.fonts && document.fonts.ready) {
+        document.fonts.ready.then(scheduleAosRefresh);
+      }
+
+      const grid = document.querySelector('.isotope-container');
+      if (grid && typeof imagesLoaded !== 'undefined') {
+        imagesLoaded(grid, scheduleAosRefresh);
+      }
+
+      // ۲. شبکه ایمنی با IntersectionObserver: هیچ بخشی در دید کاربر نباید روی opacity: 0 باقی بماند
+      if ('IntersectionObserver' in window) {
+        const aosElements = document.querySelectorAll('[data-aos]');
+        const aosFallbackObserver = new IntersectionObserver(
+          (entries, observer) => {
+            entries.forEach((entry) => {
+              if (!entry.isIntersecting) return;
+              const el = entry.target;
+              setTimeout(() => {
+                if (!el.classList.contains('aos-animate')) {
+                  el.classList.add('aos-animate', 'aos-force-visible');
+                }
+                observer.unobserve(el);
+              }, 180);
+            });
+          },
+          { threshold: 0.01 }
+        );
+
+        aosElements.forEach((el) => aosFallbackObserver.observe(el));
+      }
+    });
+  </script>
 	
 <script>
   document.addEventListener('DOMContentLoaded', () => {
