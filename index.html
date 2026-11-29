@@ -227,7 +227,7 @@
   }
   </script>
   
-  <!-- Structured Data: Selected Q1 Publications -->
+  <!-- Structured Data: Selected Q1 Publications (Enhanced) -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -236,11 +236,26 @@
         "@type": "ScholarlyArticle",
         "headline": "A Two-Dimensional Affective Approach for Dynamic Difficulty Adjustment Based on Player Chat Analysis",
         "datePublished": "2026",
-        "author": { "@id": "https://mehdirezapour.ir/#person" },
-        "isPartOf": {
-          "@type": "Periodical",
-          "name": "International Journal of Human-Computer Interaction"
+        "author": [
+          { "@id": "https://mehdirezapour.ir/#person" }
+        ],
+        "publisher": {
+          "@type": "Organization",
+          "name": "Taylor & Francis"
         },
+        "isPartOf": {
+          "@type": "PublicationIssue",
+          "issueNumber": "20",
+          "isPartOf": {
+            "@type": "PublicationVolume",
+            "volumeNumber": "42",
+            "isPartOf": {
+              "@type": "Periodical",
+              "name": "International Journal of Human-Computer Interaction"
+            }
+          }
+        },
+        "pagination": "17804-17831",
         "sameAs": "https://doi.org/10.1080/10447318.2026.2628144",
         "url": "https://mehdirezapour.ir/news-dda-chat-paper.html",
         "keywords": ["Natural Language Processing", "Dynamic Difficulty Adjustment", "Affective Analysis", "Dota 2", "Player Chat Analysis"]
@@ -249,36 +264,80 @@
         "@type": "ScholarlyArticle",
         "headline": "Learning experience assessment through players chat content in multiplayer online games",
         "datePublished": "2024",
-        "author": { "@id": "https://mehdirezapour.ir/#person" },
+        "author": [
+          { "@id": "https://mehdirezapour.ir/#person" },
+          { "@type": "Person", "name": "Afsaneh Fatemi" },
+          { "@type": "Person", "name": "Mohammad Ali Nematbakhsh" }
+        ],
+        "publisher": {
+          "@type": "Organization",
+          "name": "Elsevier"
+        },
         "isPartOf": {
-          "@type": "Periodical",
-          "name": "Computers in Human Behavior"
+          "@type": "PublicationVolume",
+          "volumeNumber": "151",
+          "isPartOf": {
+            "@type": "Periodical",
+            "name": "Computers in Human Behavior"
+          }
         },
         "sameAs": "https://doi.org/10.1016/j.chb.2023.108003",
+        "url": "https://mehdirezapour.ir/#resume",
         "keywords": ["BERT", "Stealth Assessment", "Natural Language Processing", "Game-based Learning"]
       },
       {
         "@type": "ScholarlyArticle",
         "headline": "A methodology for using players’ chat content for dynamic difficulty adjustment in metaverse multiplayer games",
         "datePublished": "2024",
-        "author": { "@id": "https://mehdirezapour.ir/#person" },
+        "author": [
+          { "@id": "https://mehdirezapour.ir/#person" },
+          { "@type": "Person", "name": "Afsaneh Fatemi" },
+          { "@type": "Person", "name": "Mohammad Ali Nematbakhsh" }
+        ],
+        "publisher": {
+          "@type": "Organization",
+          "name": "Elsevier"
+        },
         "isPartOf": {
-          "@type": "Periodical",
-          "name": "Applied Soft Computing"
+          "@type": "PublicationVolume",
+          "volumeNumber": "156",
+          "isPartOf": {
+            "@type": "Periodical",
+            "name": "Applied Soft Computing"
+          }
         },
         "sameAs": "https://doi.org/10.1016/j.asoc.2024.111497",
+        "url": "https://mehdirezapour.ir/#resume",
         "keywords": ["ChatDDA", "Natural Language Processing", "Dynamic Difficulty Adjustment", "Metaverse", "BERT", "RoBERTa"]
       },
       {
         "@type": "ScholarlyArticle",
         "headline": "DeepSkill: A methodology for measuring teams’ skills in massively multiplayer online games",
         "datePublished": "2024",
-        "author": { "@id": "https://mehdirezapour.ir/#person" },
-        "isPartOf": {
-          "@type": "Periodical",
-          "name": "Multimedia Tools and Applications"
+        "author": [
+          { "@id": "https://mehdirezapour.ir/#person" },
+          { "@type": "Person", "name": "Afsaneh Fatemi" },
+          { "@type": "Person", "name": "Mohammad Ali Nematbakhsh" }
+        ],
+        "publisher": {
+          "@type": "Organization",
+          "name": "Springer Nature"
         },
+        "isPartOf": {
+          "@type": "PublicationIssue",
+          "issueNumber": "10",
+          "isPartOf": {
+            "@type": "PublicationVolume",
+            "volumeNumber": "83",
+            "isPartOf": {
+              "@type": "Periodical",
+              "name": "Multimedia Tools and Applications"
+            }
+          }
+        },
+        "pagination": "31049-31079",
         "sameAs": "https://doi.org/10.1007/s11042-023-15796-x",
+        "url": "https://mehdirezapour.ir/#resume",
         "keywords": ["DeepSkill", "Deep Learning", "MMO", "Skill Assessment", "Gameplay Data"]
       }
     ]
@@ -371,6 +430,61 @@
   }
   </script>
   
+  <!-- Structured Data: Academic Events & Editorial Issues -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "PublicationIssue",
+        "name": "Special Issue on Large Language Models and Their Applications",
+        "datePublished": "2025",
+        "isPartOf": {
+          "@type": "Periodical",
+          "name": "Journal of Computing and Security (JComSec)",
+          "url": "https://jcomsec.ui.ac.ir"
+        },
+        "editor": [
+          { "@id": "https://mehdirezapour.ir/#person" },
+          { "@type": "Person", "name": "Mohammad Ali Nematbakhsh" }
+        ]
+      },
+      {
+        "@type": "EducationEvent",
+        "name": "Research Meeting: Innovative Research Areas in Computer Games",
+        "performer": { "@id": "https://mehdirezapour.ir/#person" },
+        "organizer": { "@id": "https://mehdirezapour.ir/#university-of-isfahan" },
+        "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+        "location": {
+          "@type": "Place",
+          "name": "Video Conference Hall, 3rd Floor, Faculty of Computer Engineering, University of Isfahan",
+          "address": {
+            "@type": "PostalAddress",
+            "addressLocality": "Isfahan",
+            "addressCountry": "IR"
+          }
+        }
+      }
+    ]
+  }
+  </script>
+  
+  <!-- Structured Data: Primary Site Navigation -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ItemList",
+    "itemListElement": [
+      { "@type": "SiteNavigationElement", "position": 1, "name": "Home", "url": "https://mehdirezapour.ir/#hero" },
+      { "@type": "SiteNavigationElement", "position": 2, "name": "About", "url": "https://mehdirezapour.ir/#about" },
+      { "@type": "SiteNavigationElement", "position": 3, "name": "News", "url": "https://mehdirezapour.ir/#news" },
+      { "@type": "SiteNavigationElement", "position": 4, "name": "CV & Papers", "url": "https://mehdirezapour.ir/#resume" },
+      { "@type": "SiteNavigationElement", "position": 5, "name": "Projects", "url": "https://mehdirezapour.ir/#portfolio" },
+      { "@type": "SiteNavigationElement", "position": 6, "name": "Courses", "url": "https://mehdirezapour.ir/#services" },
+      { "@type": "SiteNavigationElement", "position": 7, "name": "Contact", "url": "https://mehdirezapour.ir/#contact" }
+    ]
+  }
+  </script>
   
   <!-- =======================================================
   * Template Name: MyResume
@@ -465,27 +579,35 @@
   })();
 </script>
 
-<a href="/fa" class="lang-switch-fixed" title="Persian Version">
-	<img src="assets/img/IR.jpg" alt="Iran Flag">
+<a href="#hero" class="skip-to-content">Skip to main content</a>
+
+<a href="/fa" class="lang-switch-fixed" title="نسخه فارسی (Persian Version)" aria-label="Switch to Persian version">
+  <img src="assets/img/IR.jpg" alt="Iran Flag — Persian Version">
 </a>
 
-  <header id="header" class="header d-flex flex-column justify-content-center">
+  <header id="header" class="header d-flex flex-column justify-content-xl-center">
 
-    <i class="header-toggle d-xl-none bi bi-list"></i>
+    <button type="button"
+            class="header-toggle d-xl-none bi bi-list"
+            aria-label="Toggle navigation menu"
+            aria-controls="navmenu"
+            aria-expanded="false"></button>
 
-    <nav id="navmenu" class="navmenu">
+    <nav id="navmenu" class="navmenu" aria-label="Primary navigation">
       <ul>
-        <li><a href="#hero" class="active"><i class="bi bi-house navicon"></i><span>Home</span></a></li>
-        <li><a href="#about"><i class="bi bi-person navicon"></i><span>About</span></a></li>
-        <li><a href="#resume"><i class="bi bi-file-earmark-text navicon"></i><span>Resume</span></a></li>
-        <li><a href="#portfolio"><i class="bi bi-images navicon"></i><span>Portfolio</span></a></li>
-        <li><a href="#services"><i class="bi bi-book"></i><span>Courses</span></a></li>
-        <li><a href="#contact"><i class="bi bi-envelope navicon"></i><span>Contact</span></a></li>
-		<li><a href="fa"><i class="bi bi-translate navicon"></i><span>Persian (فارسی)</span></a></li>
+        <li><a href="#hero" class="active"><i class="bi bi-house navicon" aria-hidden="true"></i><span>Home</span></a></li>
+        <li><a href="#about"><i class="bi bi-person navicon" aria-hidden="true"></i><span>About</span></a></li>
+        <li><a href="#news"><i class="bi bi-newspaper navicon" aria-hidden="true"></i><span>News</span></a></li>
+        <li><a href="#resume"><i class="bi bi-file-earmark-text navicon" aria-hidden="true"></i><span>CV &amp; Papers</span></a></li>
+        <li><a href="#portfolio"><i class="bi bi-grid navicon" aria-hidden="true"></i><span>Projects</span></a></li>
+        <li><a href="#services"><i class="bi bi-book navicon" aria-hidden="true"></i><span>Courses</span></a></li>
+        <li><a href="#contact"><i class="bi bi-envelope navicon" aria-hidden="true"></i><span>Contact</span></a></li>
+        <li class="nav-lang-item"><a href="/fa" lang="fa" hreflang="fa"><i class="bi bi-translate navicon" aria-hidden="true"></i><span>فارسی (Persian)</span></a></li>
       </ul>
     </nav>
 
-  </header>
+</header>
+
 
   <main class="main">
 
@@ -737,384 +859,607 @@
 
 
 <!-- News Section -->
-<section id="news" class="news section">
-
- <!-- Section Title -->
- <div class="container section-title" data-aos="fade-up">
- <h2>News</h2>
- <p>Stay updated with the latest happenings and announcements.</p>
- </div><!-- End Section Title -->
-
- <div class="container" data-aos="fade-up" data-aos-delay="100">
-
- <div class="swiper init-swiper">
- <script type="application/json" class="swiper-config">
- {
- "loop": true,
- "speed": 600,
- "autoplay": false,
- "slidesPerView": "auto",
- "pagination": {
- "el": ".swiper-pagination",
- "type": "bullets",
- "clickable": true
- }
- }
- </script>
- <div class="swiper-wrapper">
- 
-<div class="swiper-slide">
-  <div class="news-item">
-    <div class="row gy-4 justify-content-center align-items-center">
-      <div class="col-lg-7">
-        <div class="news-content">
-          <h3><a href="news-dda-chat-paper.html" target="_blank">New Publication: Dynamic Difficulty Adjustment Based on Player Chat Analysis</a></h3>
-          <p>
-            I am thrilled to announce the publication of my latest research article in the prestigious <em>International Journal of Human–Computer Interaction</em> (ranked in the Top 10% of HCI journals)! This paper introduces a cost-effective, NLP-based approach to dynamically adjust video game difficulty by analyzing players' in-game chat messages, eliminating the need for expensive physiological sensors.
-          </p>
-          <div class="news-meta">
-            <p><strong>Published In:</strong> International Journal of Human–Computer Interaction</p>
-            <p><strong>Date:</strong> 26 Feb 2026</p>
-            <p><strong>DOI:</strong> <a href="https://doi.org/10.1080/10447318.2026.2628144" target="_blank">10.1080/10447318.2026.2628144</a></p>
-          </div>
-          
-          <div class="d-flex align-items-center">
-            <a href="news-dda-chat-paper.html" class="read-more" target="_blank">Read Full Summary</a>
-            <a href="https://doi.org/10.1080/10447318.2026.2628144" target="_blank" style="margin-left: 20px; color: #0563bb; font-weight: 600; font-size: 14px;">
-               <i class="bi bi-box-arrow-up-right"></i> Journal Link
-            </a>
-          </div>
-        </div>
-      </div>
-      <div class="col-lg-5 text-center">
-        <img src="assets/img/news/paper-first-page.webp" loading="lazy" decoding="async" class="img-fluid news-img shadow" alt="First page of the research paper: Dynamic Difficulty Adjustment">
-      </div>
-    </div>
-  </div>
-</div>
-
- 
- 
- <div class="swiper-slide">
-  <div class="news-item">
-    <div class="row gy-4 justify-content-center align-items-center">
-      <div class="col-lg-7">
-        <div class="news-content">
-          <h3><a href="https://jcomsec.ui.ac.ir" target="_blank">Call for Papers: Special Issue on Large Language Models</a></h3>
-          <p>
-            The Journal of Computing and Security invites submissions for a special issue on "Large Language Models and Their Applications." This issue will explore the latest advancements, challenges, and future directions of LLMs. We welcome original research articles and reviews.
-          </p>
-          <div class="news-meta">
-            <p><strong>Submission Deadline:</strong> 30 August 2025</p>
-            <p><strong>Initial Decision Notification:</strong> 30 October 2025</p>
-          </div>
-
-          <!-- Guest Editors Section -->
-          <div class="guest-editors" style="margin-top: 15px;">
-            <p><strong>Guest Editors:</strong></p>
-            <ul style="list-style: none; padding: 0; margin: 0;">
-              <li>Dr. Mohammad Ali Nematbakhsh (Full Professor, University of Isfahan)</li>
-              <li>Dr. Mohammad Mahdi Rezapour (Assistant Professor, University of Isfahan)</li>
-            </ul>
-          </div>
-          <!-- End Guest Editors Section -->
-
-          <a href="https://jcomsec.ui.ac.ir" class="read-more" target="_blank">Learn More</a>
-        </div>
-      </div>
-      <div class="col-lg-5 text-center">
-        <img src="assets/img/news/JCS_SpecialIssueLLM_.webp" loading="lazy" decoding="async" class="img-fluid news-img" alt="Call for Papers: Special Issue on Large Language Models Journal of Computing and Security">
-      </div>
-    </div>
-  </div>
-</div><!-- End news item -->
-
-<div class="swiper-slide">
-  <div class="news-item">
-    <div class="row gy-4 justify-content-center align-items-center">
-      <div class="col-lg-7">
-        <div class="news-content">
-          <h3><a href="#">New Graduate Course Offering: Deep Learning</a></h3>
-          <p>
-            For the upcoming Spring semester, I will be instructing a "Deep Learning" course for graduate students (Master's and PhD) in the Computer Engineering Department. The curriculum will have a significant focus on the fields of Generative AI and Large Language Models (LLMs).
-          </p>
-          
-          <!-- Key Textbooks Section -->
-          <div class="key-textbooks" style="margin-top: 15px;">
-            <p><strong>Key Textbooks:</strong></p>
-            <ul style="padding-left: 20px; margin-bottom: 15px;">
-              <li><em>Understanding Deep Learning</em> by S. J. Prince (2024)</li>
-              <li><em>Deep Learning for Beginners</em> by P. Rivas (2020)</li>
-              <li><em>Build a Large Language Model (From Scratch)</em> by S. Raschka (2024)</li>
-            </ul>
-          </div>
-          <!-- End Key Textbooks Section -->
-
-          <a href="#" class="read-more">View Course Details</a>
-        </div>
-      </div>
-      <div class="col-lg-5 text-center">
-        <img src="assets/img/news/deep-learning-course.webp" loading="lazy" decoding="async" class="img-fluid news-img" alt="Deep Learning Course Announcement">
-      </div>
-    </div>
-  </div>
-</div><!-- End news item -->
-
-<div class="swiper-slide">
-  <div class="news-item">
-    <div class="row gy-4 justify-content-center align-items-center">
-      <div class="col-lg-7">
-        <div class="news-content">
-          <h3><a href="https://mehdirezapour.ir/" target="_blank">Research Meeting: Innovative Research Areas in Computer Games</a></h3>
-          <p>
-            Announcing a scientific meeting for Research Week on the topic of "Innovative Research Areas in Computer Games," presented by Dr. Mohammad Mahdi Rezapour, a faculty member of the Software Engineering group at the University of Isfahan.
-          </p>
-          <div class="news-meta">
-            <p><strong>Speaker:</strong> Dr. Mohammad Mahdi Rezapour</p>
-            <p><strong>Date:</strong> Tuesday, 27 Azar (December 18)</p>
-            <p><strong>Time:</strong> 11:00 AM</p>
-            <p><strong>Location:</strong> University of Isfahan, 3rd Floor, Computer Engineering Faculty, Video Conference Hall</p>
-          </div>
-          <a href="mailto:mm.rezapour@ec.iut.ac.ir" class="read-more">Contact for Info</a>
-        </div>
-      </div>
-      <div class="col-lg-5 text-center">
-        <img src="assets/img/news/research-meeting-games.webp" loading="lazy" decoding="async" class="img-fluid news-img02" alt="Innovative Research Areas in Computer Games Meeting, University of Isfahan">
-      </div>
-    </div>
-  </div>
-</div><!-- End news item -->
- 
- </div>
- <div class="swiper-pagination"></div>
- </div>
-
- </div>
-
-</section><!-- /News Section -->
-
-
-
-    <!-- Resume Section -->
-    <section id="resume" class="resume section">
+    <section id="news" class="news section" aria-labelledby="news-heading">
 
       <!-- Section Title -->
       <div class="container section-title" data-aos="fade-up">
-        <h2>Resume</h2>
-        <p>If you would like to receive my complete resume, please kindly send a message.</p>
+        <h2 id="news-heading">News &amp; Announcements</h2>
+        <p>Recent Q1 publications, editorial initiatives, graduate teaching, and academic seminars.</p>
       </div><!-- End Section Title -->
-	  
-	  
 
-	   <div class="container">
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
 
-        <div class="row">
-		
-		   <!-- Left Column: Peer Reviews (Part 1) -->
-          <div class="col-lg-6" data-aos="fade-up" data-aos-delay="100">
-		
-		  	<h3 class="resume-title">Academic Position &amp; Selected Publications</h3>
+        <div class="swiper init-swiper news-swiper">
+          <script type="application/json" class="swiper-config">
+          {
+            "loop": true,
+            "speed": 600,
+            "autoplay": {
+              "enabled": false,
+              "delay": 5000,
+              "pauseOnMouseEnter": true
+            },
+            "slidesPerView": 1,
+            "spaceBetween": 24,
+            "navigation": {
+              "nextEl": "#news .news-swiper-next",
+              "prevEl": "#news .news-swiper-prev"
+            },
+            "pagination": {
+              "el": "#news .swiper-pagination",
+              "type": "bullets",
+              "clickable": true
+            }
+          }
+          </script>
 
-            <div class="resume-item">
-              <h4>Assistant Professor of Software Engineering</h4>
-              <h5>Present</h5>
-              <p><em>Faculty of Computer Engineering, University of Isfahan, Iran</em></p>
-              <p>Research and teaching in Natural Language Processing (NLP), Large Language Models (LLMs), Video Game AI, Player Behavior Analysis, and Industrial AI.</p>
+          <div class="news-controls">
+            <span class="news-controls-hint">
+              <i class="bi bi-newspaper" aria-hidden="true"></i>
+              Academic Highlights
+            </span>
+            <div class="news-nav-group">
+              <button type="button" class="news-nav-btn news-swiper-prev" aria-label="Previous announcement">
+                <i class="bi bi-chevron-left" aria-hidden="true"></i>
+              </button>
+              <button type="button" class="news-nav-btn news-swiper-next" aria-label="Next announcement">
+                <i class="bi bi-chevron-right" aria-hidden="true"></i>
+              </button>
             </div>
+          </div>
 
-            <div class="resume-item">
-              <h4>A Two-Dimensional Affective Approach for Dynamic Difficulty Adjustment Based on Player Chat Analysis</h4>
-              <h5>2026</h5>
-              <p><em>International Journal of Human-Computer Interaction, Vol. 42(20), pp. 17804–17831 (Taylor &amp; Francis, Q1, Top 10% Journal)</em></p>
-              <ul>
-                <li><strong>Solo Author:</strong> Mohammad Mahdi Rezapour</li>
-                <li>Fine-tuned language models on annotated <em>Dota 2</em> chat datasets (&gt;97% accuracy) across hope, frustration, anxiety, and boredom for genre-agnostic dynamic difficulty adjustment (DDA).</li>
-                <li><a href="news-dda-chat-paper.html">Read Summary</a> | <a href="https://doi.org/10.1080/10447318.2026.2628144" target="_blank" rel="noopener">DOI: 10.1080/10447318.2026.2628144</a></li>
-              </ul>
+          <div class="swiper-wrapper">
+
+            <!-- News 1: 2026 IJHC Publication -->
+            <div class="swiper-slide">
+              <article class="news-card">
+                <div class="row g-4 align-items-center">
+                  <div class="col-lg-7">
+                    <div class="news-content">
+                      <div class="news-top-meta">
+                        <span class="news-badge news-badge--pub">New Q1 Publication</span>
+                        <time class="news-date" datetime="2026-02-26">26 Feb 2026</time>
+                      </div>
+                      <h3>
+                        <a href="news-dda-chat-paper.html">Dynamic Difficulty Adjustment Based on Player Chat Analysis</a>
+                      </h3>
+                      <p class="news-excerpt">
+                        Published in the <em>International Journal of Human–Computer Interaction</em> (Top 10% of HCI journals). This solo-authored study introduces an NLP-driven methodology to dynamically adapt game difficulty using in-game player chat messages, eliminating costly physiological sensors.
+                      </p>
+                      <dl class="news-meta-list">
+                        <div>
+                          <dt>Journal:</dt>
+                          <dd>International Journal of Human–Computer Interaction (Taylor &amp; Francis)</dd>
+                        </div>
+                        <div>
+                          <dt>DOI:</dt>
+                          <dd><a href="https://doi.org/10.1080/10447318.2026.2628144" target="_blank" rel="noopener">10.1080/10447318.2026.2628144</a></dd>
+                        </div>
+                      </dl>
+                      <div class="news-actions">
+                        <a href="news-dda-chat-paper.html" class="news-btn news-btn--primary">
+                          <span>Read Full Summary</span>
+                          <i class="bi bi-arrow-right" aria-hidden="true"></i>
+                        </a>
+                        <a href="https://doi.org/10.1080/10447318.2026.2628144" target="_blank" rel="noopener" class="news-btn news-btn--outline">
+                          <i class="bi bi-box-arrow-up-right" aria-hidden="true"></i>
+                          <span>Journal Article</span>
+                        </a>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="col-lg-5">
+                    <a href="assets/img/news/paper-first-page.webp" class="news-media glightbox" data-gallery="news-gallery" title="First page: A Two-Dimensional Affective Approach for Dynamic Difficulty Adjustment Based on Player Chat Analysis">
+                      <img src="assets/img/news/paper-first-page.webp" loading="lazy" decoding="async" alt="First page of the 2026 IJHC research paper on Dynamic Difficulty Adjustment">
+                      <span class="news-zoom-hint" aria-hidden="true"><i class="bi bi-arrows-fullscreen"></i></span>
+                    </a>
+                  </div>
+                </div>
+              </article>
+            </div><!-- End News Slide 1 -->
+
+            <!-- News 2: JComSec Special Issue -->
+            <div class="swiper-slide">
+              <article class="news-card">
+                <div class="row g-4 align-items-center">
+                  <div class="col-lg-7">
+                    <div class="news-content">
+                      <div class="news-top-meta">
+                        <span class="news-badge news-badge--editorial">Editorial Special Issue</span>
+                        <span class="news-date">2025</span>
+                      </div>
+                      <h3>
+                        <a href="https://jcomsec.ui.ac.ir" target="_blank" rel="noopener">Special Issue on Large Language Models and Their Applications</a>
+                      </h3>
+                      <p class="news-excerpt">
+                        Co-guest-edited for the <em>Journal of Computing and Security (JComSec)</em>, focusing on recent breakthroughs, security challenges, and emerging real-world applications of Large Language Models (LLMs).
+                      </p>
+                      <dl class="news-meta-list">
+                        <div>
+                          <dt>Guest Editors:</dt>
+                          <dd>Prof. Mohammad Ali Nematbakhsh &amp; Dr. Mohammad Mahdi Rezapour (University of Isfahan)</dd>
+                        </div>
+                        <div>
+                          <dt>Key Dates:</dt>
+                          <dd>Submission: 30 Aug 2025 • Initial Notification: 30 Oct 2025</dd>
+                        </div>
+                      </dl>
+                      <div class="news-actions">
+                        <a href="https://jcomsec.ui.ac.ir" target="_blank" rel="noopener" class="news-btn news-btn--primary">
+                          <span>Visit Journal Portal</span>
+                          <i class="bi bi-box-arrow-up-right" aria-hidden="true"></i>
+                        </a>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="col-lg-5">
+                    <a href="assets/img/news/JCS_SpecialIssueLLM_.webp" class="news-media glightbox" data-gallery="news-gallery" title="Journal of Computing and Security — Special Issue on Large Language Models">
+                      <img src="assets/img/news/JCS_SpecialIssueLLM_.webp" loading="lazy" decoding="async" alt="Poster for the JComSec Special Issue on Large Language Models and Their Applications">
+                      <span class="news-zoom-hint" aria-hidden="true"><i class="bi bi-arrows-fullscreen"></i></span>
+                    </a>
+                  </div>
+                </div>
+              </article>
+            </div><!-- End News Slide 2 -->
+
+            <!-- News 3: Graduate Deep Learning Course -->
+            <div class="swiper-slide">
+              <article class="news-card">
+                <div class="row g-4 align-items-center">
+                  <div class="col-lg-7">
+                    <div class="news-content">
+                      <div class="news-top-meta">
+                        <span class="news-badge news-badge--teaching">Graduate Teaching</span>
+                        <span class="news-date">M.Sc. &amp; Ph.D.</span>
+                      </div>
+                      <h3>
+                        <a href="#services">Graduate Course Offering: Deep Learning &amp; LLMs</a>
+                      </h3>
+                      <p class="news-excerpt">
+                        Graduate-level instruction for M.Sc. and Ph.D. students in the Department of Computer Engineering, featuring dedicated modules on Generative AI and building Large Language Models from scratch.
+                      </p>
+                      <div class="news-subbox">
+                        <p class="news-subbox-title">Core Textbooks:</p>
+                        <ul class="news-textbooks">
+                          <li><em>Understanding Deep Learning</em> — S. J. Prince (2024)</li>
+                          <li><em>Build a Large Language Model (From Scratch)</em> — S. Raschka (2024)</li>
+                          <li><em>Deep Learning for Beginners</em> — P. Rivas (2020)</li>
+                        </ul>
+                      </div>
+                      <div class="news-actions">
+                        <a href="#services" class="news-btn news-btn--primary">
+                          <span>View Course Overview</span>
+                          <i class="bi bi-arrow-down" aria-hidden="true"></i>
+                        </a>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="col-lg-5">
+                    <a href="assets/img/news/deep-learning-course.webp" class="news-media glightbox" data-gallery="news-gallery" title="Graduate Course: Deep Learning, Generative AI &amp; Large Language Models">
+                      <img src="assets/img/news/deep-learning-course.webp" loading="lazy" decoding="async" alt="Neural network illustration for the graduate Deep Learning course">
+                      <span class="news-zoom-hint" aria-hidden="true"><i class="bi bi-arrows-fullscreen"></i></span>
+                    </a>
+                  </div>
+                </div>
+              </article>
+            </div><!-- End News Slide 3 -->
+
+            <!-- News 4: Research Week Seminar -->
+            <div class="swiper-slide">
+              <article class="news-card">
+                <div class="row g-4 align-items-center">
+                  <div class="col-lg-7">
+                    <div class="news-content">
+                      <div class="news-top-meta">
+                        <span class="news-badge news-badge--event">Academic Seminar</span>
+                        <span class="news-date">Research Week</span>
+                      </div>
+                      <h3>Innovative Research Areas in Computer Games</h3>
+                      <p class="news-excerpt">
+                        Scientific Research Week talk presented at the Faculty of Computer Engineering, University of Isfahan, exploring emerging academic directions at the intersection of AI, NLP, and interactive games.
+                      </p>
+                      <dl class="news-meta-list">
+                        <div>
+                          <dt>Speaker:</dt>
+                          <dd>Dr. Mohammad Mahdi Rezapour (Software Engineering Group)</dd>
+                        </div>
+                        <div>
+                          <dt>Schedule:</dt>
+                          <dd>Tuesday, 27 Azar (18 Dec) • 11:00 AM</dd>
+                        </div>
+                        <div>
+                          <dt>Venue:</dt>
+                          <dd>Video Conference Hall, 3rd Floor, Faculty of Computer Engineering, UI</dd>
+                        </div>
+                      </dl>
+                      <div class="news-actions">
+                        <a href="#contact" class="news-btn news-btn--outline">
+                          <i class="bi bi-envelope" aria-hidden="true"></i>
+                          <span>Inquire About Seminars</span>
+                        </a>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="col-lg-5">
+                    <a href="assets/img/news/research-meeting-games.webp" class="news-media glightbox" data-gallery="news-gallery" title="Research Week Seminar: Innovative Research Areas in Computer Games">
+                      <img src="assets/img/news/research-meeting-games.webp" loading="lazy" decoding="async" alt="Poster for the University of Isfahan seminar on Innovative Research Areas in Computer Games">
+                      <span class="news-zoom-hint" aria-hidden="true"><i class="bi bi-arrows-fullscreen"></i></span>
+                    </a>
+                  </div>
+                </div>
+              </article>
+            </div><!-- End News Slide 4 -->
+
+          </div><!-- End swiper-wrapper -->
+
+          <div class="swiper-pagination"></div>
+        </div>
+
+      </div>
+
+    </section><!-- /News Section -->
+
+
+
+<!-- Resume Section -->
+    <section id="resume" class="resume section" aria-labelledby="resume-heading">
+
+      <!-- Section Title -->
+      <div class="container section-title" data-aos="fade-up">
+        <h2 id="resume-heading">Academic CV &amp; Selected Publications</h2>
+        <p>
+          Scholarly appointments, top-tier Q1 publications, editorial leadership, and verified peer-review service.
+          <a href="#contact" class="resume-request-link">Request full CV</a>
+        </p>
+      </div><!-- End Section Title -->
+
+      <div class="container">
+
+        <!-- Verified Academic Highlights Strip -->
+        <div class="resume-highlights" data-aos="fade-up" data-aos-delay="50" aria-label="Academic highlights">
+          <div class="resume-stat">
+            <i class="bi bi-building-check" aria-hidden="true"></i>
+            <div>
+              <strong>Assistant Professor</strong>
+              <span>University of Isfahan</span>
             </div>
-
-            <div class="resume-item">
-              <h4>Learning Experience Assessment Through Players Chat Content in Multiplayer Online Games</h4>
-              <h5>2024</h5>
-              <p><em>Computers in Human Behavior, Vol. 151 (Elsevier, Q1, Top 1% Journal)</em></p>
-              <ul>
-                <li><strong>Authors:</strong> M. M. Rezapour, A. Fatemi, M. A. Nematbakhsh</li>
-                <li>Pioneered NLP-based stealth assessment in multiplayer online games using a distilled Google BERT model to estimate player skill and learning experience directly from chat content.</li>
-                <li><a href="https://doi.org/10.1016/j.chb.2023.108003" target="_blank" rel="noopener">DOI: 10.1016/j.chb.2023.108003</a></li>
-              </ul>
+          </div>
+          <div class="resume-stat">
+            <i class="bi bi-journal-richtext" aria-hidden="true"></i>
+            <div>
+              <strong>4 Featured Q1 Papers</strong>
+              <span>Incl. Top 1% &amp; Top 10% Journals</span>
             </div>
-			</div>
-			
-		  <!-- Right Column: Peer Reviews (Part 2) + Editorial Service -->
-          <div class="col-lg-6" data-aos="fade-up" data-aos-delay="200">
-		  
-		    <h3 class="resume-title">Academic Position &amp; Selected Publications (Continued)</h3>
-
-
-            <div class="resume-item">
-              <h4>A Methodology for Using Players’ Chat Content for Dynamic Difficulty Adjustment in Metaverse Multiplayer Games (ChatDDA)</h4>
-              <h5>2024</h5>
-              <p><em>Applied Soft Computing, Vol. 156 (Elsevier, Q1, Top 10% Journal)</em></p>
-              <ul>
-                <li><strong>Authors:</strong> M. M. Rezapour, A. Fatemi, M. A. Nematbakhsh</li>
-                <li>Proposed <strong>ChatDDA</strong> by fine-tuning BERT, RoBERTa, and Twitter-roBERTa on <em>PUBG</em> player chat datasets (95.3% accuracy) to assess perceived difficulty without costly physiological sensors.</li>
-                <li><a href="https://doi.org/10.1016/j.asoc.2024.111497" target="_blank" rel="noopener">DOI: 10.1016/j.asoc.2024.111497</a></li>
-              </ul>
+          </div>
+          <div class="resume-stat">
+            <i class="bi bi-patch-check" aria-hidden="true"></i>
+            <div>
+              <strong>11 Indexed Journals</strong>
+              <span>Active Peer Reviewer (Q1 / Q2)</span>
             </div>
-
-            <div class="resume-item">
-              <h4>DeepSkill: A Methodology for Measuring Teams’ Skills in Massively Multiplayer Online Games</h4>
-              <h5>2024</h5>
-              <p><em>Multimedia Tools and Applications, Vol. 83(10), pp. 31049–31079 (Springer Nature, Q1)</em></p>
-              <ul>
-                <li><strong>Authors:</strong> M. M. Rezapour, A. Fatemi, M. A. Nematbakhsh</li>
-                <li>Introduced <strong>DeepSkill</strong> for real-time MMO team skill assessment using DNN, XGBoost, LightGBM, CatBoost, RF, and LinearSVR (97.3% classification accuracy; 0.09 MAE).</li>
-                <li><a href="https://doi.org/10.1007/s11042-023-15796-x" target="_blank" rel="noopener">DOI: 10.1007/s11042-023-15796-x</a></li>
-              </ul>
+          </div>
+          <div class="resume-stat">
+            <i class="bi bi-award" aria-hidden="true"></i>
+            <div>
+              <strong>Guest Editor &amp; Committee</strong>
+              <span>JComSec &amp; CGCO 2025</span>
             </div>
-		  
           </div>
         </div>
-      </div>
-		  
-		  
-		  
-		  
-		<div class="container">
 
-        <div class="row">
-          
-          <!-- Left Column: Peer Reviews (Part 1) -->
-          <div class="col-lg-6" data-aos="fade-up" data-aos-delay="100">
-		  
-		  
-		  
-
-            <h3 class="resume-title">High Impact Peer Reviews</h3>
-            
-            <div class="resume-item">
-              <h4>Journal of Big Data</h4>
-              <h5>2025</h5>
-              <p><em>Springer Nature (Q1)</em></p>
-              <ul>
-                <li>Reviewer for topics including Emotionally Aware AI Agents, 3D Semantic Segmentation, and Smart Traffic Management.</li>
-              </ul>
-            </div>
-
-            <div class="resume-item">
-              <h4>Interactive Learning Environments</h4>
-              <h5>2025</h5>
-              <p><em>Taylor & Francis (Q1)</em></p>
-            </div>
-
-            <div class="resume-item">
-              <h4>Scientific Reports</h4>
-              <h5>2025</h5>
-              <p><em>Nature Portfolio (Q1)</em></p>
-              <ul>
-                <li>Active reviewer for manuscripts covering Deep Learning, Sports Analytics, and AI behavior planning.</li>
-                <li>Completed approximately 12 reviews in 2025.</li>
-              </ul>
-            </div>
-
-            <div class="resume-item">
-              <h4>International Journal of Human-Computer Interaction</h4>
-              <h5>2025</h5>
-              <p><em>Taylor & Francis (Q1)</em></p>
-            </div>
-
-            <div class="resume-item">
-              <h4>Multimedia Tools and Applications</h4>
-              <h5>2022 - 2025</h5>
-              <p><em>Springer Nature (Q1)</em></p>
-              <ul>
-                <li>Completed over 13 reviews focusing on multimedia systems and tools.</li>
-              </ul>
-            </div>
-
-            <div class="resume-item">
-              <h4>Journal of Ambient Intelligence and Humanized Computing</h4>
-              <h5>2025</h5>
-              <p><em>Springer Nature (Q1)</em></p>
-              <ul>
-                 <li>Reviewer for AI-powered game development topics.</li>
-              </ul>
-            </div>
-
-          </div>
-
-          <!-- Right Column: Peer Reviews (Part 2) + Editorial Service -->
-          <div class="col-lg-6" data-aos="fade-up" data-aos-delay="200">
-            
-            <!-- Continued Peer Reviews to balance the page -->
-            <h3 class="resume-title">High Impact Peer Reviews (Continued)</h3>
-
-            <div class="resume-item">
-              <h4>Discover Artificial Intelligence</h4>
-              <h5>2025</h5>
-              <p><em>Springer Nature (Q1)</em></p>
-              <ul>
-                <li>Reviewer for manuscripts on Reinforcement Learning and Optimization.</li>
-              </ul>
-            </div>
-            
-            <div class="resume-item">
-              <h4>Research in Autism Spectrum Disorders</h4>
-              <h5>2025</h5>
-              <p><em>Elsevier (Q1)</em></p>
-              <ul>
-                <li>Completed 3 reviews.</li>
-              </ul>
-            </div>
-
-            <div class="resume-item">
-              <h4>Heliyon</h4>
-              <h5>2025</h5>
-              <p><em>Elsevier (Q1)</em></p>
-            </div>
-
-            <div class="resume-item">
-              <h4>Journal of Computational Social Science</h4>
-              <h5>2024</h5>
-              <p><em>Springer Nature (Q2)</em></p>
-            </div>
-
-            <!-- Editorial & Conference Service Section -->
-            <h3 class="resume-title" style="margin-top: 30px;">Editorial & Conference Service</h3>
-
-            <div class="resume-item">
-              <h4>Guest Editor</h4>
-              <h5>2025</h5>
-              <p><em>Journal of Computing and Security</em></p>
-              <p>Special Issue on "Large Language Models and Their Applications".</p>
-            </div>
-
-            <div class="resume-item">
-              <h4>Scientific Committee Member</h4>
-              <h5>2025</h5>
-              <p><em>8th International Conference on Computer Games; Opportunities and Challenges (CGCO)</em></p>
-              <p>University of Isfahan</p>
-            </div>
-
-            <!-- Verified Record Link -->           
-            <div class="resume-item">
-                <h4>Verified Record</h4>
+        <!-- Block 1: Academic Appointment & Editorial / Conference Service -->
+        <div class="row g-4 resume-block" data-aos="fade-up" data-aos-delay="100">
+          <div class="col-lg-6">
+            <h3 class="resume-title">Academic Appointment</h3>
+            <div class="resume-timeline">
+              <div class="resume-item">
+                <div class="resume-item-top">
+                  <span class="resume-date">Present</span>
+                  <span class="resume-org">Faculty of Computer Engineering • University of Isfahan</span>
+                </div>
+                <h4>Assistant Professor of Software Engineering</h4>
                 <p>
-                    My full peer review history is verified and available on the ORCID Researcher Profile.
+                  Leading research and graduate/undergraduate instruction in Natural Language Processing (NLP), Large Language Models (LLMs), Video Game AI, Player Behavior Analysis, and Industrial Artificial Intelligence.
                 </p>
-                <p style="margin-top: 10px;">
-                    <a href="https://orcid.org/0000-0002-4233-2412" target="_blank" class="btn btn-outline-primary btn-sm" style="margin-left: 10px;">View ORCID</a>
-                </p>
+              </div>
             </div>
-
           </div>
 
-        </div>
+          <div class="col-lg-6">
+            <h3 class="resume-title">Editorial &amp; Conference Service</h3>
+            <div class="resume-timeline">
+              <div class="resume-item">
+                <div class="resume-item-top">
+                  <span class="resume-date">2025</span>
+                  <span class="resume-org">Journal of Computing and Security (JComSec)</span>
+                </div>
+                <h4>Guest Editor — Special Issue on Large Language Models</h4>
+                <p>
+                  Co-editing the special issue <em>"Large Language Models and Their Applications"</em> alongside Prof. Mohammad Ali Nematbakhsh.
+                </p>
+              </div>
+
+              <div class="resume-item">
+                <div class="resume-item-top">
+                  <span class="resume-date">2025</span>
+                  <span class="resume-org">University of Isfahan</span>
+                </div>
+                <h4>Scientific Committee Member</h4>
+                <p>
+                  <em>8th International Conference on Computer Games; Opportunities and Challenges (CGCO)</em>.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div><!-- End Block 1 -->
+
+        <!-- Block 2: Selected Q1 Journal Publications -->
+        <div class="resume-block" data-aos="fade-up" data-aos-delay="150">
+          <div class="resume-block-header">
+            <h3 class="resume-title">Selected Q1 Journal Publications (First Author)</h3>
+            <a href="https://scholar.google.com/citations?user=1r-O1xIAAAAJ&hl=en&oi=ao" target="_blank" rel="noopener" class="resume-external-link">
+              <span>Full List on Google Scholar</span>
+              <i class="bi bi-arrow-up-right" aria-hidden="true"></i>
+            </a>
+          </div>
+
+          <div class="row g-4">
+            <!-- Paper 1 -->
+            <div class="col-lg-6">
+              <article class="pub-card">
+                <div class="pub-meta">
+                  <span class="pub-badge pub-badge--top10">2026 • Q1 (Top 10%)</span>
+                  <span class="pub-publisher">Taylor &amp; Francis</span>
+                </div>
+                <h4 class="pub-title">
+                  A Two-Dimensional Affective Approach for Dynamic Difficulty Adjustment Based on Player Chat Analysis
+                </h4>
+                <p class="pub-authors"><strong>Solo Author:</strong> Mohammad Mahdi Rezapour</p>
+                <p class="pub-venue">
+                  <em>International Journal of Human–Computer Interaction</em>, Vol. 42(20), pp. 17804–17831
+                </p>
+                <p class="pub-summary">
+                  Fine-tuned language models on annotated <em>Dota 2</em> chat datasets (&gt;97% accuracy) across hope, frustration, anxiety, and boredom for genre-agnostic dynamic difficulty adjustment (DDA) without physiological sensors.
+                </p>
+                <div class="pub-actions">
+                  <a href="https://doi.org/10.1080/10447318.2026.2628144" target="_blank" rel="noopener" class="pub-link pub-link--doi">
+                    <i class="bi bi-link-45deg" aria-hidden="true"></i>
+                    <span>DOI: 10.1080/10447318.2026.2628144</span>
+                  </a>
+                  <a href="news-dda-chat-paper.html" class="pub-link">
+                    <span>Read Research Summary</span>
+                    <i class="bi bi-arrow-right" aria-hidden="true"></i>
+                  </a>
+                </div>
+              </article>
+            </div>
+
+            <!-- Paper 2 -->
+            <div class="col-lg-6">
+              <article class="pub-card">
+                <div class="pub-meta">
+                  <span class="pub-badge pub-badge--top1">2024 • Q1 (Top 1%)</span>
+                  <span class="pub-publisher">Elsevier</span>
+                </div>
+                <h4 class="pub-title">
+                  Learning Experience Assessment Through Players Chat Content in Multiplayer Online Games
+                </h4>
+                <p class="pub-authors"><strong>Authors:</strong> M. M. Rezapour, A. Fatemi, M. A. Nematbakhsh</p>
+                <p class="pub-venue">
+                  <em>Computers in Human Behavior</em>, Vol. 151
+                </p>
+                <p class="pub-summary">
+                  Pioneered NLP-based stealth assessment in multiplayer online games using a distilled Google BERT model to estimate player skill and learning experience directly from in-game chat content.
+                </p>
+                <div class="pub-actions">
+                  <a href="https://doi.org/10.1016/j.chb.2023.108003" target="_blank" rel="noopener" class="pub-link pub-link--doi">
+                    <i class="bi bi-link-45deg" aria-hidden="true"></i>
+                    <span>DOI: 10.1016/j.chb.2023.108003</span>
+                  </a>
+                </div>
+              </article>
+            </div>
+
+            <!-- Paper 3 -->
+            <div class="col-lg-6">
+              <article class="pub-card">
+                <div class="pub-meta">
+                  <span class="pub-badge pub-badge--top10">2024 • Q1 (Top 10%)</span>
+                  <span class="pub-publisher">Elsevier</span>
+                </div>
+                <h4 class="pub-title">
+                  A Methodology for Using Players’ Chat Content for Dynamic Difficulty Adjustment in Metaverse Multiplayer Games (ChatDDA)
+                </h4>
+                <p class="pub-authors"><strong>Authors:</strong> M. M. Rezapour, A. Fatemi, M. A. Nematbakhsh</p>
+                <p class="pub-venue">
+                  <em>Applied Soft Computing</em>, Vol. 156
+                </p>
+                <p class="pub-summary">
+                  Introduced <strong>ChatDDA</strong> by fine-tuning BERT, RoBERTa, and Twitter-roBERTa on <em>PUBG</em> player chat datasets (95.3% accuracy) to assess perceived difficulty without costly hardware sensors.
+                </p>
+                <div class="pub-actions">
+                  <a href="https://doi.org/10.1016/j.asoc.2024.111497" target="_blank" rel="noopener" class="pub-link pub-link--doi">
+                    <i class="bi bi-link-45deg" aria-hidden="true"></i>
+                    <span>DOI: 10.1016/j.asoc.2024.111497</span>
+                  </a>
+                </div>
+              </article>
+            </div>
+
+            <!-- Paper 4 -->
+            <div class="col-lg-6">
+              <article class="pub-card">
+                <div class="pub-meta">
+                  <span class="pub-badge pub-badge--q1">2024 • Q1</span>
+                  <span class="pub-publisher">Springer Nature</span>
+                </div>
+                <h4 class="pub-title">
+                  DeepSkill: A Methodology for Measuring Teams’ Skills in Massively Multiplayer Online Games
+                </h4>
+                <p class="pub-authors"><strong>Authors:</strong> M. M. Rezapour, A. Fatemi, M. A. Nematbakhsh</p>
+                <p class="pub-venue">
+                  <em>Multimedia Tools and Applications</em>, Vol. 83(10), pp. 31049–31079
+                </p>
+                <p class="pub-summary">
+                  Proposed <strong>DeepSkill</strong> for real-time MMO team skill assessment using DNN, XGBoost, LightGBM, CatBoost, Random Forest, and LinearSVR (97.3% classification accuracy; 0.09 MAE).
+                </p>
+                <div class="pub-actions">
+                  <a href="https://doi.org/10.1007/s11042-023-15796-x" target="_blank" rel="noopener" class="pub-link pub-link--doi">
+                    <i class="bi bi-link-45deg" aria-hidden="true"></i>
+                    <span>DOI: 10.1007/s11042-023-15796-x</span>
+                  </a>
+                </div>
+              </article>
+            </div>
+          </div>
+        </div><!-- End Block 2 -->
+
+        <!-- Block 3: High-Impact Peer Review Service -->
+        <div class="resume-block" data-aos="fade-up" data-aos-delay="200">
+          <div class="resume-block-header">
+            <h3 class="resume-title">High-Impact Journal Peer Review</h3>
+            <a href="https://orcid.org/0000-0002-4233-2412" target="_blank" rel="noopener" class="resume-external-link">
+              <span>Verified Record on ORCID</span>
+              <i class="bi bi-arrow-up-right" aria-hidden="true"></i>
+            </a>
+          </div>
+
+          <div class="row g-3">
+            <div class="col-md-6">
+              <div class="review-card">
+                <div class="review-card-top">
+                  <h4>Multimedia Tools and Applications</h4>
+                  <span class="review-badge">Springer Nature • Q1</span>
+                </div>
+                <p class="review-meta">2022–2026 • 18+ Reviews Completed</p>
+                <p class="review-note">Multimedia systems, applied machine learning, and interactive tools.</p>
+              </div>
+            </div>
+
+            <div class="col-md-6">
+              <div class="review-card">
+                <div class="review-card-top">
+                  <h4>Journal of Big Data</h4>
+                  <span class="review-badge">Springer Nature • Q1</span>
+                </div>
+                <p class="review-meta">2025-2026</p>
+                <p class="review-note">Emotionally Aware AI Agents, 3D Semantic Segmentation, and Smart Traffic Management.</p>
+              </div>
+            </div>
+
+            <div class="col-md-6">
+              <div class="review-card">
+                <div class="review-card-top">
+                  <h4>Cluster Computing</h4>
+                  <span class="review-badge">Springer Nature • Q1</span>
+                </div>
+                <p class="review-meta">2026</p>
+                <p class="review-note">Applied machine learning.</p>
+              </div>
+            </div>
+
+            <div class="col-md-6">
+              <div class="review-card">
+                <div class="review-card-top">
+                  <h4>Journal of Ambient Intelligence and Humanized Computing</h4>
+                  <span class="review-badge">Springer Nature • Q1</span>
+                </div>
+                <p class="review-meta">2025</p>
+                <p class="review-note">AI-powered game development and adaptive intelligent environments.</p>
+              </div>
+            </div>
+
+            <div class="col-md-6">
+              <div class="review-card">
+                <div class="review-card-top">
+                  <h4>Discover Artificial Intelligence</h4>
+                  <span class="review-badge">Springer Nature • Q1</span>
+                </div>
+                <p class="review-meta">2025-2026</p>
+                <p class="review-note">Reinforcement Learning and optimization methodologies.</p>
+              </div>
+            </div>
+
+            <div class="col-md-6">
+              <div class="review-card">
+                <div class="review-card-top">
+                  <h4>Scientific Reports</h4>
+                  <span class="review-badge">Nature Portfolio • Q1</span>
+                </div>
+                <p class="review-meta">2025-2026 • ~19 Reviews Completed</p>
+                <p class="review-note">Deep Learning, Sports Analytics, and AI behavior planning.</p>
+              </div>
+            </div>
+
+            <div class="col-md-6">
+              <div class="review-card">
+                <div class="review-card-top">
+                  <h4>Research in Autism Spectrum Disorders</h4>
+                  <span class="review-badge">Elsevier • Q1</span>
+                </div>
+                <p class="review-meta">2025 • 3 Reviews Completed</p>
+              </div>
+            </div>
+
+            <div class="col-md-6">
+              <div class="review-card">
+                <div class="review-card-top">
+                  <h4>International Journal of Human–Computer Interaction</h4>
+                  <span class="review-badge">Taylor &amp; Francis • Q1</span>
+                </div>
+                <p class="review-meta">2025</p>
+              </div>
+            </div>
+
+            <div class="col-md-6">
+              <div class="review-card">
+                <div class="review-card-top">
+                  <h4>Interactive Learning Environments</h4>
+                  <span class="review-badge">Taylor &amp; Francis • Q1</span>
+                </div>
+                <p class="review-meta">2025</p>
+              </div>
+            </div>
+
+            <div class="col-md-6">
+              <div class="review-card">
+                <div class="review-card-top">
+                  <h4>Heliyon</h4>
+                  <span class="review-badge">Elsevier • Q1</span>
+                </div>
+                <p class="review-meta">2025</p>
+              </div>
+            </div>
+
+            <div class="col-md-6">
+              <div class="review-card">
+                <div class="review-card-top">
+                  <h4>Journal of Computational Social Science</h4>
+                  <span class="review-badge">Springer Nature • Q2</span>
+                </div>
+                <p class="review-meta">2024</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="resume-footer-bar">
+            <p>
+              All peer-review records are independently verified on ORCID. For full academic CV inquiries, please send a message.
+            </p>
+            <div class="resume-footer-actions">
+              <a href="https://orcid.org/0000-0002-4233-2412" target="_blank" rel="noopener" class="resume-btn resume-btn--outline">
+                <i class="bi bi-journal-check" aria-hidden="true"></i>
+                <span>View ORCID Record</span>
+              </a>
+              <a href="#contact" class="resume-btn resume-btn--primary">
+                <i class="bi bi-envelope" aria-hidden="true"></i>
+                <span>Request Full CV</span>
+              </a>
+            </div>
+          </div>
+        </div><!-- End Block 3 -->
 
       </div>
-
-
-
 
     </section><!-- /Resume Section -->
 
@@ -1771,29 +2116,82 @@
 
   </main>
 
-	 <footer id="footer" class="footer position-relative light-background">
-		<div class="container">
-		  <div class="footer-profile">
-			<img src="assets/img/mohammad-mahdi-rezapour.webp" width="92" height="92" loading="lazy" decoding="async" class="footer-profile-img" alt="Dr. Mohammad Mahdi Rezapour">
-			<div class="footer-profile-text">
-			  <h3 class="sitename">Dr. Mohammad Mahdi Rezapour</h3>
-			  <p>Assistant Professor of Software Engineering, University of Isfahan — NLP, LLMs &amp; Video Game AI</p>
-			</div>
-		  </div>
-		  <div class="social-links d-flex justify-content-center">
-			<a href="https://scholar.google.com/citations?user=1r-O1xIAAAAJ&hl=en&oi=ao" title="Google Scholar" target="_blank" rel="noopener"><i class="bi bi-google"></i></a>
-			<a href="https://x.com/mm_rezapour" title="X (Twitter)" target="_blank" rel="noopener"><i class="bi bi-twitter-x"></i></a>
-			<a href="https://orcid.org/0000-0002-4233-2412" title="ORCID" target="_blank" rel="noopener"><i class="bi bi-journal-check"></i></a>
-			<a href="https://www.researchgate.net/profile/Mohammad-Mahdi-Rezapour" title="ResearchGate" target="_blank" rel="noopener"><i class="bi bi-mortarboard"></i></a>
-			<a href="https://medium.com/@mm-rezapour" title="Medium" target="_blank" rel="noopener"><i class="bi bi-medium"></i></a>
-		  </div>
-		  <div class="container">
-			<div class="copyright">
-			  <span>Copyright</span> <strong class="px-1 sitename">Mohammad Mahdi Rezapour</strong> <span>All Rights Reserved</span>
-			</div>
-		  </div>
-		</div>
-	 </footer>
+<footer id="footer" class="footer position-relative">
+    <div class="container">
+      <div class="row gy-4 footer-main">
+
+        <!-- Column 1: Scholarly Identity & Social Profiles -->
+        <div class="col-lg-5">
+          <div class="footer-profile">
+            <img src="assets/img/mohammad-mahdi-rezapour.webp" width="92" height="92" loading="lazy" decoding="async" class="footer-profile-img" alt="Portrait of Dr. Mohammad Mahdi Rezapour">
+            <div class="footer-profile-text">
+              <p class="sitename">Dr. Mohammad Mahdi Rezapour</p>
+              <p class="footer-role">
+                Assistant Professor of Software Engineering,
+                <a href="https://comp.ui.ac.ir/" target="_blank" rel="noopener">University of Isfahan</a>
+              </p>
+            </div>
+          </div>
+
+          <p class="footer-summary">
+            Researching Natural Language Processing (NLP), Large Language Models (LLMs), Video Game AI, and Industrial Artificial Intelligence.
+          </p>
+
+          <div class="social-links" aria-label="Academic and developer social links">
+            <a href="https://scholar.google.com/citations?user=1r-O1xIAAAAJ&hl=en&oi=ao" title="Google Scholar" aria-label="Google Scholar" target="_blank" rel="noopener"><i class="bi bi-google" aria-hidden="true"></i></a>
+            <a href="https://orcid.org/0000-0002-4233-2412" title="ORCID" aria-label="ORCID" target="_blank" rel="noopener"><i class="bi bi-journal-check" aria-hidden="true"></i></a>
+            <a href="https://www.researchgate.net/profile/Mohammad-Mahdi-Rezapour" title="ResearchGate" aria-label="ResearchGate" target="_blank" rel="noopener"><i class="bi bi-mortarboard" aria-hidden="true"></i></a>
+            <a href="https://github.com/mm-rezapour" title="GitHub" aria-label="GitHub" target="_blank" rel="noopener"><i class="bi bi-github" aria-hidden="true"></i></a>
+            <a href="https://medium.com/@mm-rezapour" title="Medium" aria-label="Medium" target="_blank" rel="noopener"><i class="bi bi-medium" aria-hidden="true"></i></a>
+            <a href="https://x.com/mm_rezapour" title="X (Twitter)" aria-label="X (Twitter)" target="_blank" rel="noopener"><i class="bi bi-twitter-x" aria-hidden="true"></i></a>
+          </div>
+        </div>
+
+        <!-- Column 2: Quick Site Navigation -->
+        <div class="col-6 col-lg-3">
+          <h2 class="footer-heading">Navigation</h2>
+          <nav aria-label="Footer navigation">
+            <ul class="footer-links">
+              <li><a href="#hero">Home</a></li>
+              <li><a href="#about">About Me</a></li>
+              <li><a href="#news">News &amp; Events</a></li>
+              <li><a href="#resume">CV &amp; Publications</a></li>
+              <li><a href="#portfolio">Projects</a></li>
+              <li><a href="#services">Teaching &amp; Courses</a></li>
+              <li><a href="#contact">Contact</a></li>
+            </ul>
+          </nav>
+        </div>
+
+        <!-- Column 3: Scholarly Ecosystem & Affiliation -->
+        <div class="col-6 col-lg-4">
+          <h2 class="footer-heading">Academic Ecosystem</h2>
+          <ul class="footer-links">
+            <li><a href="https://comp.ui.ac.ir/" target="_blank" rel="noopener">Faculty of Computer Engineering, UI</a></li>
+            <li><a href="https://ui.ac.ir/" target="_blank" rel="noopener">University of Isfahan</a></li>
+            <li><a href="https://scholar.google.com/citations?user=1r-O1xIAAAAJ&hl=en&oi=ao" target="_blank" rel="noopener">Google Scholar Citations</a></li>
+            <li><a href="https://orcid.org/0000-0002-4233-2412" target="_blank" rel="noopener">ORCID: 0000-0002-4233-2412</a></li>
+            <li><a href="https://www.researchgate.net/profile/Mohammad-Mahdi-Rezapour" target="_blank" rel="noopener">ResearchGate Profile</a></li>
+            <li><a href="https://github.com/mm-rezapour" target="_blank" rel="noopener">GitHub Repositories</a></li>
+          </ul>
+        </div>
+
+      </div>
+
+      <div class="footer-bottom">
+        <p class="copyright">
+          &copy; 2026 <strong>Dr. Mohammad Mahdi Rezapour</strong>. All rights reserved.
+        </p>
+        <div class="footer-bottom-meta">
+          <span>Room 117, Faculty of Computer Engineering, Isfahan, Iran</span>
+          <a href="/fa" lang="fa" hreflang="fa" class="footer-lang-link">
+            <i class="bi bi-translate" aria-hidden="true"></i>
+            <span>نسخه فارسی</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </footer>
 
   <!-- Scroll Top -->
   <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center"><i class="bi bi-arrow-up-short"></i></a>
@@ -1813,6 +2211,29 @@
   
   
 
+
+	<script>
+		document.addEventListener('DOMContentLoaded', () => {
+		  const header = document.getElementById('header');
+		  const toggleBtn = document.querySelector('.header-toggle');
+		  if (!header || !toggleBtn) return;
+
+		  const syncExpanded = () => {
+			toggleBtn.setAttribute('aria-expanded', String(header.classList.contains('header-show')));
+		  };
+
+		  const classObserver = new MutationObserver(syncExpanded);
+		  classObserver.observe(header, { attributes: true, attributeFilter: ['class'] });
+
+		  document.addEventListener('keydown', (e) => {
+			if (e.key === 'Escape' && header.classList.contains('header-show')) {
+			  toggleBtn.click();
+			  toggleBtn.focus();
+			}
+		  });
+		});
+	</script>
+	
 	  <script>
 		// گرفتن کنترل تایپ خودکار وایت‌باکس بدون نیاز به دستکاری main.js
 		window.__isHeroActive = true;
@@ -2202,6 +2623,8 @@
     document.addEventListener('visibilitychange', syncBannerState);
   });
 </script>
+
+
 
 
 </body>

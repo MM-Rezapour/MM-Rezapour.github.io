@@ -75,7 +75,11 @@
         "@id": "https://mehdirezapour.ir/#website",
         "url": "https://mehdirezapour.ir/",
         "name": "وب‌سایت رسمی دکتر محمد مهدی رضاپور",
-        "inLanguage": ["fa", "en"],
+        "inLanguage": ["en", "fa"],
+        "copyrightYear": 2026,
+        "copyrightHolder": {
+          "@id": "https://mehdirezapour.ir/#person"
+        },
         "publisher": {
           "@id": "https://mehdirezapour.ir/#person"
         }
@@ -216,7 +220,7 @@
   }
   </script>
   
-  <!-- Structured Data: Selected Q1 Publications -->
+<!-- Structured Data: Selected Q1 Publications (Enhanced) -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -225,49 +229,108 @@
         "@type": "ScholarlyArticle",
         "headline": "A Two-Dimensional Affective Approach for Dynamic Difficulty Adjustment Based on Player Chat Analysis",
         "datePublished": "2026",
-        "author": { "@id": "https://mehdirezapour.ir/#person" },
-        "isPartOf": {
-          "@type": "Periodical",
-          "name": "International Journal of Human-Computer Interaction"
+        "author": [
+          { "@id": "https://mehdirezapour.ir/#person" }
+        ],
+        "publisher": {
+          "@type": "Organization",
+          "name": "Taylor & Francis"
         },
+        "isPartOf": {
+          "@type": "PublicationIssue",
+          "issueNumber": "20",
+          "isPartOf": {
+            "@type": "PublicationVolume",
+            "volumeNumber": "42",
+            "isPartOf": {
+              "@type": "Periodical",
+              "name": "International Journal of Human-Computer Interaction"
+            }
+          }
+        },
+        "pagination": "17804-17831",
         "sameAs": "https://doi.org/10.1080/10447318.2026.2628144",
-        "url": "https://mehdirezapour.ir/news-dda-chat-paper.html",
+        "url": "https://mehdirezapour.ir/news-dda-chat-paper-fa.html",
         "keywords": ["Natural Language Processing", "Dynamic Difficulty Adjustment", "Affective Analysis", "Dota 2", "Player Chat Analysis"]
       },
       {
         "@type": "ScholarlyArticle",
         "headline": "Learning experience assessment through players chat content in multiplayer online games",
         "datePublished": "2024",
-        "author": { "@id": "https://mehdirezapour.ir/#person" },
+        "author": [
+          { "@id": "https://mehdirezapour.ir/#person" },
+          { "@type": "Person", "name": "Afsaneh Fatemi" },
+          { "@type": "Person", "name": "Mohammad Ali Nematbakhsh" }
+        ],
+        "publisher": {
+          "@type": "Organization",
+          "name": "Elsevier"
+        },
         "isPartOf": {
-          "@type": "Periodical",
-          "name": "Computers in Human Behavior"
+          "@type": "PublicationVolume",
+          "volumeNumber": "151",
+          "isPartOf": {
+            "@type": "Periodical",
+            "name": "Computers in Human Behavior"
+          }
         },
         "sameAs": "https://doi.org/10.1016/j.chb.2023.108003",
+        "url": "https://mehdirezapour.ir/#resume",
         "keywords": ["BERT", "Stealth Assessment", "Natural Language Processing", "Game-based Learning"]
       },
       {
         "@type": "ScholarlyArticle",
         "headline": "A methodology for using players’ chat content for dynamic difficulty adjustment in metaverse multiplayer games",
         "datePublished": "2024",
-        "author": { "@id": "https://mehdirezapour.ir/#person" },
+        "author": [
+          { "@id": "https://mehdirezapour.ir/#person" },
+          { "@type": "Person", "name": "Afsaneh Fatemi" },
+          { "@type": "Person", "name": "Mohammad Ali Nematbakhsh" }
+        ],
+        "publisher": {
+          "@type": "Organization",
+          "name": "Elsevier"
+        },
         "isPartOf": {
-          "@type": "Periodical",
-          "name": "Applied Soft Computing"
+          "@type": "PublicationVolume",
+          "volumeNumber": "156",
+          "isPartOf": {
+            "@type": "Periodical",
+            "name": "Applied Soft Computing"
+          }
         },
         "sameAs": "https://doi.org/10.1016/j.asoc.2024.111497",
+        "url": "https://mehdirezapour.ir/#resume",
         "keywords": ["ChatDDA", "Natural Language Processing", "Dynamic Difficulty Adjustment", "Metaverse", "BERT", "RoBERTa"]
       },
       {
         "@type": "ScholarlyArticle",
         "headline": "DeepSkill: A methodology for measuring teams’ skills in massively multiplayer online games",
         "datePublished": "2024",
-        "author": { "@id": "https://mehdirezapour.ir/#person" },
-        "isPartOf": {
-          "@type": "Periodical",
-          "name": "Multimedia Tools and Applications"
+        "author": [
+          { "@id": "https://mehdirezapour.ir/#person" },
+          { "@type": "Person", "name": "Afsaneh Fatemi" },
+          { "@type": "Person", "name": "Mohammad Ali Nematbakhsh" }
+        ],
+        "publisher": {
+          "@type": "Organization",
+          "name": "Springer Nature"
         },
+        "isPartOf": {
+          "@type": "PublicationIssue",
+          "issueNumber": "10",
+          "isPartOf": {
+            "@type": "PublicationVolume",
+            "volumeNumber": "83",
+            "isPartOf": {
+              "@type": "Periodical",
+              "name": "Multimedia Tools and Applications"
+            }
+          }
+        },
+        "pagination": "31049-31079",
         "sameAs": "https://doi.org/10.1007/s11042-023-15796-x",
+        "url": "https://mehdirezapour.ir/#resume",
         "keywords": ["DeepSkill", "Deep Learning", "MMO", "Skill Assessment", "Gameplay Data"]
       }
     ]
@@ -361,29 +424,94 @@
   }
   </script>
   
+  <!-- Structured Data: Academic Events & Editorial Issues (Persian) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "PublicationIssue",
+        "name": "ویژه‌نامه مدل‌های زبانی بزرگ و کاربردهای آن‌ها",
+        "inLanguage": "fa",
+        "datePublished": "2025",
+        "isPartOf": {
+          "@type": "Periodical",
+          "name": "Journal of Computing and Security (JComSec)",
+          "url": "https://jcomsec.ui.ac.ir"
+        },
+        "editor": [
+          { "@id": "https://mehdirezapour.ir/#person" },
+          { "@type": "Person", "name": "دکتر محمدعلی نعمت‌بخش" }
+        ]
+      },
+      {
+        "@type": "EducationEvent",
+        "name": "نشست پژوهشی: حوزه‌های نوآورانه پژوهش در بازی‌های رایانه‌ای",
+        "inLanguage": "fa",
+        "performer": { "@id": "https://mehdirezapour.ir/#person" },
+        "organizer": { "@id": "https://mehdirezapour.ir/#university-of-isfahan" },
+        "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+        "location": {
+          "@type": "Place",
+          "name": "تالار ویدئو کنفرانس، طبقه سوم دانشکده مهندسی کامپیوتر، دانشگاه اصفهان",
+          "address": {
+            "@type": "PostalAddress",
+            "addressLocality": "اصفهان",
+            "addressCountry": "IR"
+          }
+        }
+      }
+    ]
+  }
+  </script>
+  
+  <!-- Structured Data: Primary Site Navigation -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ItemList",
+    "itemListElement": [
+      { "@type": "SiteNavigationElement", "position": 1, "name": "خانه", "url": "https://mehdirezapour.ir/fa#hero" },
+      { "@type": "SiteNavigationElement", "position": 2, "name": "درباره من", "url": "https://mehdirezapour.ir/fa#about" },
+      { "@type": "SiteNavigationElement", "position": 3, "name": "اخبار", "url": "https://mehdirezapour.ir/fa#news" },
+      { "@type": "SiteNavigationElement", "position": 4, "name": "رزومه و مقالات", "url": "https://mehdirezapour.ir/fa#resume" },
+      { "@type": "SiteNavigationElement", "position": 5, "name": "پروژه‌ها", "url": "https://mehdirezapour.ir/fa#portfolio" },
+      { "@type": "SiteNavigationElement", "position": 6, "name": "دروس", "url": "https://mehdirezapour.ir/fa#services" },
+      { "@type": "SiteNavigationElement", "position": 7, "name": "تماس", "url": "https://mehdirezapour.ir/fa#contact" }
+    ]
+  }
+  </script>
+  
   
 </head>
 
 <body class="index-page">
 
 
-<a href="/" class="lang-switch-fixed" title="English Version">
-	<img src="assets/img/UK.jpg" alt="UK Flag">
+<a href="#hero" class="skip-to-content">پرش به محتوای اصلی</a>
+
+<a href="/" class="lang-switch-fixed" title="English Version" aria-label="تغییر زبان به انگلیسی">
+  <img src="assets/img/UK.jpg" alt="پرچم بریتانیا — نسخه انگلیسی">
 </a>
 
-  <header id="header" class="header d-flex flex-column justify-content-center">
+  <header id="header" class="header d-flex flex-column justify-content-xl-center">
 
-    <i class="header-toggle d-xl-none bi bi-list"></i>
+    <button type="button"
+            class="header-toggle d-xl-none bi bi-list"
+            aria-label="باز و بسته کردن منوی ناوبری"
+            aria-controls="navmenu"
+            aria-expanded="false"></button>
 
-    <nav id="navmenu" class="navmenu">
+    <nav id="navmenu" class="navmenu" aria-label="منوی اصلی سایت">
       <ul>
-        <li><a href="#hero" class="active"><i class="bi bi-house navicon"></i><span>خانه</span></a></li>
-        <li><a href="#about"><i class="bi bi-person navicon"></i><span>درباره من</span></a></li>
-        <li><a href="#resume"><i class="bi bi-file-earmark-text navicon"></i><span>رزومه</span></a></li>
-        <li><a href="#portfolio"><i class="bi bi-images navicon"></i><span>نمونه کارها</span></a></li>
-        <li><a href="#services"><i class="bi bi-book"></i><span>دروس</span></a></li>
-        <li><a href="#contact"><i class="bi bi-envelope navicon"></i><span>تماس</span></a></li>
-		<li><a href="/"><i class="bi bi-translate navicon"></i><span>English (انگلیسی)</span></a></li>
+        <li><a href="#hero" class="active"><i class="bi bi-house navicon" aria-hidden="true"></i><span>خانه</span></a></li>
+        <li><a href="#about"><i class="bi bi-person navicon" aria-hidden="true"></i><span>درباره من</span></a></li>
+        <li><a href="#news"><i class="bi bi-newspaper navicon" aria-hidden="true"></i><span>اخبار</span></a></li>
+        <li><a href="#resume"><i class="bi bi-file-earmark-text navicon" aria-hidden="true"></i><span>رزومه و مقالات</span></a></li>
+        <li><a href="#portfolio"><i class="bi bi-grid navicon" aria-hidden="true"></i><span>پروژه‌ها</span></a></li>
+        <li><a href="#services"><i class="bi bi-book navicon" aria-hidden="true"></i><span>دروس</span></a></li>
+        <li><a href="#contact"><i class="bi bi-envelope navicon" aria-hidden="true"></i><span>تماس</span></a></li>
+        <li class="nav-lang-item"><a href="/" lang="en" hreflang="en"><i class="bi bi-translate navicon" aria-hidden="true"></i><span>English (انگلیسی)</span></a></li>
       </ul>
     </nav>
 
@@ -635,373 +763,605 @@
 
 
 <!-- News Section -->
-<section id="news" class="news section">
+    <section id="news" class="news section" aria-labelledby="news-heading-fa">
 
- <!-- Section Title -->
- <div class="container section-title" data-aos="fade-up">
- <h2>اخبار</h2>
- <p>از آخرین رویدادها و اطلاعیه‌ها باخبر شوید.</p>
- </div><!-- End Section Title -->
+      <!-- Section Title -->
+      <div class="container section-title" data-aos="fade-up">
+        <h2 id="news-heading-fa">اخبار و رویدادهای علمی</h2>
+        <p>تازه‌ترین مقالات منتشرشده، ویژه‌نامه‌های علمی، دروس تحصیلات تکمیلی و نشست‌های پژوهشی</p>
+      </div><!-- End Section Title -->
 
- <div class="container" data-aos="fade-up" data-aos-delay="100">
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
 
- <div class="swiper init-swiper">
- <script type="application/json" class="swiper-config">
- {
- "loop": true,
- "speed": 600,
- "autoplay": false,
- "slidesPerView": "auto",
- "pagination": {
- "el": ".swiper-pagination",
- "type": "bullets",
- "clickable": true
- }
- }
- </script>
- <div class="swiper-wrapper">
- 
- 
+        <div class="swiper init-swiper news-swiper">
+          <script type="application/json" class="swiper-config">
+          {
+            "loop": true,
+            "speed": 600,
+            "autoplay": {
+              "enabled": false,
+              "delay": 5000,
+              "pauseOnMouseEnter": true
+            },
+            "slidesPerView": 1,
+            "spaceBetween": 24,
+            "navigation": {
+              "nextEl": "#news .news-swiper-next",
+              "prevEl": "#news .news-swiper-prev"
+            },
+            "pagination": {
+              "el": "#news .swiper-pagination",
+              "type": "bullets",
+              "clickable": true
+            }
+          }
+          </script>
 
-<div class="swiper-slide">
-  <div class="news-item">
-    <div class="row gy-4 justify-content-center align-items-center">
-      <div class="col-lg-7">
-        <div class="news-content">
-          <h3><a href="news-dda-chat-paper-fa.html" target="_blank">انتشار مقاله جدید: تنظیم پویای سختی بازی بر اساس تحلیل چت بازیکنان</a></h3>
-          <p>
-            خوشحالم که انتشار آخرین مقاله پژوهشی‌ام را در مجله معتبر <em>International Journal of Human–Computer Interaction</em> (که جزو ۱۰ درصد برتر مجلات این حوزه است) اعلام کنم. این مقاله رویکردی نوآورانه و مبتنی بر پردازش زبان طبیعی (NLP) برای تنظیم پویای سختی بازی‌ها ارائه می‌دهد که نیاز به حسگرهای گران‌قیمت فیزیولوژیک را حذف می‌کند.
-          </p>
-          <div class="news-meta">
-            <p><strong>منتشر شده در:</strong> International Journal of Human–Computer Interaction</p>
-            <p><strong>تاریخ:</strong> ۷ اسفند ۱۴۰۴ (۲۶ فوریه ۲۰۲۶)</p>
-            <p><strong>شناسه DOI:</strong> <a href="https://doi.org/10.1080/10447318.2026.2628144" target="_blank" dir="ltr">10.1080/10447318.2026.2628144</a></p>
+          <div class="news-controls">
+            <span class="news-controls-hint">
+              <i class="bi bi-newspaper" aria-hidden="true"></i>
+              برگزیده اخبار پژوهشی و آموزشی
+            </span>
+            <div class="news-nav-group">
+              <button type="button" class="news-nav-btn news-swiper-prev" aria-label="خبر قبلی">
+                <i class="bi bi-chevron-left" aria-hidden="true"></i>
+              </button>
+              <button type="button" class="news-nav-btn news-swiper-next" aria-label="خبر بعدی">
+                <i class="bi bi-chevron-right" aria-hidden="true"></i>
+              </button>
+            </div>
           </div>
-          
-          <div class="d-flex align-items-center">
-            <a href="news-dda-chat-paper-fa.html" class="read-more" target="_blank">مشاهده مشروح خبر</a>
-            <a href="https://doi.org/10.1080/10447318.2026.2628144" target="_blank" style="margin-right: 25px; color: #0563bb; font-weight: 600; font-size: 14px;">
-               <i class="bi bi-box-arrow-up-right"></i> لینک مستقیم ژورنال
-            </a>
-          </div>
+
+          <div class="swiper-wrapper">
+
+            <!-- خبر ۱: مقاله ۲۰۲۶ در IJHC -->
+            <div class="swiper-slide">
+              <article class="news-card">
+                <div class="row g-4 align-items-center">
+                  <div class="col-lg-7">
+                    <div class="news-content">
+                      <div class="news-top-meta">
+                        <span class="news-badge news-badge--pub">انتشار مقاله Q1</span>
+                        <time class="news-date" datetime="2026-02-26">۷ اسفند ۱۴۰۴ (۲۶ فوریه ۲۰۲۶)</time>
+                      </div>
+                      <h3>
+                        <a href="news-dda-chat-paper-fa.html">انتشار مقاله جدید: تنظیم پویای سختی بازی بر اساس تحلیل چت بازیکنان</a>
+                      </h3>
+                      <p class="news-excerpt">
+                        مقاله جدید اینجانب در مجله معتبر <em>International Journal of Human–Computer Interaction</em> (جزو ۱۰ درصد برتر مجلات این حوزه) منتشر شد. این پژوهش رویکردی نوآورانه و مبتنی بر پردازش زبان طبیعی (NLP) برای تنظیم پویای سختی بازی‌ها بدون نیاز به حسگرهای گران‌قیمت فیزیولوژیک ارائه می‌دهد.
+                      </p>
+                      <dl class="news-meta-list">
+                        <div>
+                          <dt>منتشرشده در:</dt>
+                          <dd dir="ltr">International Journal of Human–Computer Interaction (Taylor &amp; Francis)</dd>
+                        </div>
+                        <div>
+                          <dt>شناسه DOI:</dt>
+                          <dd><a href="https://doi.org/10.1080/10447318.2026.2628144" target="_blank" rel="noopener" dir="ltr">10.1080/10447318.2026.2628144</a></dd>
+                        </div>
+                      </dl>
+                      <div class="news-actions">
+                        <a href="news-dda-chat-paper-fa.html" class="news-btn news-btn--primary">
+                          <span>مشاهده مشروح خبر</span>
+                          <i class="bi bi-arrow-left" aria-hidden="true"></i>
+                        </a>
+                        <a href="https://doi.org/10.1080/10447318.2026.2628144" target="_blank" rel="noopener" class="news-btn news-btn--outline">
+                          <i class="bi bi-box-arrow-up-left" aria-hidden="true"></i>
+                          <span>لینک مستقیم ژورنال</span>
+                        </a>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="col-lg-5">
+                    <a href="assets/img/news/paper-first-page.webp" class="news-media glightbox" data-gallery="news-gallery-fa" title="صفحه اول مقاله تنظیم پویای سختی بازی بر اساس تحلیل چت بازیکنان">
+                      <img src="assets/img/news/paper-first-page.webp" loading="lazy" decoding="async" alt="صفحه اول مقاله تنظیم پویای سختی بازی بر اساس تحلیل چت بازیکنان">
+                      <span class="news-zoom-hint" aria-hidden="true"><i class="bi bi-arrows-fullscreen"></i></span>
+                    </a>
+                  </div>
+                </div>
+              </article>
+            </div><!-- End News Slide 1 -->
+
+            <!-- خبر ۲: ویژه‌نامه JComSec -->
+            <div class="swiper-slide">
+              <article class="news-card">
+                <div class="row g-4 align-items-center">
+                  <div class="col-lg-7">
+                    <div class="news-content">
+                      <div class="news-top-meta">
+                        <span class="news-badge news-badge--editorial">ویژه‌نامه علمی</span>
+                        <span class="news-date">۱۴۰۴ / ۲۰۲۵</span>
+                      </div>
+                      <h3>
+                        <a href="https://jcomsec.ui.ac.ir" target="_blank" rel="noopener">ویژه‌نامه مدل‌های زبانی بزرگ و کاربردهای آن‌ها (JComSec)</a>
+                      </h3>
+                      <p class="news-excerpt">
+                        ویژه‌نامه مجله محاسبات و امنیت (<em>Journal of Computing and Security</em>) با محوریت تازه‌ترین پیشرفت‌ها، چالش‌های امنیتی و جهت‌گیری‌های آینده مدل‌های زبانی بزرگ (LLMs) و کاربردهای آن‌ها.
+                      </p>
+                      <dl class="news-meta-list">
+                        <div>
+                          <dt>دبیران مهمان:</dt>
+                          <dd>دکتر محمدعلی نعمت‌بخش (استاد تمام) و دکتر محمد مهدی رضاپور (استادیار)، دانشگاه اصفهان</dd>
+                        </div>
+                        <div>
+                          <dt>بازه زمانی:</dt>
+                          <dd>مهلت ارسال: ۸ شهریور ۱۴۰۴ • اعلام نتایج اولیه: ۸ آبان ۱۴۰۴</dd>
+                        </div>
+                      </dl>
+                      <div class="news-actions">
+                        <a href="https://jcomsec.ui.ac.ir" target="_blank" rel="noopener" class="news-btn news-btn--primary">
+                          <span>مشاهده وب‌سایت مجله</span>
+                          <i class="bi bi-box-arrow-up-left" aria-hidden="true"></i>
+                        </a>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="col-lg-5">
+                    <a href="assets/img/news/JCS_SpecialIssueLLM_.webp" class="news-media glightbox" data-gallery="news-gallery-fa" title="پوستر ویژه‌نامه مدل‌های زبانی بزرگ مجله محاسبات و امنیت">
+                      <img src="assets/img/news/JCS_SpecialIssueLLM_.webp" loading="lazy" decoding="async" alt="پوستر فراخوان مقاله برای ویژه‌نامه مدل‌های زبانی بزرگ مجله محاسبات و امنیت">
+                      <span class="news-zoom-hint" aria-hidden="true"><i class="bi bi-arrows-fullscreen"></i></span>
+                    </a>
+                  </div>
+                </div>
+              </article>
+            </div><!-- End News Slide 2 -->
+
+            <!-- خبر ۳: درس تحصیلات تکمیلی یادگیری عمیق -->
+            <div class="swiper-slide">
+              <article class="news-card">
+                <div class="row g-4 align-items-center">
+                  <div class="col-lg-7">
+                    <div class="news-content">
+                      <div class="news-top-meta">
+                        <span class="news-badge news-badge--teaching">تدریس تحصیلات تکمیلی</span>
+                        <span class="news-date">ارشد و دکتری</span>
+                      </div>
+                      <h3>
+                        <a href="#services">ارائه درس تحصیلات تکمیلی: یادگیری عمیق و LLMها</a>
+                      </h3>
+                      <p class="news-excerpt">
+                        تدریس درس «یادگیری عمیق» برای دانشجویان تحصیلات تکمیلی (کارشناسی ارشد و دکتری) گروه مهندسی کامپیوتر با تمرکز ویژه بر حوزه‌های هوش مصنوعی مولد (Generative AI) و مدل‌های زبانی بزرگ (LLMs).
+                      </p>
+                      <div class="news-subbox">
+                        <p class="news-subbox-title">منابع اصلی درس:</p>
+                        <ul class="news-textbooks" dir="ltr">
+                          <li><em>Understanding Deep Learning</em> — S. J. Prince (2024)</li>
+                          <li><em>Build a Large Language Model (From Scratch)</em> — S. Raschka (2024)</li>
+                          <li><em>Deep Learning for Beginners</em> — P. Rivas (2020)</li>
+                        </ul>
+                      </div>
+                      <div class="news-actions">
+                        <a href="#services" class="news-btn news-btn--primary">
+                          <span>مشاهده سرفصل در بخش دروس</span>
+                          <i class="bi bi-arrow-down" aria-hidden="true"></i>
+                        </a>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="col-lg-5">
+                    <a href="assets/img/news/deep-learning-course.webp" class="news-media glightbox" data-gallery="news-gallery-fa" title="درس تحصیلات تکمیلی یادگیری عمیق و مدل‌های زبانی بزرگ">
+                      <img src="assets/img/news/deep-learning-course.webp" loading="lazy" decoding="async" alt="تصویر گرافیکی شبکه‌های عصبی برای درس تحصیلات تکمیلی یادگیری عمیق">
+                      <span class="news-zoom-hint" aria-hidden="true"><i class="bi bi-arrows-fullscreen"></i></span>
+                    </a>
+                  </div>
+                </div>
+              </article>
+            </div><!-- End News Slide 3 -->
+
+            <!-- خبر ۴: نشست پژوهشی هفته پژوهش -->
+            <div class="swiper-slide">
+              <article class="news-card">
+                <div class="row g-4 align-items-center">
+                  <div class="col-lg-7">
+                    <div class="news-content">
+                      <div class="news-top-meta">
+                        <span class="news-badge news-badge--event">نشست علمی</span>
+                        <span class="news-date">هفته پژوهش</span>
+                      </div>
+                      <h3>نشست پژوهشی: حوزه‌های نوآورانه پژوهش در بازی‌های رایانه‌ای</h3>
+                      <p class="news-excerpt">
+                        برگزاری نشست علمی به مناسبت هفته پژوهش در دانشکده مهندسی کامپیوتر دانشگاه اصفهان با محوریت معرفی مسیرهای نوین پژوهشی در تقاطع هوش مصنوعی، پردازش زبان طبیعی و بازی‌های رایانه‌ای.
+                      </p>
+                      <dl class="news-meta-list">
+                        <div>
+                          <dt>سخنران:</dt>
+                          <dd>دکتر محمد مهدی رضاپور (عضو هیئت علمی گروه مهندسی نرم‌افزار)</dd>
+                        </div>
+                        <div>
+                          <dt>زمان برگزاری:</dt>
+                          <dd>سه‌شنبه، ۲۷ آذر • ساعت ۱۱:۰۰</dd>
+                        </div>
+                        <div>
+                          <dt>مکان:</dt>
+                          <dd>دانشگاه اصفهان، طبقه سوم دانشکده مهندسی کامپیوتر، تالار ویدئو کنفرانس</dd>
+                        </div>
+                      </dl>
+                      <div class="news-actions">
+                        <a href="#contact" class="news-btn news-btn--outline">
+                          <i class="bi bi-envelope" aria-hidden="true"></i>
+                          <span>تماس و هماهنگی نشست‌ها</span>
+                        </a>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="col-lg-5">
+                    <a href="assets/img/news/research-meeting-games.webp" class="news-media glightbox" data-gallery="news-gallery-fa" title="پوستر نشست علمی حوزه‌های نوآورانه پژوهش در بازی‌های رایانه‌ای">
+                      <img src="assets/img/news/research-meeting-games.webp" loading="lazy" decoding="async" alt="پوستر نشست علمی در مورد حوزه‌های نوآورانه پژوهش در بازی‌های رایانه‌ای در دانشگاه اصفهان">
+                      <span class="news-zoom-hint" aria-hidden="true"><i class="bi bi-arrows-fullscreen"></i></span>
+                    </a>
+                  </div>
+                </div>
+              </article>
+            </div><!-- End News Slide 4 -->
+
+          </div><!-- End swiper-wrapper -->
+
+          <div class="swiper-pagination"></div>
         </div>
-      </div>
-      <div class="col-lg-5 text-center">
-        <img src="assets/img/news/paper-first-page.webp" loading="lazy" decoding="async" class="img-fluid news-img shadow" alt="صفحه اول مقاله تنظیم پویای سختی بازی">
-      </div>
-    </div>
-  </div>
-</div>
 
- 
- <div class="swiper-slide">
-  <div class="news-item">
-    <div class="row gy-4 justify-content-center align-items-center">
-      <div class="col-lg-7">
-        <div class="news-content">
-          <h3><a href="https://jcomsec.ui.ac.ir" target="_blank">فراخوان مقاله: ویژه‌نامه مدل‌های زبانی بزرگ</a></h3>
-          <p>
-            مجله محاسبات و امنیت (JComSec) برای ویژه‌نامه‌ای با عنوان "مدل‌های زبانی بزرگ و کاربردهای آن‌ها" مقاله می‌پذیرد. این شماره به بررسی آخرین پیشرفت‌ها، چالش‌ها و جهت‌گیری‌های آینده LLMها خواهد پرداخت. ما از مقالات پژوهشی اصیل و مروری استقبال می‌کنیم.
-          </p>
-          <div class="news-meta">
-            <p><strong>مهلت ارسال:</strong> ۳۰ آگوست ۲۰۲۵ (۸ شهریور ۱۴۰۴)</p>
-            <p><strong>اعلام نتایج اولیه:</strong> ۳۰ اکتبر ۲۰۲۵ (۸ آبان ۱۴۰۴)</p>
-          </div>
-
-          <!-- Guest Editors Section -->
-          <div class="guest-editors" style="margin-top: 15px;">
-            <p><strong>دبیران مهمان:</strong></p>
-            <ul style="list-style: none; padding: 0; margin: 0;">
-              <li>دکتر محمدعلی نعمت‌بخش (استاد تمام، دانشگاه اصفهان)</li>
-              <li>دکتر محمد مهدی رضاپور (استادیار، دانشگاه اصفهان)</li>
-            </ul>
-          </div>
-          <!-- End Guest Editors Section -->
-
-          <a href="https://jcomsec.ui.ac.ir" class="read-more" target="_blank">اطلاعات بیشتر</a>
-        </div>
       </div>
-      <div class="col-lg-5 text-center">
-        <img src="assets/img/news/JCS_SpecialIssueLLM_.webp" loading="lazy" decoding="async" class="img-fluid news-img" alt="پوستر فراخوان مقاله برای ویژه‌نامه مدل‌های زبانی بزرگ مجله محاسبات و امنیت">
-      </div>
-    </div>
-  </div>
-</div><!-- End news item -->
 
-<div class="swiper-slide">
-  <div class="news-item">
-    <div class="row gy-4 justify-content-center align-items-center">
-      <div class="col-lg-7">
-        <div class="news-content">
-          <h3><a href="#">ارائه درس جدید تحصیلات تکمیلی: یادگیری عمیق</a></h3>
-          <p>
-            برای ترم بهار آینده، درس "یادگیری عمیق" را برای دانشجویان تحصیلات تکمیلی (ارشد و دکتری) گروه مهندسی کامپیوتر تدریس خواهم کرد. سرفصل‌های این دوره تمرکز ویژه‌ای بر حوزه‌های هوش مصنوعی مولد (Generative AI) و مدل‌های زبانی بزرگ (LLMs) خواهد داشت.
-          </p>
-          
-          <!-- Key Textbooks Section -->
-          <div class="key-textbooks" style="margin-top: 15px;">
-            <p><strong>منابع اصلی:</strong></p>
-            <ul style="padding-right: 20px; margin-bottom: 15px;">
-              <li dir="ltr" style="text-align: left;"><em>Understanding Deep Learning</em> by S. J. Prince (2024)</li>
-              <li dir="ltr" style="text-align: left;"><em>Deep Learning for Beginners</em> by P. Rivas (2020)</li>
-              <li dir="ltr" style="text-align: left;"><em>Build a Large Language Model (From Scratch)</em> by S. Raschka (2024)</li>
-            </ul>
-          </div>
-          <!-- End Key Textbooks Section -->
-
-          <a href="#" class="read-more">مشاهده جزئیات درس</a>
-        </div>
-      </div>
-      <div class="col-lg-5 text-center">
-        <img src="assets/img/news/deep-learning-course.webp" loading="lazy" decoding="async" class="img-fluid news-img" alt="تصویر گرافیکی نشان‌دهنده شبکه‌های عصبی برای درس تحصیلات تکمیلی یادگیری عمیق">
-      </div>
-    </div>
-  </div>
-</div><!-- End news item -->
-
-<div class="swiper-slide">
-  <div class="news-item">
-    <div class="row gy-4 justify-content-center align-items-center">
-      <div class="col-lg-7">
-        <div class="news-content">
-          <h3><a href="https://mehdirezapour.ir/fa" target="_blank">نشست پژوهشی: حوزه‌های نوآورانه پژوهش در بازی‌های رایانه‌ای</a></h3>
-          <p>
-            برگزاری نشست علمی به مناسبت هفته پژوهش با موضوع "حوزه‌های نوآورانه پژوهش در بازی‌های رایانه‌ای"، توسط دکتر محمد مهدی رضاپور، عضو هیئت علمی گروه مهندسی نرم‌افزار دانشگاه اصفهان.
-          </p>
-          <div class="news-meta">
-            <p><strong>سخنران:</strong> دکتر محمد مهدی رضاپور</p>
-            <p><strong>تاریخ:</strong> سه‌شنبه، ۲۷ آذر</p>
-            <p><strong>زمان:</strong> ساعت ۱۱:۰۰</p>
-            <p><strong>مکان:</strong> دانشگاه اصفهان، طبقه سوم دانشکده مهندسی کامپیوتر، تالار ویدئو کنفرانس</p>
-          </div>
-          <a href="mailto:mm.rezapour@ec.iut.ac.ir" class="read-more">تماس جهت اطلاعات بیشتر</a>
-        </div>
-      </div>
-      <div class="col-lg-5 text-center">
-        <img src="assets/img/news/research-meeting-games.webp" loading="lazy" decoding="async" class="img-fluid news-img02" alt="پوستر نشست علمی در مورد حوزه‌های نوآورانه پژوهش در بازی‌های رایانه‌ای در دانشگاه اصفهان">
-      </div>
-    </div>
-  </div>
-</div><!-- End news item -->
- 
- </div>
- <div class="swiper-pagination"></div>
- </div>
-
- </div>
-
-</section><!-- /News Section -->
+    </section><!-- /News Section -->
 
 
 
 <!-- Resume Section -->
-    <section id="resume" class="resume section">
+    <section id="resume" class="resume section" aria-labelledby="resume-heading-fa">
 
       <!-- Section Title -->
       <div class="container section-title" data-aos="fade-up">
-        <h2>رزومه</h2>
-        <p>اگر تمایل به دریافت رزومه کامل من دارید، لطفاً پیام دهید.</p>
+        <h2 id="resume-heading-fa">رزومه علمی و مقالات منتخب</h2>
+        <p>
+          سوابق هیئت‌علمی، مقالات منتشرشده در مجلات Q1، فعالیت‌های ویراستاری و داوری‌های علمی تأییدشده.
+          <a href="#contact" class="resume-request-link">درخواست رزومه کامل</a>
+        </p>
       </div><!-- End Section Title -->
-	  
-	  
-		<div class="container">
-		  <div class="row">
 
-			<!-- ستون اول (چپ / راست بر اساس چیدمان) -->
-			<div class="col-lg-6" data-aos="fade-up" data-aos-delay="100">
+      <div class="container">
 
-			  <h3 class="resume-title">جایگاه دانشگاهی و مقالات منتخب</h3>
-
-			  <div class="resume-item">
-				<h4>استادیار دانشکده مهندسی کامپیوتر (گروه نرم‌افزار)</h4>
-				<h5>اکنون</h5>
-				<p><em>دانشگاه اصفهان، اصفهان، ایران</em></p>
-				<p>پژوهش و تدریس در حوزه‌های پردازش زبان طبیعی (NLP)، مدل‌های زبانی بزرگ (LLM)، هوش مصنوعی در بازی‌های رایانه‌ای، تحلیل رفتار بازیکن و هوش مصنوعی صنعتی.</p>
-			  </div>
-
-			  <div class="resume-item">
-				<h4 dir="ltr" style="text-align: left;">A Two-Dimensional Affective Approach for Dynamic Difficulty Adjustment Based on Player Chat Analysis</h4>
-				<h5>۱۴۰۴ / 2026</h5>
-				<p><em dir="ltr">International Journal of Human-Computer Interaction, Vol. 42(20) — Taylor &amp; Francis (Q1, Top 10% Journal)</em></p>
-				<ul>
-				  <li><strong>نویسنده (تک‌نویسنده):</strong> محمد مهدی رضاپور</li>
-				  <li>تنظیم پویای سختی بازی‌های رایانه‌ای (DDA) با تحلیل پیام‌های چت بازیکنان <em>Dota 2</em> از طریق تنظیم دقیق مدل‌های زبانی (دقت بالای ۹۷٪) در چهار محور هیجانی امید، ناامیدی، اضطراب و خستگی، بدون نیاز به حسگرهای گران‌قیمت.</li>
-				  <li><a href="news-dda-chat-paper-fa.html">مشاهده خلاصه فارسی</a> | <a href="https://doi.org/10.1080/10447318.2026.2628144" target="_blank" rel="noopener" dir="ltr">DOI: 10.1080/10447318.2026.2628144</a></li>
-				</ul>
-			  </div>
-
-			  <div class="resume-item">
-				<h4 dir="ltr" style="text-align: left;">Learning Experience Assessment Through Players Chat Content in Multiplayer Online Games</h4>
-				<h5>۱۴۰۲ / 2024</h5>
-				<p><em dir="ltr">Computers in Human Behavior, Vol. 151 — Elsevier (Q1, Top 1% Journal)</em></p>
-				<ul>
-				  <li><strong>نویسندگان:</strong> محمد مهدی رضاپور، افسانه فاطمی، محمدعلی نعمت‌بخش</li>
-				  <li>ارائه روش ارزیابی پنهان (Stealth Assessment) در بازی‌های آنلاین چندنفره با پردازش زبان طبیعی و مدل تقطیرشده Google BERT برای تخمین مهارت و تجربه یادگیری بازیکنان تنها از روی محتوای چت.</li>
-				  <li><a href="https://doi.org/10.1016/j.chb.2023.108003" target="_blank" rel="noopener" dir="ltr">DOI: 10.1016/j.chb.2023.108003</a></li>
-				</ul>
-			  </div>
-
-			</div>
-
-			<!-- ستون دوم (ادامه مقالات) -->
-			<div class="col-lg-6" data-aos="fade-up" data-aos-delay="200">
-
-			  <h3 class="resume-title">جایگاه دانشگاهی و مقالات منتخب (ادامه)</h3>
-
-			  <div class="resume-item">
-				<h4 dir="ltr" style="text-align: left;">A Methodology for Using Players’ Chat Content for Dynamic Difficulty Adjustment in Metaverse Multiplayer Games (ChatDDA)</h4>
-				<h5>۱۴۰۳ / 2024</h5>
-				<p><em dir="ltr">Applied Soft Computing, Vol. 156 — Elsevier (Q1, Top 10% Journal)</em></p>
-				<ul>
-				  <li><strong>نویسندگان:</strong> محمد مهدی رضاپور، افسانه فاطمی، محمدعلی نعمت‌بخش</li>
-				  <li>معرفی روش <strong>ChatDDA</strong> در بازی‌های متاورسی و چندنفره با تنظیم دقیق مدل‌های زبانی BERT، RoBERTa و Twitter-roBERTa روی دیتاست چت بازی <em>PUBG</em> با دقت ۹۵٫۳٪.</li>
-				  <li><a href="https://doi.org/10.1016/j.asoc.2024.111497" target="_blank" rel="noopener" dir="ltr">DOI: 10.1016/j.asoc.2024.111497</a></li>
-				</ul>
-			  </div>
-
-			  <div class="resume-item">
-				<h4 dir="ltr" style="text-align: left;">DeepSkill: A Methodology for Measuring Teams’ Skills in Massively Multiplayer Online Games</h4>
-				<h5>۱۴۰۲ / 2024</h5>
-				<p><em dir="ltr">Multimedia Tools and Applications, Vol. 83(10) — Springer Nature (Q1)</em></p>
-				<ul>
-				  <li><strong>نویسندگان:</strong> محمد مهدی رضاپور، افسانه فاطمی، محمدعلی نعمت‌بخش</li>
-				  <li>ارائه چارچوب <strong>DeepSkill</strong> برای سنجش بلادرنگ مهارت تیم‌ها در بازی‌های MMO با بهره‌گیری از شبکه‌های عصبی عمیق (DNN)، XGBoost و LightGBM (دقت ۹۷٫۳٪ در طبقه‌بندی سطح مهارت).</li>
-				  <li><a href="https://doi.org/10.1007/s11042-023-15796-x" target="_blank" rel="noopener" dir="ltr">DOI: 10.1007/s11042-023-15796-x</a></li>
-				</ul>
-			  </div>
-
-			</div>
-
-		  </div>
-		</div>
-	  
-
-	        <div class="container">
-
-        <div class="row">
-          
-          <!-- Left Column: Peer Reviews (Part 1) -->
-          <div class="col-lg-6" data-aos="fade-up" data-aos-delay="100">
-            <h3 class="resume-title">داوری در مجلات با ضریب تأثیر بالا</h3>
-            
-            <div class="resume-item">
-              <h4 dir="ltr" style="text-align: left;">Journal of Big Data</h4>
-              <h5>2025</h5>
-              <p><em dir="ltr">Springer Nature (Q1)</em></p>
-              <ul>
-                <li>داوری مقالات در موضوعاتی شامل عامل‌های هوش مصنوعی آگاه از احساسات (Emotionally Aware AI)، قطعه‌بندی معنایی سه‌بعدی و مدیریت هوشمند ترافیک.</li>
-              </ul>
+        <!-- نوار خلاصه شاخص‌های علمی -->
+        <div class="resume-highlights" data-aos="fade-up" data-aos-delay="50" aria-label="خلاصه دستاوردهای علمی">
+          <div class="resume-stat">
+            <i class="bi bi-building-check" aria-hidden="true"></i>
+            <div>
+              <strong>استادیار مهندسی کامپیوتر</strong>
+              <span>دانشگاه اصفهان</span>
             </div>
-
-            <div class="resume-item">
-              <h4 dir="ltr" style="text-align: left;">Interactive Learning Environments</h4>
-              <h5>2025</h5>
-              <p><em dir="ltr">Taylor & Francis (Q1)</em></p>
-            </div>
-
-            <div class="resume-item">
-              <h4 dir="ltr" style="text-align: left;">Scientific Reports</h4>
-              <h5>2025</h5>
-              <p><em dir="ltr">Nature Portfolio (Q1)</em></p>
-              <ul>
-                <li>داور فعال برای مقالات در زمینه‌های یادگیری عمیق، تحلیل‌های ورزشی و برنامه‌ریزی رفتار در هوش مصنوعی.</li>
-                <li>انجام حدود ۱۲ داوری در سال ۲۰۲۵.</li>
-              </ul>
-            </div>
-
-            <div class="resume-item">
-              <h4 dir="ltr" style="text-align: left;">International Journal of Human-Computer Interaction</h4>
-              <h5>2025</h5>
-              <p><em dir="ltr">Taylor & Francis (Q1)</em></p>
-            </div>
-
-            <div class="resume-item">
-              <h4 dir="ltr" style="text-align: left;">Multimedia Tools and Applications</h4>
-              <h5>2022 - 2025</h5>
-              <p><em dir="ltr">Springer Nature (Q1)</em></p>
-              <ul>
-                <li>تکمیل بیش از ۱۳ داوری با تمرکز بر سیستم‌ها و ابزارهای چندرسانه‌ای.</li>
-              </ul>
-            </div>
-
-            <div class="resume-item">
-              <h4 dir="ltr" style="text-align: left;">Journal of Ambient Intelligence and Humanized Computing</h4>
-              <h5>2025</h5>
-              <p><em dir="ltr">Springer Nature (Q1)</em></p>
-              <ul>
-                 <li>داوری موضوعات مرتبط با توسعه بازی‌های مبتنی بر هوش مصنوعی.</li>
-              </ul>
-            </div>
-
           </div>
-
-          <!-- Right Column: Peer Reviews (Part 2) + Editorial Service -->
-          <div class="col-lg-6" data-aos="fade-up" data-aos-delay="200">
-            
-            <!-- Continued Peer Reviews to balance the page -->
-            <h3 class="resume-title"> داوری در مجلات با ضریب تأثیر بالا (ادامه)</h3>
-
-            <div class="resume-item">
-              <h4 dir="ltr" style="text-align: left;">Discover Artificial Intelligence</h4>
-              <h5>2025</h5>
-              <p><em dir="ltr">Springer Nature (Q1)</em></p>
-              <ul>
-                <li>داوری مقالات در زمینه یادگیری تقویتی (Reinforcement Learning) و بهینه‌سازی.</li>
-              </ul>
+          <div class="resume-stat">
+            <i class="bi bi-journal-richtext" aria-hidden="true"></i>
+            <div>
+              <strong>۴ مقاله منتخب Q1</strong>
+              <span>شامل مجلات ۱٪ و ۱۰٪ برتر</span>
             </div>
-            
-            <div class="resume-item">
-              <h4 dir="ltr" style="text-align: left;">Research in Autism Spectrum Disorders</h4>
-              <h5>2025</h5>
-              <p><em dir="ltr">Elsevier (Q1)</em></p>
-              <ul>
-                <li>تکمیل ۳ داوری.</li>
-              </ul>
-            </div>
-
-            <div class="resume-item">
-              <h4 dir="ltr" style="text-align: left;">Heliyon</h4>
-              <h5>2025</h5>
-              <p><em dir="ltr">Elsevier (Q1)</em></p>
-            </div>
-
-            <div class="resume-item">
-              <h4 dir="ltr" style="text-align: left;">Journal of Computational Social Science</h4>
-              <h5>2024</h5>
-              <p><em dir="ltr">Springer Nature (Q2)</em></p>
-            </div>
-
-            <!-- Editorial & Conference Service Section -->
-            <h3 class="resume-title" style="margin-top: 30px;">خدمات ویراستاری و کنفرانس</h3>
-
-            <div class="resume-item">
-              <h4>دبیر مهمان (Guest Editor)</h4>
-              <h5>2025</h5>
-              <p><em dir="ltr">Journal of Computing and Security</em></p>
-              <p>ویژه‌نامه با موضوع "مدل‌های زبانی بزرگ و کاربردهای آن‌ها".</p>
-            </div>
-
-            <div class="resume-item">
-              <h4>عضو کمیته علمی (Scientific Committee Member)</h4>
-              <h5>2025</h5>
-              <p>هشتمین کنفرانس بین‌المللی بازی‌های رایانه‌ای؛ فرصت‌ها و چالش‌ها (CGCO)</p>
-              <p>دانشگاه اصفهان</p>
-            </div>
-
-            <!-- Verified Record Link -->           
-            <div class="resume-item">
-                <h4>سوابق تأیید شده</h4>
-                <p>
-                    تاریخچه کامل داوری‌های تأیید شده من در پروفایل پژوهشی ORCID موجود است.
-                </p>
-                <p style="margin-top: 10px;">
-                    <a href="https://orcid.org/0000-0002-4233-2412" target="_blank" class="btn btn-outline-primary btn-sm" style="margin-left: 10px;">مشاهده ORCID</a>
-                </p>
-            </div>
-
           </div>
-
+          <div class="resume-stat">
+            <i class="bi bi-patch-check" aria-hidden="true"></i>
+            <div>
+              <strong>داور ۱۱ ژورنال بین‌المللی</strong>
+              <span>در نمایه Q1 و Q2</span>
+            </div>
+          </div>
+          <div class="resume-stat">
+            <i class="bi bi-award" aria-hidden="true"></i>
+            <div>
+              <strong>دبیر مهمان و کمیته علمی</strong>
+              <span>مجله JComSec و کنفرانس CGCO</span>
+            </div>
+          </div>
         </div>
+
+        <!-- بخش اول: جایگاه دانشگاهی و خدمات ویراستاری/کنفرانس -->
+        <div class="row g-4 resume-block" data-aos="fade-up" data-aos-delay="100">
+          <div class="col-lg-6">
+            <h3 class="resume-title">جایگاه دانشگاهی</h3>
+            <div class="resume-timeline">
+              <div class="resume-item">
+                <div class="resume-item-top">
+                  <span class="resume-date">اکنون</span>
+                  <span class="resume-org">دانشکده مهندسی کامپیوتر • دانشگاه اصفهان</span>
+                </div>
+                <h4>استادیار گروه مهندسی نرم‌افزار</h4>
+                <p>
+                  پژوهش، هدایت پایان‌نامه و تدریس در حوزه‌های پردازش زبان طبیعی (NLP)، مدل‌های زبانی بزرگ (LLM)، هوش مصنوعی در بازی‌های رایانه‌ای، تحلیل رفتار بازیکن و هوش مصنوعی صنعتی.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-6">
+            <h3 class="resume-title">خدمات ویراستاری و کنفرانس</h3>
+            <div class="resume-timeline">
+              <div class="resume-item">
+                <div class="resume-item-top">
+                  <span class="resume-date">۲۰۲۵ / ۱۴۰۴</span>
+                  <span class="resume-org">Journal of Computing and Security</span>
+                </div>
+                <h4>دبیر مهمان (Guest Editor) — ویژه‌نامه LLMها</h4>
+                <p>
+                  دبیر مهمان ویژه‌نامه <em>«مدل‌های زبانی بزرگ و کاربردهای آن‌ها»</em> در مجله محاسبات و امنیت.
+                </p>
+              </div>
+
+              <div class="resume-item">
+                <div class="resume-item-top">
+                  <span class="resume-date">۲۰۲۵ / ۱۴۰۴</span>
+                  <span class="resume-org">دانشگاه اصفهان</span>
+                </div>
+                <h4>عضو کمیته علمی (Scientific Committee Member)</h4>
+                <p>
+                  هشتمین کنفرانس بین‌المللی بازی‌های رایانه‌ای؛ فرصت‌ها و چالش‌ها (CGCO).
+                </p>
+              </div>
+            </div>
+          </div>
+        </div><!-- End Block 1 -->
+
+        <!-- بخش دوم: مقالات منتخب Q1 -->
+        <div class="resume-block" data-aos="fade-up" data-aos-delay="150">
+          <div class="resume-block-header">
+            <h3 class="resume-title">مقالات منتخب در مجلات Q1 (نویسنده اول)</h3>
+            <a href="https://scholar.google.com/citations?user=1r-O1xIAAAAJ&hl=en&oi=ao" target="_blank" rel="noopener" class="resume-external-link">
+              <span>مشاهده کامل در گوگل اسکالر</span>
+              <i class="bi bi-box-arrow-up-left" aria-hidden="true"></i>
+            </a>
+          </div>
+
+          <div class="row g-4">
+            <!-- مقاله ۱ -->
+            <div class="col-lg-6">
+              <article class="pub-card">
+                <div class="pub-meta">
+                  <span class="pub-badge pub-badge--top10">۱۴۰۴ / 2026 • Q1 (۱۰٪ برتر)</span>
+                  <span class="pub-publisher">Taylor &amp; Francis</span>
+                </div>
+                <h4 class="pub-title" dir="ltr">
+                  A Two-Dimensional Affective Approach for Dynamic Difficulty Adjustment Based on Player Chat Analysis
+                </h4>
+                <p class="pub-authors"><strong>تک‌نویسنده:</strong> محمد مهدی رضاپور</p>
+                <p class="pub-venue" dir="ltr">
+                  <em>International Journal of Human–Computer Interaction</em>, Vol. 42(20), pp. 17804–17831
+                </p>
+                <p class="pub-summary">
+                  تنظیم پویای سختی بازی‌های رایانه‌ای (DDA) با تحلیل پیام‌های چت بازیکنان <em>Dota 2</em> و تنظیم دقیق مدل‌های زبانی (دقت بالای ۹۷٪) در چهار محور هیجانی امید، ناامیدی، اضطراب و خستگی، بدون نیاز به حسگرهای گران‌قیمت.
+                </p>
+                <div class="pub-actions">
+                  <a href="https://doi.org/10.1080/10447318.2026.2628144" target="_blank" rel="noopener" class="pub-link pub-link--doi" dir="ltr">
+                    <i class="bi bi-link-45deg" aria-hidden="true"></i>
+                    <span>DOI: 10.1080/10447318.2026.2628144</span>
+                  </a>
+                  <a href="news-dda-chat-paper-fa.html" class="pub-link">
+                    <span>مشاهده خلاصه فارسی</span>
+                    <i class="bi bi-arrow-left" aria-hidden="true"></i>
+                  </a>
+                </div>
+              </article>
+            </div>
+
+            <!-- مقاله ۲ -->
+            <div class="col-lg-6">
+              <article class="pub-card">
+                <div class="pub-meta">
+                  <span class="pub-badge pub-badge--top1">۱۴۰۲ / 2024 • Q1 (۱٪ برتر)</span>
+                  <span class="pub-publisher">Elsevier</span>
+                </div>
+                <h4 class="pub-title" dir="ltr">
+                  Learning Experience Assessment Through Players Chat Content in Multiplayer Online Games
+                </h4>
+                <p class="pub-authors"><strong>نویسندگان:</strong> محمد مهدی رضاپور، افسانه فاطمی، محمدعلی نعمت‌بخش</p>
+                <p class="pub-venue" dir="ltr">
+                  <em>Computers in Human Behavior</em>, Vol. 151
+                </p>
+                <p class="pub-summary">
+                  ارائه روش ارزیابی پنهان (Stealth Assessment) در بازی‌های آنلاین چندنفره با پردازش زبان طبیعی و مدل تقطیرشده Google BERT برای تخمین مهارت و تجربه یادگیری بازیکنان تنها از روی محتوای چت.
+                </p>
+                <div class="pub-actions">
+                  <a href="https://doi.org/10.1016/j.chb.2023.108003" target="_blank" rel="noopener" class="pub-link pub-link--doi" dir="ltr">
+                    <i class="bi bi-link-45deg" aria-hidden="true"></i>
+                    <span>DOI: 10.1016/j.chb.2023.108003</span>
+                  </a>
+                </div>
+              </article>
+            </div>
+
+            <!-- مقاله ۳ -->
+            <div class="col-lg-6">
+              <article class="pub-card">
+                <div class="pub-meta">
+                  <span class="pub-badge pub-badge--top10">۱۴۰۳ / 2024 • Q1 (۱۰٪ برتر)</span>
+                  <span class="pub-publisher">Elsevier</span>
+                </div>
+                <h4 class="pub-title" dir="ltr">
+                  A Methodology for Using Players’ Chat Content for Dynamic Difficulty Adjustment in Metaverse Multiplayer Games (ChatDDA)
+                </h4>
+                <p class="pub-authors"><strong>نویسندگان:</strong> محمد مهدی رضاپور، افسانه فاطمی، محمدعلی نعمت‌بخش</p>
+                <p class="pub-venue" dir="ltr">
+                  <em>Applied Soft Computing</em>, Vol. 156
+                </p>
+                <p class="pub-summary">
+                  معرفی روش <strong>ChatDDA</strong> در بازی‌های متاورسی و چندنفره با تنظیم دقیق مدل‌های زبانی BERT، RoBERTa و Twitter-roBERTa روی دیتاست چت بازی <em>PUBG</em> با دقت ۹۵٫۳٪.
+                </p>
+                <div class="pub-actions">
+                  <a href="https://doi.org/10.1016/j.asoc.2024.111497" target="_blank" rel="noopener" class="pub-link pub-link--doi" dir="ltr">
+                    <i class="bi bi-link-45deg" aria-hidden="true"></i>
+                    <span>DOI: 10.1016/j.asoc.2024.111497</span>
+                  </a>
+                </div>
+              </article>
+            </div>
+
+            <!-- مقاله ۴ -->
+            <div class="col-lg-6">
+              <article class="pub-card">
+                <div class="pub-meta">
+                  <span class="pub-badge pub-badge--q1">۱۴۰۲ / 2024 • Q1</span>
+                  <span class="pub-publisher">Springer Nature</span>
+                </div>
+                <h4 class="pub-title" dir="ltr">
+                  DeepSkill: A Methodology for Measuring Teams’ Skills in Massively Multiplayer Online Games
+                </h4>
+                <p class="pub-authors"><strong>نویسندگان:</strong> محمد مهدی رضاپور، افسانه فاطمی، محمدعلی نعمت‌بخش</p>
+                <p class="pub-venue" dir="ltr">
+                  <em>Multimedia Tools and Applications</em>, Vol. 83(10), pp. 31049–31079
+                </p>
+                <p class="pub-summary">
+                  ارائه چارچوب <strong>DeepSkill</strong> برای سنجش بلادرنگ مهارت تیم‌ها در بازی‌های MMO با بهره‌گیری از شبکه‌های عصبی عمیق (DNN)، XGBoost، LightGBM، CatBoost، RF و LinearSVR (دقت طبقه‌بندی ۹۷٫۳٪ و خطای MAE برابر ۰٫۰۹).
+                </p>
+                <div class="pub-actions">
+                  <a href="https://doi.org/10.1007/s11042-023-15796-x" target="_blank" rel="noopener" class="pub-link pub-link--doi" dir="ltr">
+                    <i class="bi bi-link-45deg" aria-hidden="true"></i>
+                    <span>DOI: 10.1007/s11042-023-15796-x</span>
+                  </a>
+                </div>
+              </article>
+            </div>
+          </div>
+        </div><!-- End Block 2 -->
+
+        <!-- بخش سوم: داوری در مجلات با ضریب تأثیر بالا -->
+        <div class="resume-block" data-aos="fade-up" data-aos-delay="200">
+          <div class="resume-block-header">
+            <h3 class="resume-title">داوری در مجلات با ضریب تأثیر بالا</h3>
+            <a href="https://orcid.org/0000-0002-4233-2412" target="_blank" rel="noopener" class="resume-external-link">
+              <span>سوابق تأییدشده در ORCID</span>
+              <i class="bi bi-box-arrow-up-left" aria-hidden="true"></i>
+            </a>
+          </div>
+
+          <div class="row g-3">
+            <div class="col-md-6">
+              <div class="review-card">
+                <div class="review-card-top">
+                  <h4 dir="ltr">Multimedia Tools and Applications</h4>
+                  <span class="review-badge">Springer Nature • Q1</span>
+                </div>
+                <p class="review-meta">۲۰۲۲ تا ۲۰۲۶ • بیش از ۱۸ داوری تکمیل‌شده</p>
+                <p class="review-note">تمرکز بر سیستم‌ها و ابزارهای چندرسانه‌ای و یادگیری ماشین کاربردی.</p>
+              </div>
+            </div>
+
+            <div class="col-md-6">
+              <div class="review-card">
+                <div class="review-card-top">
+                  <h4 dir="ltr">Journal of Big Data</h4>
+                  <span class="review-badge">Springer Nature • Q1</span>
+                </div>
+                <p class="review-meta">۲۰۲۵</p>
+                <p class="review-note">عامل‌های هوش مصنوعی آگاه از احساسات، قطعه‌بندی معنایی سه‌بعدی و مدیریت هوشمند ترافیک.</p>
+              </div>
+            </div>
+
+            <div class="col-md-6">
+              <div class="review-card">
+                <div class="review-card-top">
+                  <h4 dir="ltr">Cluster Computing</h4>
+                  <span class="review-badge">Springer Nature • Q1</span>
+                </div>
+                <p class="review-meta">۲۰۲۶</p>
+                <p class="review-note">یادگیری ماشین کاربردی.</p>
+              </div>
+            </div>
+
+            <div class="col-md-6">
+              <div class="review-card">
+                <div class="review-card-top">
+                  <h4 dir="ltr">Journal of Ambient Intelligence and Humanized Computing</h4>
+                  <span class="review-badge">Springer Nature • Q1</span>
+                </div>
+                <p class="review-meta">۲۰۲۵</p>
+                <p class="review-note">داوری موضوعات مرتبط با توسعه بازی‌های مبتنی بر هوش مصنوعی.</p>
+              </div>
+            </div>
+
+            <div class="col-md-6">
+              <div class="review-card">
+                <div class="review-card-top">
+                  <h4 dir="ltr">Discover Artificial Intelligence</h4>
+                  <span class="review-badge">Springer Nature • Q1</span>
+                </div>
+                <p class="review-meta">۲۰۲۵ تا ۲۰۲۶</p>
+                <p class="review-note">داوری مقالات در زمینه یادگیری تقویتی (Reinforcement Learning) و بهینه‌سازی.</p>
+              </div>
+            </div>
+
+            <div class="col-md-6">
+              <div class="review-card">
+                <div class="review-card-top">
+                  <h4 dir="ltr">Scientific Reports</h4>
+                  <span class="review-badge">Nature Portfolio • Q1</span>
+                </div>
+                <p class="review-meta">۲۰۲۵ تا ۲۰۲۶ • انجام حدود ۱۹ داوری</p>
+                <p class="review-note">داور فعال در زمینه‌های یادگیری عمیق، تحلیل‌های ورزشی و برنامه‌ریزی رفتار در هوش مصنوعی.</p>
+              </div>
+            </div>
+
+            <div class="col-md-6">
+              <div class="review-card">
+                <div class="review-card-top">
+                  <h4 dir="ltr">Research in Autism Spectrum Disorders</h4>
+                  <span class="review-badge">Elsevier • Q1</span>
+                </div>
+                <p class="review-meta">۲۰۲۵ • تکمیل ۳ داوری</p>
+              </div>
+            </div>
+
+            <div class="col-md-6">
+              <div class="review-card">
+                <div class="review-card-top">
+                  <h4 dir="ltr">International Journal of Human–Computer Interaction</h4>
+                  <span class="review-badge">Taylor &amp; Francis • Q1</span>
+                </div>
+                <p class="review-meta">۲۰۲۵</p>
+              </div>
+            </div>
+
+            <div class="col-md-6">
+              <div class="review-card">
+                <div class="review-card-top">
+                  <h4 dir="ltr">Interactive Learning Environments</h4>
+                  <span class="review-badge">Taylor &amp; Francis • Q1</span>
+                </div>
+                <p class="review-meta">۲۰۲۵</p>
+              </div>
+            </div>
+
+            <div class="col-md-6">
+              <div class="review-card">
+                <div class="review-card-top">
+                  <h4 dir="ltr">Heliyon</h4>
+                  <span class="review-badge">Elsevier • Q1</span>
+                </div>
+                <p class="review-meta">۲۰۲۵</p>
+              </div>
+            </div>
+
+            <div class="col-md-6">
+              <div class="review-card">
+                <div class="review-card-top">
+                  <h4 dir="ltr">Journal of Computational Social Science</h4>
+                  <span class="review-badge">Springer Nature • Q2</span>
+                </div>
+                <p class="review-meta">۲۰۲۴</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="resume-footer-bar">
+            <p>
+              تاریخچه کامل داوری‌های تأییدشده در پروفایل پژوهشی ORCID موجود است. برای دریافت فایل کامل رزومه، لطفاً پیام ارسال فرمایید.
+            </p>
+            <div class="resume-footer-actions">
+              <a href="https://orcid.org/0000-0002-4233-2412" target="_blank" rel="noopener" class="resume-btn resume-btn--outline">
+                <i class="bi bi-journal-check" aria-hidden="true"></i>
+                <span>مشاهده پروفایل ORCID</span>
+              </a>
+              <a href="#contact" class="resume-btn resume-btn--primary">
+                <i class="bi bi-envelope" aria-hidden="true"></i>
+                <span>درخواست رزومه کامل</span>
+              </a>
+            </div>
+          </div>
+        </div><!-- End Block 3 -->
 
       </div>
 
@@ -1662,29 +2022,82 @@
 
   </main>
 
-	 <footer id="footer" class="footer position-relative light-background">
-		<div class="container">
-		  <div class="footer-profile">
-			<img src="assets/img/mohammad-mahdi-rezapour.webp" width="92" height="92" loading="lazy" decoding="async" class="footer-profile-img" alt="دکتر محمد مهدی رضاپور">
-			<div class="footer-profile-text">
-			  <h3 class="sitename">دکتر محمد مهدی رضاپور</h3>
-			  <p>استادیار دانشکده مهندسی کامپیوتر دانشگاه اصفهان — پردازش زبان طبیعی، LLM و هوش مصنوعی بازی‌های رایانه‌ای</p>
-			</div>
-		  </div>
-		  <div class="social-links d-flex justify-content-center">
-			<a href="https://scholar.google.com/citations?user=1r-O1xIAAAAJ&hl=en&oi=ao" title="Google Scholar" target="_blank" rel="noopener"><i class="bi bi-google"></i></a>
-			<a href="https://x.com/mm_rezapour" title="X (Twitter)" target="_blank" rel="noopener"><i class="bi bi-twitter-x"></i></a>
-			<a href="https://orcid.org/0000-0002-4233-2412" title="ORCID" target="_blank" rel="noopener"><i class="bi bi-journal-check"></i></a>
-			<a href="https://www.researchgate.net/profile/Mohammad-Mahdi-Rezapour" title="ResearchGate" target="_blank" rel="noopener"><i class="bi bi-mortarboard"></i></a>
-			<a href="https://medium.com/@mm-rezapour" title="Medium" target="_blank" rel="noopener"><i class="bi bi-medium"></i></a>
-		  </div>
-		  <div class="container">
-			<div class="copyright">
-			  <span>Copyright</span> <strong class="px-1 sitename">Mohammad Mahdi Rezapour</strong> <span>All Rights Reserved</span>
-			</div>
-		  </div>
-		</div>
-	 </footer>
+<footer id="footer" class="footer position-relative">
+    <div class="container">
+      <div class="row gy-4 footer-main">
+
+        <!-- ستون اول: هویت علمی و شبکه‌های پژوهشی -->
+        <div class="col-lg-5">
+          <div class="footer-profile">
+            <img src="assets/img/mohammad-mahdi-rezapour.webp" width="92" height="92" loading="lazy" decoding="async" class="footer-profile-img" alt="تصویر دکتر محمد مهدی رضاپور">
+            <div class="footer-profile-text">
+              <p class="sitename">دکتر محمد مهدی رضاپور</p>
+              <p class="footer-role">
+                استادیار دانشکده مهندسی کامپیوتر،
+                <a href="https://comp.ui.ac.ir/" target="_blank" rel="noopener">دانشگاه اصفهان</a>
+              </p>
+            </div>
+          </div>
+
+          <p class="footer-summary">
+            پژوهش و تدریس در حوزه‌های پردازش زبان طبیعی (NLP)، مدل‌های زبانی بزرگ (LLMs)، هوش مصنوعی بازی‌های رایانه‌ای و هوش مصنوعی صنعتی.
+          </p>
+
+          <div class="social-links" aria-label="پیوندهای علمی و پژوهشی">
+            <a href="https://scholar.google.com/citations?user=1r-O1xIAAAAJ&hl=en&oi=ao" title="گوگل اسکالر (Google Scholar)" aria-label="گوگل اسکالر" target="_blank" rel="noopener"><i class="bi bi-google" aria-hidden="true"></i></a>
+            <a href="https://orcid.org/0000-0002-4233-2412" title="ORCID" aria-label="ORCID" target="_blank" rel="noopener"><i class="bi bi-journal-check" aria-hidden="true"></i></a>
+            <a href="https://www.researchgate.net/profile/Mohammad-Mahdi-Rezapour" title="ریسرچ‌گیت (ResearchGate)" aria-label="ریسرچ‌گیت" target="_blank" rel="noopener"><i class="bi bi-mortarboard" aria-hidden="true"></i></a>
+            <a href="https://github.com/mm-rezapour" title="گیت‌هاب (GitHub)" aria-label="گیت‌هاب" target="_blank" rel="noopener"><i class="bi bi-github" aria-hidden="true"></i></a>
+            <a href="https://medium.com/@mm-rezapour" title="مدیوم (Medium)" aria-label="مدیوم" target="_blank" rel="noopener"><i class="bi bi-medium" aria-hidden="true"></i></a>
+            <a href="https://x.com/mm_rezapour" title="ایکس (X)" aria-label="ایکس" target="_blank" rel="noopener"><i class="bi bi-twitter-x" aria-hidden="true"></i></a>
+          </div>
+        </div>
+
+        <!-- ستون دوم: دسترسی سریع بخش‌ها -->
+        <div class="col-6 col-lg-3">
+          <h2 class="footer-heading">دسترسی سریع</h2>
+          <nav aria-label="ناوبری پایین صفحه">
+            <ul class="footer-links">
+              <li><a href="#hero">خانه</a></li>
+              <li><a href="#about">درباره من</a></li>
+              <li><a href="#news">اخبار و رویدادها</a></li>
+              <li><a href="#resume">رزومه و مقالات</a></li>
+              <li><a href="#portfolio">پروژه‌ها</a></li>
+              <li><a href="#services">تدریس و دروس</a></li>
+              <li><a href="#contact">تماس و همکاری</a></li>
+            </ul>
+          </nav>
+        </div>
+
+        <!-- ستون سوم: نمایه‌ها و پیوندهای دانشگاهی -->
+        <div class="col-6 col-lg-4">
+          <h2 class="footer-heading">نمایه‌های علمی و دانشگاهی</h2>
+          <ul class="footer-links">
+            <li><a href="https://comp.ui.ac.ir/" target="_blank" rel="noopener">دانشکده مهندسی کامپیوتر دانشگاه اصفهان</a></li>
+            <li><a href="https://ui.ac.ir/" target="_blank" rel="noopener">وب‌سایت رسمی دانشگاه اصفهان</a></li>
+            <li><a href="https://scholar.google.com/citations?user=1r-O1xIAAAAJ&hl=en&oi=ao" target="_blank" rel="noopener">گوگل اسکالر (استنادات و مقالات)</a></li>
+            <li><a href="https://orcid.org/0000-0002-4233-2412" target="_blank" rel="noopener" dir="ltr">ORCID: 0000-0002-4233-2412</a></li>
+            <li><a href="https://elmnet.ir/eid/a-0077-9880" target="_blank" rel="noopener">پروفایل پژوهشی علم‌نت (Elmnet)</a></li>
+            <li><a href="https://civilica.com/p/461533/" target="_blank" rel="noopener">نمایه مقالات در سیویلیکا (Civilica)</a></li>
+          </ul>
+        </div>
+
+      </div>
+
+      <div class="footer-bottom">
+        <p class="copyright">
+          &copy; ۱۴۰۵ <strong>دکتر محمد مهدی رضاپور</strong> — تمامی حقوق محفوظ است.
+        </p>
+        <div class="footer-bottom-meta">
+          <span>اتاق ۱۱۷، دانشکده مهندسی کامپیوتر، دانشگاه اصفهان</span>
+          <a href="/" lang="en" hreflang="en" class="footer-lang-link">
+            <i class="bi bi-translate" aria-hidden="true"></i>
+            <span>English Version</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </footer>
 
   <!-- Scroll Top -->
   <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center"><i class="bi bi-arrow-up-short"></i></a>
@@ -2187,6 +2600,28 @@
 
     document.addEventListener('visibilitychange', syncBannerState);
   });
+</script>
+
+<script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const header = document.getElementById('header');
+      const toggleBtn = document.querySelector('.header-toggle');
+      if (!header || !toggleBtn) return;
+
+      const syncExpanded = () => {
+        toggleBtn.setAttribute('aria-expanded', String(header.classList.contains('header-show')));
+      };
+
+      const classObserver = new MutationObserver(syncExpanded);
+      classObserver.observe(header, { attributes: true, attributeFilter: ['class'] });
+
+      document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape' && header.classList.contains('header-show')) {
+          toggleBtn.click();
+          toggleBtn.focus();
+        }
+      });
+    });
 </script>
 
 </body>
