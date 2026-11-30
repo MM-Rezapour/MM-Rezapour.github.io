@@ -4,10 +4,10 @@
 <head>
   <meta charset="utf-8">
   <meta content="width=device-width, initial-scale=1.0" name="viewport">
-  <title>مقاله جدید: تنظیم پویای سختی بازی بر اساس تحلیل چت بازیکن | دکتر محمد مهدی رضاپور</title>
+  <title>تنظیم پویای سختی بازی بر اساس تحلیل چت بازیکن (IJHCI 2026) | دکتر محمد مهدی رضاپور</title>
 
   <!-- SEO Meta Tags -->
-  <meta name="description" content="مروری بر مقاله Q1 منتشرشده در مجله IJHCI درباره استفاده از پردازش زبان طبیعی (NLP) و تحلیل چت بازیکنان برای تنظیم پویای سختی (DDA) در بازی‌های ویدئویی.">
+  <meta name="description" content="مروری بر مقاله Q1 تک‌نویسنده دکتر محمد مهدی رضاپور در مجله International Journal of Human-Computer Interaction (۲۰۲۶) درباره استفاده از پردازش زبان طبیعی (NLP) و تحلیل چت بازیکنان Dota 2 برای تنظیم پویای سختی (DDA).">
   <meta name="author" content="محمد مهدی رضاپور">
   <meta name="robots" content="index, follow, max-image-preview:large">
 
@@ -19,7 +19,7 @@
 
   <!-- Open Graph / Social Media Meta Tags -->
   <meta property="og:title" content="رویکردی عاطفی دو بعدی برای تنظیم پویای سختی بر اساس تحلیل چت بازیکنان">
-  <meta property="og:description" content="تنظیم پویای سختی بازی‌های رایانه‌ای با تحلیل چت بازیکنان توسط پردازش زبان طبیعی بدون نیاز به حسگرهای گران‌قیمت فیزیولوژیک (IJHCI، ۲۰۲۶).">
+  <meta property="og:description" content="مقاله Q1 در مجله IJHCI (۲۰۲۶): دستیابی به دقت بالای ۹۷٪ با تأخیر ۲٫۳ میلی‌ثانیه برای تنظیم پویای سختی بازی از طریق تحلیل چت بازیکنان، بدون نیاز به حسگرهای فیزیولوژیک.">
   <meta property="og:image" content="https://mehdirezapour.ir/assets/img/news/paper-first-page.webp">
   <meta property="og:url" content="https://mehdirezapour.ir/news-dda-chat-paper-fa.html">
   <meta property="og:type" content="article">
@@ -29,6 +29,7 @@
   <meta property="article:author" content="محمد مهدی رضاپور">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:site" content="@mm_rezapour">
+  <meta name="twitter:creator" content="@mm_rezapour">
 
   <!-- Favicons -->
   <link href="assets/img/favicon.png" rel="icon">
@@ -43,9 +44,10 @@
   <link href="assets/vendor/bootstrap/css/bootstrap.rtl.min.css" rel="stylesheet">
   <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
   <link href="assets/vendor/aos/aos.css" rel="stylesheet">
+  <link href="assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
 
-  <!-- Main CSS File -->
-  <link href="assets/css/main.css?v=4" rel="stylesheet">
+  <!-- Main CSS File (Sync version with fa.html) -->
+  <link href="assets/css/main.css?v=5" rel="stylesheet">
 
   <script>
     // Ensure Googlebot / headless testers see all sections at opacity: 1 immediately
@@ -61,53 +63,440 @@
       transition: none !important;
     }
 
-    body, h1, h2, h3, h4, h5, h6, p, a, span, li {
+    body, h1, h2, h3, h4, h5, h6, p, a, span, li, button, dt, dd, figcaption {
       font-family: 'Vazirmatn', sans-serif !important;
     }
 
+    code, pre.bibtex-code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace !important;
+    }
+
+    /*--------------------------------------------------------------
+    # Paper Detail Page Styling (RTL & Design System Sync)
+    --------------------------------------------------------------*/
     .paper-header {
-      background: #f8f9fa;
-      padding: 60px 0 30px 0;
-      border-bottom: 1px solid #e9ecef;
+      background: linear-gradient(180deg, #f8fafc 0%, #ffffff 100%);
+      padding: 56px 0 36px 0;
+      border-bottom: 1px solid #e2e8f0;
+      text-align: start;
     }
-    .paper-header h1 {
-      font-size: 1.85rem;
-      font-weight: 700;
-      line-height: 1.45;
-      margin-bottom: 15px;
+
+    @media (max-width: 1199px) {
+      .paper-header {
+        padding-top: 78px;
+      }
     }
-    .paper-content {
-      padding: 50px 20px;
+
+    .paper-breadcrumb ol {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+      list-style: none;
+      padding: 0;
+      margin: 0 0 18px 0;
+      font-size: 0.84rem;
+      color: #525e6a;
     }
-    .paper-meta {
-      font-size: 0.95rem;
-      color: #6c757d;
-      margin-bottom: 20px;
+
+    .paper-breadcrumb li + li::before {
+      content: "/";
+      margin-inline-end: 8px;
+      color: #94a3b8;
     }
-    .paper-meta a {
-      color: #0563bb;
-      font-weight: 500;
+
+    .paper-breadcrumb a {
+      color: var(--accent-color);
+      font-weight: 600;
       text-decoration: none;
     }
+
+    .paper-breadcrumb a:hover,
+    .paper-breadcrumb a:focus-visible {
+      text-decoration: underline;
+    }
+
+    .paper-badges {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 14px;
+    }
+
+    .paper-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 0.78rem;
+      font-weight: 700;
+      padding: 4px 12px;
+      border-radius: 50px;
+    }
+
+    .paper-badge--tier {
+      background-color: #e6f6ef;
+      color: #0b5d3b;
+    }
+
+    .paper-badge--role {
+      background-color: #e8f1fc;
+      color: #044e96;
+    }
+
+    .paper-header h1 {
+      font-size: clamp(1.45rem, 2.4vw, 2.05rem);
+      font-weight: 700;
+      line-height: 1.48;
+      color: #1e293b;
+      margin: 0 0 18px 0;
+      max-width: 46ch;
+    }
+
+    .paper-meta-grid {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 10px 20px;
+      font-size: 0.9rem;
+      color: #444d56;
+      margin-bottom: 22px;
+    }
+
+    .paper-meta-item {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .paper-meta-item i {
+      color: var(--accent-color);
+    }
+
+    .paper-meta-item a {
+      color: var(--accent-color);
+      font-weight: 600;
+      text-decoration: none;
+    }
+
+    .paper-meta-item a:hover,
+    .paper-meta-item a:focus-visible {
+      text-decoration: underline;
+    }
+
+    .paper-header-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .paper-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      padding: 10px 20px;
+      border-radius: 50px;
+      font-size: 0.88rem;
+      font-weight: 600;
+      text-decoration: none;
+      cursor: pointer;
+      transition: background-color 0.25s ease, color 0.25s ease, border-color 0.25s ease, transform 0.2s ease;
+    }
+
+    .paper-btn--primary {
+      background-color: var(--accent-color);
+      color: var(--contrast-color);
+      border: 1px solid var(--accent-color);
+      box-shadow: 0 5px 14px rgba(5, 99, 187, 0.22);
+    }
+
+    .paper-btn--primary:hover,
+    .paper-btn--primary:focus-visible {
+      background-color: #044e96;
+      border-color: #044e96;
+      color: #ffffff;
+      transform: translateY(-1px);
+    }
+
+    .paper-btn--outline {
+      background-color: #ffffff;
+      color: var(--accent-color);
+      border: 1px solid #cbd5e1;
+    }
+
+    .paper-btn--outline:hover,
+    .paper-btn--outline:focus-visible {
+      background-color: #eef5fc;
+      border-color: var(--accent-color);
+      color: #044e96;
+    }
+
+    .paper-btn:focus-visible {
+      outline: 2px solid var(--accent-color);
+      outline-offset: 2px;
+    }
+
+    /* Key Findings Strip */
+    .paper-content {
+      padding: 44px 0 64px 0;
+    }
+
+    .paper-highlights {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 12px;
+      margin-bottom: 36px;
+    }
+
+    .paper-stat {
+      background-color: #f8fafc;
+      border: 1px solid #e2e8f0;
+      border-radius: 12px;
+      padding: 16px;
+      text-align: start;
+    }
+
+    .paper-stat strong {
+      display: block;
+      font-size: 1.15rem;
+      font-weight: 700;
+      color: #044e96;
+      margin-bottom: 3px;
+    }
+
+    .paper-stat span {
+      display: block;
+      font-size: 0.8rem;
+      line-height: 1.5;
+      color: #4a5562;
+    }
+
+    /* Prose Column */
+    .paper-prose {
+      max-width: 72ch;
+      margin-inline: auto;
+      text-align: start;
+    }
+
+    .paper-prose .lead {
+      font-size: 1.08rem;
+      line-height: 1.85;
+      color: #1e293b;
+      font-weight: 500;
+      padding: 18px 22px;
+      background-color: #f8fafc;
+      border-inline-start: 4px solid var(--accent-color);
+      border-start-start-radius: 0;
+      border-end-start-radius: 0;
+      border-start-end-radius: 12px;
+      border-end-end-radius: 12px;
+      margin-bottom: 30px;
+    }
+
+    .paper-prose h2 {
+      font-size: 1.32rem;
+      font-weight: 700;
+      color: var(--heading-color);
+      margin: 40px 0 14px 0;
+      padding-bottom: 8px;
+      border-bottom: 1px solid #e2e8f0;
+    }
+
+    .paper-prose p {
+      font-size: 0.97rem;
+      line-height: 1.9;
+      color: #363e45;
+      margin-bottom: 16px;
+    }
+
+    .paper-prose ul.paper-dimensions {
+      list-style: none;
+      padding: 0;
+      margin: 18px 0 28px 0;
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 14px;
+    }
+
+    .paper-prose ul.paper-dimensions li {
+      background-color: #f8fafc;
+      border: 1px solid #e2e8f0;
+      border-radius: 12px;
+      padding: 16px 18px;
+      font-size: 0.92rem;
+      line-height: 1.75;
+      color: #3c4650;
+    }
+
+    .paper-prose ul.paper-dimensions li strong {
+      display: block;
+      color: #044e96;
+      font-size: 0.96rem;
+      margin-bottom: 4px;
+    }
+
+    /* Figures with Lightbox Frame */
     .paper-figure {
-      margin: 40px 0;
+      margin: 34px 0;
+      background-color: #f8fafc;
+      border: 1px solid #e2e8f0;
+      border-radius: 14px;
+      padding: 18px;
       text-align: center;
     }
+
+    .paper-figure-link {
+      position: relative;
+      display: inline-block;
+      border-radius: 10px;
+      overflow: hidden;
+    }
+
     .paper-figure img {
       width: 100%;
-      max-width: 560px;
+      max-width: 620px;
       height: auto;
-      border-radius: 8px;
-      box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+      border-radius: 10px;
+      box-shadow: 0 6px 20px rgba(15, 23, 42, 0.08);
+      transition: transform 0.3s ease;
     }
+
+    .paper-figure-link:hover img {
+      transform: scale(1.015);
+    }
+
+    .paper-figure-zoom {
+      position: absolute;
+      inset-block-end: 10px;
+      inset-inline-end: 10px;
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      background: rgba(255, 255, 255, 0.94);
+      color: var(--heading-color);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 0.85rem;
+      box-shadow: 0 3px 10px rgba(15, 23, 42, 0.16);
+    }
+
+    .paper-figure-link:hover .paper-figure-zoom {
+      background: var(--accent-color);
+      color: #ffffff;
+    }
+
     .paper-figure figcaption {
-      margin-top: 10px;
-      font-size: 0.9rem;
-      color: #6c757d;
-      font-style: italic;
+      margin-top: 12px;
+      font-size: 0.88rem;
+      line-height: 1.7;
+      color: #525e6a;
     }
-    .paper-content h2 {
-      font-weight: 700;
+
+    /* Citation Card */
+    .paper-citation-card {
+      margin-top: 40px;
+      background-color: #f8fafc;
+      border: 1px solid #dce4ee;
+      border-radius: 14px;
+      padding: 22px 24px;
+    }
+
+    .paper-citation-header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      margin-bottom: 12px;
+    }
+
+    .paper-citation-header h2 {
+      font-size: 1.08rem;
+      margin: 0;
+      padding: 0;
+      border: 0;
+    }
+
+    .paper-copy-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 0.8rem;
+      font-weight: 600;
+      color: var(--accent-color);
+      background-color: #ffffff;
+      border: 1px solid #cbd5e1;
+      border-radius: 50px;
+      padding: 6px 14px;
+      cursor: pointer;
+      transition: background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease;
+    }
+
+    .paper-copy-btn:hover,
+    .paper-copy-btn:focus-visible {
+      background-color: var(--accent-color);
+      border-color: var(--accent-color);
+      color: #ffffff;
+    }
+
+    .paper-apa-text {
+      font-size: 0.86rem;
+      line-height: 1.65;
+      color: #3c4650;
+      margin-bottom: 14px;
+      text-align: left;
+    }
+
+    pre.bibtex-code {
+      margin: 0;
+      padding: 14px 16px;
+      background-color: #1e293b;
+      color: #e2e8f0;
+      border-radius: 10px;
+      font-size: 0.78rem;
+      line-height: 1.55;
+      overflow-x: auto;
+      white-space: pre;
+      text-align: left;
+    }
+
+    /* Bottom Navigation */
+    .paper-bottom-cta {
+      margin-top: 32px;
+      padding: 22px 24px;
+      background: linear-gradient(135deg, #f8fafc 0%, #eff6ff 100%);
+      border: 1px solid #dbe7f4;
+      border-radius: 14px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .paper-bottom-cta p {
+      margin: 0;
+      font-size: 0.92rem;
+      color: #3c4650;
+      flex: 1 1 320px;
+    }
+
+    @media (max-width: 991.98px) {
+      .paper-highlights {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+    }
+
+    @media (max-width: 575.98px) {
+      .paper-highlights,
+      .paper-prose ul.paper-dimensions {
+        grid-template-columns: 1fr;
+      }
+
+      .paper-figure {
+        padding: 12px;
+      }
     }
   </style>
 
@@ -120,12 +509,19 @@
         "@type": "WebPage",
         "@id": "https://mehdirezapour.ir/news-dda-chat-paper-fa.html#webpage",
         "url": "https://mehdirezapour.ir/news-dda-chat-paper-fa.html",
-        "name": "مقاله جدید: تنظیم پویای سختی بر اساس تحلیل چت بازیکن",
+        "name": "تنظیم پویای سختی بازی بر اساس تحلیل چت بازیکن (IJHCI 2026) | دکتر محمد مهدی رضاپور",
         "inLanguage": "fa",
         "datePublished": "2026-02-26",
-        "dateModified": "2026-02-26",
+        "dateModified": "2026-11-30",
         "isPartOf": {
           "@id": "https://mehdirezapour.ir/#website"
+        },
+        "mainEntity": {
+          "@id": "https://mehdirezapour.ir/news-dda-chat-paper-fa.html#article"
+        },
+        "primaryImageOfPage": {
+          "@type": "ImageObject",
+          "url": "https://mehdirezapour.ir/assets/img/news/paper-first-page.webp"
         }
       },
       {
@@ -140,6 +536,12 @@
           {
             "@type": "ListItem",
             "position": 2,
+            "name": "اخبار",
+            "item": "https://mehdirezapour.ir/fa#news"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
             "name": "تنظیم پویای سختی بازی بر اساس تحلیل چت بازیکنان",
             "item": "https://mehdirezapour.ir/news-dda-chat-paper-fa.html"
           }
@@ -147,20 +549,35 @@
       },
       {
         "@type": "ScholarlyArticle",
+        "@id": "https://mehdirezapour.ir/news-dda-chat-paper-fa.html#article",
         "headline": "A Two-Dimensional Affective Approach for Dynamic Difficulty Adjustment Based on Player Chat Analysis",
+        "description": "چارچوب مقرون‌به‌صرفه و مستقل از سبک بازی مبتنی بر پردازش زبان طبیعی (NLP) و تنظیم دقیق مدل زبانی Twitter-RoBERTa روی پیام‌های چت بازیکنان Dota 2 برای تنظیم پویای سختی بازی با دقت بالای ۹۷٪.",
         "datePublished": "2026-02-26",
         "author": {
           "@id": "https://mehdirezapour.ir/#person",
           "name": "محمد مهدی رضاپور"
         },
-        "isPartOf": {
-          "@type": "Periodical",
-          "name": "International Journal of Human-Computer Interaction"
+        "publisher": {
+          "@type": "Organization",
+          "name": "Taylor & Francis"
         },
+        "isPartOf": {
+          "@type": "PublicationIssue",
+          "issueNumber": "20",
+          "isPartOf": {
+            "@type": "PublicationVolume",
+            "volumeNumber": "42",
+            "isPartOf": {
+              "@type": "Periodical",
+              "name": "International Journal of Human-Computer Interaction"
+            }
+          }
+        },
+        "pagination": "17804-17831",
         "sameAs": "https://doi.org/10.1080/10447318.2026.2628144",
         "url": "https://mehdirezapour.ir/news-dda-chat-paper-fa.html",
         "image": "https://mehdirezapour.ir/assets/img/news/paper-first-page.webp",
-        "keywords": ["پردازش زبان طبیعی", "تنظیم پویای سختی", "تحلیل احساسات", "Dota 2", "تحلیل چت بازیکنان"]
+        "keywords": ["پردازش زبان طبیعی", "تنظیم پویای سختی", "تحلیل احساسات", "Dota 2", "تحلیل چت بازیکنان", "Twitter-RoBERTa", "نظریه غرقگی"]
       }
     ]
   }
@@ -169,32 +586,82 @@
 
 <body class="inner-page">
 
-  <a href="news-dda-chat-paper.html" class="lang-switch-fixed" title="English Version">
-    <img src="assets/img/UK.jpg" alt="UK Flag">
+  <a href="#main-content" class="skip-to-content">پرش به محتوای اصلی</a>
+
+  <a href="news-dda-chat-paper.html" class="lang-switch-fixed" title="English Version" aria-label="تغییر زبان این صفحه به انگلیسی">
+    <img src="assets/img/UK.jpg" alt="پرچم بریتانیا — نسخه انگلیسی">
   </a>
 
-  <header id="header" class="header d-flex flex-column justify-content-center">
-    <i class="header-toggle d-xl-none bi bi-list"></i>
-    <nav id="navmenu" class="navmenu">
+  <header id="header" class="header d-flex flex-column justify-content-xl-center">
+    <button type="button"
+            class="header-toggle d-xl-none bi bi-list"
+            aria-label="باز و بسته کردن منوی ناوبری"
+            aria-controls="navmenu"
+            aria-expanded="false"></button>
+    <nav id="navmenu" class="navmenu" aria-label="منوی اصلی سایت">
       <ul>
-        <li><a href="/fa#hero"><i class="bi bi-house navicon"></i><span>خانه</span></a></li>
-        <li><a href="/fa#about"><i class="bi bi-person navicon"></i><span>درباره من</span></a></li>
-        <li><a href="/fa#news" class="active"><i class="bi bi-newspaper navicon"></i><span>اخبار</span></a></li>
-        <li><a href="news-dda-chat-paper.html"><i class="bi bi-translate navicon"></i><span>English (انگلیسی)</span></a></li>
+        <li><a href="/fa#hero"><i class="bi bi-house navicon" aria-hidden="true"></i><span>خانه</span></a></li>
+        <li><a href="/fa#about"><i class="bi bi-person navicon" aria-hidden="true"></i><span>درباره من</span></a></li>
+        <li><a href="/fa#news" class="active"><i class="bi bi-newspaper navicon" aria-hidden="true"></i><span>اخبار</span></a></li>
+        <li><a href="/fa#resume"><i class="bi bi-file-earmark-text navicon" aria-hidden="true"></i><span>رزومه و مقالات</span></a></li>
+        <li><a href="/fa#portfolio"><i class="bi bi-grid navicon" aria-hidden="true"></i><span>پروژه‌ها</span></a></li>
+        <li><a href="/fa#services"><i class="bi bi-book navicon" aria-hidden="true"></i><span>دروس</span></a></li>
+        <li><a href="/fa#contact"><i class="bi bi-envelope navicon" aria-hidden="true"></i><span>تماس</span></a></li>
+        <li class="nav-lang-item"><a href="news-dda-chat-paper.html" lang="en" hreflang="en"><i class="bi bi-translate navicon" aria-hidden="true"></i><span>English (انگلیسی)</span></a></li>
       </ul>
     </nav>
   </header>
 
-  <main class="main">
+  <main id="main-content" class="main">
 
     <!-- Paper Header Section -->
-    <section class="paper-header">
+    <section class="paper-header" aria-labelledby="paper-title-fa">
       <div class="container">
-        <h1>رویکردی عاطفی دو بعدی برای تنظیم پویای سختی بر اساس تحلیل چت بازیکنان</h1>
-        <div class="paper-meta">
-          <span>منتشر شده در: <strong dir="ltr">International Journal of Human–Computer Interaction</strong></span> | 
-          <span>تاریخ: <strong>۷ اسفند ۱۴۰۴</strong></span> | 
-          <span dir="ltr">DOI: <a href="https://doi.org/10.1080/10447318.2026.2628144" target="_blank" rel="noopener">10.1080/10447318.2026.2628144</a></span>
+        <nav class="paper-breadcrumb" aria-label="مسیر صفحه">
+          <ol>
+            <li><a href="/fa">خانه</a></li>
+            <li><a href="/fa#news">اخبار و رویدادهای علمی</a></li>
+            <li aria-current="page">خلاصه پژوهش (IJHCI 2026)</li>
+          </ol>
+        </nav>
+
+        <div class="paper-badges">
+          <span class="paper-badge paper-badge--tier">
+            <i class="bi bi-award" aria-hidden="true"></i>
+            Q1 • جزو ۱۰٪ برتر مجلات HCI
+          </span>
+          <span class="paper-badge paper-badge--role">
+            <i class="bi bi-person-check" aria-hidden="true"></i>
+            پژوهش تک‌نویسنده
+          </span>
+        </div>
+
+        <h1 id="paper-title-fa">رویکردی عاطفی دوبعدی برای تنظیم پویای سختی بازی بر اساس تحلیل چت بازیکنان</h1>
+
+        <div class="paper-meta-grid">
+          <div class="paper-meta-item">
+            <i class="bi bi-journal-bookmark" aria-hidden="true"></i>
+            <span>منتشرشده در: <strong dir="ltr">International Journal of Human–Computer Interaction, Vol. 42(20), pp. 17804–17831</strong></span>
+          </div>
+          <div class="paper-meta-item">
+            <i class="bi bi-calendar-event" aria-hidden="true"></i>
+            <time datetime="2026-02-26">۷ اسفند ۱۴۰۴ (۲۶ فوریه ۲۰۲۶)</time>
+          </div>
+          <div class="paper-meta-item">
+            <i class="bi bi-link-45deg" aria-hidden="true"></i>
+            <span dir="ltr">DOI: <a href="https://doi.org/10.1080/10447318.2026.2628144" target="_blank" rel="noopener">10.1080/10447318.2026.2628144</a></span>
+          </div>
+        </div>
+
+        <div class="paper-header-actions">
+          <a href="https://doi.org/10.1080/10447318.2026.2628144" target="_blank" rel="noopener" class="paper-btn paper-btn--primary">
+            <i class="bi bi-journal-text" aria-hidden="true"></i>
+            <span>مطالعه مقاله در ژورنال IJHCI</span>
+          </a>
+          <a href="/fa#resume" class="paper-btn paper-btn--outline">
+            <i class="bi bi-arrow-right" aria-hidden="true"></i>
+            <span>مشاهده همه مقالات Q1</span>
+          </a>
         </div>
       </div>
     </section>
@@ -202,61 +669,131 @@
     <!-- Paper Content Section -->
     <section class="paper-content">
       <div class="container" data-aos="fade-up" data-aos-delay="100">
-        
-        <div class="row justify-content-center">
-          <div class="col-lg-10">
-            
-            <p class="lead">
-              حفظ تعادل کامل بین چالش بازی و سطح مهارت بازیکن، سنگ بنای یک طراحی بازی عالی است. در آخرین مقاله پژوهشی‌ام، روشی نوآورانه برای تنظیم پویای سختی بازی با تحلیل معناییِ پیام‌های چت بازیکنان معرفی کرده‌ام.
-            </p>
 
-            <h2 class="h3 mt-5">چالش‌های سیستم‌های DDA سنتی</h2>
-            <p>
-              سیستم‌های تنظیم پویای سختی (DDA) به طور سنتی بر تجهیزات ضبط فیزیولوژیک (مانند EEG یا ضربان‌سنج) برای تشخیص وضعیت عاطفی بازیکن تکیه دارند. اگرچه این روش‌ها موثر هستند، اما تهاجمی، گران‌قیمت و برای عموم بازیکنان غیرقابل دسترسی می‌باشند. سایر روش‌ها نیز به مکانیک‌های خاص هر سبک بازی یا پرسشنامه‌های آزاردهنده حین بازی وابسته هستند. در این پژوهش به دنبال جایگزینی مقرون‌به‌صرفه و مستقل از سبک بازی بودیم.
-            </p>
+        <div class="paper-prose">
 
-            <div class="paper-figure">
-              <img src="assets/img/news/concept-dota-nlp.webp" decoding="async" class="img-fluid shadow" alt="تصویر مفهومی تحلیل چت بازی توسط هوش مصنوعی">
-              <figcaption>بهره‌گیری از پردازش زبان طبیعی (NLP) در چت بازی‌های چندنفره.</figcaption>
+          <!-- نوار شاخص‌های کلیدی و نتایج آزمایشگاهی -->
+          <div class="paper-highlights" aria-label="نتایج کلیدی پژوهش">
+            <div class="paper-stat">
+              <strong>&gt; ۹۷٪</strong>
+              <span>دقت تشخیص محور امید و ناامیدی</span>
             </div>
-
-            <h2 class="h3 mt-5">راهکار پیشنهادی: تحلیل چت با هوش مصنوعی</h2>
-            <p>
-              با استفاده از پردازش زبان طبیعی پیشرفته (NLP)، چارچوبی طراحی شد که چت‌های حین بازی را برای استخراج ادراک بازیکن از سختی بازی تحلیل می‌کند. بر اساس نظریه «غرقگی» (Flow)، تمرکز این روش بر ارزیابی احساسات بازیکن در دو بعد مجزا قرار دارد:
-            </p>
-            <ul>
-              <li><strong>امید و ناامیدی:</strong> آیا بازیکن انتظار پیروزی دارد یا احساس شکست می‌کند؟</li>
-              <li><strong>اضطراب و کسالت:</strong> آیا چالش بازی بیش از حد است یا روند بازی خیلی کند پیش می‌رود؟</li>
-            </ul>
-
-            <div class="paper-figure">
-              <img src="assets/img/news/flow-theory-fig1.webp" loading="lazy" decoding="async" class="img-fluid shadow" alt="مدل چهار کاناله مبتنی بر نظریه غرقگی">
-              <figcaption>شکل ۱: مدل چهار کاناله مبتنی بر نظریه غرقگی (Flow)، نمایش تعادل بین اضطراب و کسالت.</figcaption>
+            <div class="paper-stat">
+              <strong>&gt; ۹۸٪</strong>
+              <span>دقت تشخیص محور اضطراب و کسالت</span>
             </div>
-
-            <h2 class="h3 mt-5">روش‌شناسی و نتایج</h2>
-            <p>
-              در این پژوهش، دو مجموعه داده بزرگ بر اساس تعاملات واقعی بازیکنان در بازی <strong>Dota 2</strong> گردآوری و برچسب‌گذاری شد. سپس مدل زبانی <code dir="ltr">Twitter-RoBERTa-base</code> با استفاده از این مجموعه داده‌ها تنظیم دقیق (Fine-tune) گردید؛ چرا که این مدل به خوبی برای درک زبان غیررسمی و اصطلاحات خاص بازی‌های آنلاین بهینه شده است.
-            </p>
-            <p>
-              الگوریتم پیشنهادی تنها زمانی تغییرات سختی را اعمال می‌کند که ترکیبات عاطفی خاصی شناسایی شوند (به عنوان مثال، افزایش سختی زمانی که امید بالا و کسالت بالا همزمان تشخیص داده شوند). این کار باعث کاهش خطاهای سیستم و اطمینان از تنظیم دقیق سختی می‌شود.
-            </p>
-            <p>
-              <strong>نتایج:</strong> مدل‌های آموزش‌دیده به دقت خیره‌کننده بیش از <strong>۹۷٪</strong> در شناسایی امید/ناامیدی و بیش از <strong>۹۸٪</strong> برای اضطراب/کسالت دست یافتند. همچنین تاخیر پردازش بسیار ناچیز (حدود ۲.۳ میلی‌ثانیه برای هر پیام) نشان داد که این روش برای بازی‌های پرجمعیت کاملاً مقیاس‌پذیر و آماده اجراست.
-            </p>
-
-            <div class="paper-figure">
-              <img src="assets/img/news/dda-architecture-fig2.webp" loading="lazy" decoding="async" class="img-fluid shadow" alt="معماری سیستم پیشنهادی تحلیل چت">
-              <figcaption>شکل ۲: معماری رویکرد پیشنهادی برای تنظیم پویای سختی بازی.</figcaption>
+            <div class="paper-stat">
+              <strong>~ ۲٫۳ ms</strong>
+              <span>تأخیر استنتاج برای هر پیام چت</span>
             </div>
-
-            <h2 class="h3 mt-5">مطالعه متن کامل مقاله</h2>
-            <p>
-              اگر به جزئیات فنی، الگوریتم‌ها یا ارزیابی‌های جامع مجموعه داده علاقه‌مند هستید، می‌توانید از طریق لینک زیر در انتشارات Taylor &amp; Francis به متن کامل مقاله دسترسی داشته باشید:
-            </p>
-            <a href="https://doi.org/10.1080/10447318.2026.2628144" target="_blank" rel="noopener" class="btn btn-primary mt-3"><i class="bi bi-journal-text"></i> مطالعه مقاله در ژورنال IJHCI</a>
-
+            <div class="paper-stat">
+              <strong dir="ltr">Dota 2</strong>
+              <span>مجموعه داده برچسب‌گذاری‌شده چت</span>
+            </div>
           </div>
+
+          <p class="lead">
+            حفظ تعادل دقیق میان چالش بازی و سطح مهارت بازیکن، سنگ بنای یک طراحی بازی جذاب است. در این مقاله پژوهشی، چارچوبی مستقل از حسگر و مبتنی بر پردازش زبان طبیعی (NLP) معرفی شده که سختی بازی را به‌صورت پویا از طریق تحلیل وضعیت عاطفی نهفته در پیام‌های چت بازیکنان تنظیم می‌کند.
+          </p>
+
+          <h2>چالش‌های سیستم‌های تنظیم پویای سختی (DDA) سنتی</h2>
+          <p>
+            سیستم‌های تنظیم پویای سختی (Dynamic Difficulty Adjustment) به‌طور سنتی برای تشخیص وضعیت عاطفی بازیکن به تجهیزات ثبت داده‌های فیزیولوژیک (مانند کلاه‌های EEG یا ضربان‌سنج) تکیه داشته‌اند. اگرچه این روش‌ها در محیط‌های آزمایشگاهی مؤثرند، اما تهاجمی، پرهزینه و برای عموم بازیکنان غیرعملی هستند. سایر رویکردها نیز به مکانیک‌های اختصاصی یک سبک خاص یا پرسشنامه‌های مزاحم حین بازی وابسته‌اند. هدف این پژوهش، ارائه جایگزینی مقرون‌به‌صرفه، غیرتهاجمی و مستقل از سبک بازی است.
+          </p>
+
+          <figure class="paper-figure">
+            <a href="assets/img/news/concept-dota-nlp.webp" class="paper-figure-link glightbox" data-gallery="paper-figures-fa" title="تصویر مفهومی بهره‌گیری از پردازش زبان طبیعی در تحلیل چت بازی‌های چندنفره">
+              <img src="assets/img/news/concept-dota-nlp.webp" decoding="async" class="img-fluid" alt="تصویر مفهومی تحلیل چت بازی‌های آنلاین توسط هوش مصنوعی">
+              <span class="paper-figure-zoom" aria-hidden="true"><i class="bi bi-arrows-fullscreen"></i></span>
+            </a>
+            <figcaption>تصویر مفهومی: بهره‌گیری از پردازش زبان طبیعی (NLP) در تحلیل چت بازی‌های چندنفره.</figcaption>
+          </figure>
+
+          <h2>راهکار پیشنهادی: تحلیل دوبعدی احساسات از طریق چت</h2>
+          <p>
+            با الهام از نظریه «غرقگی» (Flow)، چارچوب پیشنهادی از پردازش زبان طبیعی استفاده می‌کند تا ادراک بازیکنان از سختی بازی را از دل مکالمات عادی آن‌ها و در دو بُعد عاطفی مکمل استخراج نماید:
+          </p>
+
+          <ul class="paper-dimensions">
+            <li>
+              <strong>امید و ناامیدی (Hope &amp; Frustration)</strong>
+              <span>نشان‌دهنده انتظار بازیکن از نتیجه مسابقه است؛ آیا بازیکن خود را در مسیر پیروزی می‌بیند یا احساس شکست دارد؟</span>
+            </li>
+            <li>
+              <strong>اضطراب و کسالت (Anxiety &amp; Boredom)</strong>
+              <span>نشان‌دهنده تناسب سرعت و فشار چالش است؛ آیا بازی بیش از حد طاقت‌فرسا شده یا روند آن بیش از اندازه کند و خسته‌کننده است؟</span>
+            </li>
+          </ul>
+
+          <figure class="paper-figure">
+            <a href="assets/img/news/flow-theory-fig1.webp" class="paper-figure-link glightbox" data-gallery="paper-figures-fa" title="شکل ۱: مدل چهار کاناله مبتنی بر نظریه غرقگی (Flow)">
+              <img src="assets/img/news/flow-theory-fig1.webp" loading="lazy" decoding="async" class="img-fluid" alt="شکل ۱: مدل چهار کاناله مبتنی بر نظریه غرقگی برای نمایش تعادل بین اضطراب و کسالت">
+              <span class="paper-figure-zoom" aria-hidden="true"><i class="bi bi-arrows-fullscreen"></i></span>
+            </a>
+            <figcaption>شکل ۱: مدل چهار کاناله مبتنی بر نظریه غرقگی (Flow) جهت نمایش تعادل پویا در وضعیت‌های عاطفی بازیکن.</figcaption>
+          </figure>
+
+          <h2>روش‌شناسی و نتایج تجربی</h2>
+          <p>
+            در این پژوهش، دو مجموعه داده بزرگ بر پایه تعاملات واقعی بازیکنان در بازی <strong>Dota 2</strong> گردآوری و برچسب‌گذاری شد. از آنجا که زبان چت در بازی‌های آنلاین غیررسمی، کوتاه‌نویسی‌شده و سرشار از اصطلاحات محاوره‌ای است، مدل ترنسفورمر <code dir="ltr">Twitter-RoBERTa-base</code> روی این مجموعه داده‌ها تنظیم دقیق (Fine-tune) گردید.
+          </p>
+          <p>
+            برای جلوگیری از نوسانات ناگهانی سختی، الگوریتم پیشنهادی تنها زمانی تغییر سختی را اعمال می‌کند که ترکیبات عاطفی هم‌جهت شناسایی شوند (برای نمونه، افزایش سختی هنگام هم‌زمانی امید بالا و کسالت بالا). این سازوکار خطاهای مثبت کاذب را به شکل چشمگیری کاهش می‌دهد.
+          </p>
+          <p>
+            <strong>نتایج کلیدی:</strong> مدل‌های تنظیم‌شده به دقت بیش از <strong>۹۷٪</strong> در تشخیص محور امید/ناامیدی و بیش از <strong>۹۸٪</strong> در طبقه‌بندی اضطراب/کسالت دست یافتند. همچنین تأخیر پردازش بسیار ناچیز (حدود <strong>۲٫۳ میلی‌ثانیه برای هر پیام</strong>) نشان داد که تنظیم پویای سختی از طریق متن چت نه تنها بسیار دقیق، بلکه برای بازی‌های پرجمعیت تجاری کاملاً مقیاس‌پذیر است.
+          </p>
+
+          <figure class="paper-figure">
+            <a href="assets/img/news/dda-architecture-fig2.webp" class="paper-figure-link glightbox" data-gallery="paper-figures-fa" title="شکل ۲: معماری سیستم پیشنهادی تحلیل چت برای تنظیم پویای سختی">
+              <img src="assets/img/news/dda-architecture-fig2.webp" loading="lazy" decoding="async" class="img-fluid" alt="شکل ۲: معماری کامل رویکرد پیشنهادی تحلیل چت برای تنظیم پویای سختی بازی">
+              <span class="paper-figure-zoom" aria-hidden="true"><i class="bi bi-arrows-fullscreen"></i></span>
+            </a>
+            <figcaption>شکل ۲: معماری سیستم پیشنهادی برای تحلیل دوبعدی چت و تنظیم پویای سختی بازی.</figcaption>
+          </figure>
+
+          <!-- باکس استناد علمی (APA & BibTeX) -->
+          <section class="paper-citation-card" aria-labelledby="cite-heading-fa">
+            <div class="paper-citation-header">
+              <h2 id="cite-heading-fa">شیوه استناد به مقاله (Citation)</h2>
+              <button type="button" class="paper-copy-btn" id="copy-bibtex-btn">
+                <i class="bi bi-clipboard" aria-hidden="true"></i>
+                <span>کپی BibTeX</span>
+              </button>
+            </div>
+            <p class="paper-apa-text" dir="ltr">
+              Rezapour, M. M. (2026). A Two-Dimensional Affective Approach for Dynamic Difficulty Adjustment Based on Player Chat Analysis. <em>International Journal of Human–Computer Interaction</em>, 42(20), 17804–17831. https://doi.org/10.1080/10447318.2026.2628144
+            </p>
+            <pre class="bibtex-code" id="bibtex-entry" dir="ltr">@article{rezapour2026twodimensional,
+  author  = {Rezapour, Mohammad Mahdi},
+  title   = {A Two-Dimensional Affective Approach for Dynamic Difficulty Adjustment Based on Player Chat Analysis},
+  journal = {International Journal of Human--Computer Interaction},
+  year    = {2026},
+  volume  = {42},
+  number  = {20},
+  pages   = {17804--17831},
+  publisher = {Taylor \&amp; Francis},
+  doi     = {10.1080/10447318.2026.2628144}
+}</pre>
+          </section>
+
+          <!-- نوار اقدام پایانی -->
+          <div class="paper-bottom-cta">
+            <p>
+              علاقه‌مند به همکاری پژوهشی در حوزه هوش مصنوعی بازی، پردازش زبان طبیعی یا اخذ پایان‌نامه هستید؟
+            </p>
+            <div class="paper-header-actions">
+              <a href="https://doi.org/10.1080/10447318.2026.2628144" target="_blank" rel="noopener" class="paper-btn paper-btn--primary">
+                <i class="bi bi-box-arrow-up-left" aria-hidden="true"></i>
+                <span>مقاله در انتشارات Taylor &amp; Francis</span>
+              </a>
+              <a href="/fa#contact" class="paper-btn paper-btn--outline">
+                <i class="bi bi-envelope" aria-hidden="true"></i>
+                <span>تماس با دکتر رضاپور</span>
+              </a>
+            </div>
+          </div>
+
         </div>
 
       </div>
@@ -264,27 +801,82 @@
 
   </main>
 
-  <footer id="footer" class="footer position-relative light-background">
+  <footer id="footer" class="footer position-relative">
     <div class="container">
-      <h3 class="sitename">دکتر محمد مهدی رضاپور</h3>
-      <p>استادیار دانشکده مهندسی کامپیوتر دانشگاه اصفهان — پردازش زبان طبیعی، LLM و هوش مصنوعی بازی‌های رایانه‌ای</p>
-      <div class="social-links d-flex justify-content-center">
-        <a href="https://scholar.google.com/citations?user=1r-O1xIAAAAJ&hl=en&oi=ao" title="Google Scholar" target="_blank" rel="noopener"><i class="bi bi-google"></i></a>
-        <a href="https://x.com/mm_rezapour" title="X (Twitter)" target="_blank" rel="noopener"><i class="bi bi-twitter-x"></i></a>
-        <a href="https://orcid.org/0000-0002-4233-2412" title="ORCID" target="_blank" rel="noopener"><i class="bi bi-journal-check"></i></a>
-        <a href="https://www.researchgate.net/profile/Mohammad-Mahdi-Rezapour" title="ResearchGate" target="_blank" rel="noopener"><i class="bi bi-mortarboard"></i></a>
-        <a href="https://medium.com/@mm-rezapour" title="Medium" target="_blank" rel="noopener"><i class="bi bi-medium"></i></a>
+      <div class="row gy-4 footer-main">
+
+        <div class="col-lg-5">
+          <div class="footer-profile">
+            <img src="assets/img/mohammad-mahdi-rezapour.webp" width="92" height="92" loading="lazy" decoding="async" class="footer-profile-img" alt="تصویر دکتر محمد مهدی رضاپور">
+            <div class="footer-profile-text">
+              <p class="sitename">دکتر محمد مهدی رضاپور</p>
+              <p class="footer-role">
+                استادیار دانشکده مهندسی کامپیوتر،
+                <a href="https://comp.ui.ac.ir/" target="_blank" rel="noopener">دانشگاه اصفهان</a>
+              </p>
+            </div>
+          </div>
+
+          <p class="footer-summary">
+            پژوهش و تدریس در حوزه‌های پردازش زبان طبیعی (NLP)، مدل‌های زبانی بزرگ (LLMs)، هوش مصنوعی بازی‌های رایانه‌ای و هوش مصنوعی صنعتی.
+          </p>
+
+          <div class="social-links" aria-label="پیوندهای علمی و پژوهشی">
+            <a href="https://scholar.google.com/citations?user=1r-O1xIAAAAJ&hl=en&oi=ao" title="گوگل اسکالر (Google Scholar)" aria-label="گوگل اسکالر" target="_blank" rel="noopener"><i class="bi bi-google" aria-hidden="true"></i></a>
+            <a href="https://orcid.org/0000-0002-4233-2412" title="ORCID" aria-label="ORCID" target="_blank" rel="noopener"><i class="bi bi-journal-check" aria-hidden="true"></i></a>
+            <a href="https://www.researchgate.net/profile/Mohammad-Mahdi-Rezapour" title="ریسرچ‌گیت (ResearchGate)" aria-label="ریسرچ‌گیت" target="_blank" rel="noopener"><i class="bi bi-mortarboard" aria-hidden="true"></i></a>
+            <a href="https://github.com/mm-rezapour" title="گیت‌هاب (GitHub)" aria-label="گیت‌هاب" target="_blank" rel="noopener"><i class="bi bi-github" aria-hidden="true"></i></a>
+            <a href="https://medium.com/@mm-rezapour" title="مدیوم (Medium)" aria-label="مدیوم" target="_blank" rel="noopener"><i class="bi bi-medium" aria-hidden="true"></i></a>
+            <a href="https://x.com/mm_rezapour" title="ایکس (X)" aria-label="ایکس" target="_blank" rel="noopener"><i class="bi bi-twitter-x" aria-hidden="true"></i></a>
+          </div>
+        </div>
+
+        <div class="col-6 col-lg-3">
+          <h2 class="footer-heading">دسترسی سریع</h2>
+          <nav aria-label="ناوبری پایین صفحه">
+            <ul class="footer-links">
+              <li><a href="/fa#hero">خانه</a></li>
+              <li><a href="/fa#about">درباره من</a></li>
+              <li><a href="/fa#news">اخبار و رویدادها</a></li>
+              <li><a href="/fa#resume">رزومه و مقالات</a></li>
+              <li><a href="/fa#portfolio">پروژه‌ها</a></li>
+              <li><a href="/fa#services">تدریس و دروس</a></li>
+              <li><a href="/fa#contact">تماس و همکاری</a></li>
+            </ul>
+          </nav>
+        </div>
+
+        <div class="col-6 col-lg-4">
+          <h2 class="footer-heading">نمایه‌های علمی و دانشگاهی</h2>
+          <ul class="footer-links">
+            <li><a href="https://comp.ui.ac.ir/" target="_blank" rel="noopener">دانشکده مهندسی کامپیوتر دانشگاه اصفهان</a></li>
+            <li><a href="https://ui.ac.ir/" target="_blank" rel="noopener">وب‌سایت رسمی دانشگاه اصفهان</a></li>
+            <li><a href="https://scholar.google.com/citations?user=1r-O1xIAAAAJ&hl=en&oi=ao" target="_blank" rel="noopener">گوگل اسکالر (استنادات و مقالات)</a></li>
+            <li><a href="https://orcid.org/0000-0002-4233-2412" target="_blank" rel="noopener" dir="ltr">ORCID: 0000-0002-4233-2412</a></li>
+            <li><a href="https://elmnet.ir/eid/a-0077-9880" target="_blank" rel="noopener">پروفایل پژوهشی علم‌نت (Elmnet)</a></li>
+            <li><a href="https://civilica.com/p/461533/" target="_blank" rel="noopener">نمایه مقالات در سیویلیکا (Civilica)</a></li>
+          </ul>
+        </div>
+
       </div>
-      <div class="container">
-        <div class="copyright">
-          <span>Copyright</span> <strong class="px-1 sitename">Mohammad Mahdi Rezapour</strong> <span>All Rights Reserved</span>
+
+      <div class="footer-bottom">
+        <p class="copyright">
+          &copy; ۱۴۰۵ <strong>دکتر محمد مهدی رضاپور</strong> — تمامی حقوق محفوظ است.
+        </p>
+        <div class="footer-bottom-meta">
+          <span>اتاق ۱۱۷، دانشکده مهندسی کامپیوتر، دانشگاه اصفهان</span>
+          <a href="news-dda-chat-paper.html" lang="en" hreflang="en" class="footer-lang-link">
+            <i class="bi bi-translate" aria-hidden="true"></i>
+            <span>English Version</span>
+          </a>
         </div>
       </div>
     </div>
   </footer>
 
   <!-- Scroll Top -->
-  <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center"><i class="bi bi-arrow-up-short"></i></a>
+  <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center" aria-label="بازگشت به بالای صفحه"><i class="bi bi-arrow-up-short" aria-hidden="true"></i></a>
 
   <!-- Vendor JS Files -->
   <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
@@ -297,8 +889,69 @@
   <script src="assets/vendor/isotope-layout/isotope.pkgd.min.js"></script>
   <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
 
+  <script>
+    if (window.AOS && typeof window.AOS.init === 'function') {
+      const originalAosInit = window.AOS.init.bind(window.AOS);
+      window.AOS.init = function (options) {
+        return originalAosInit(Object.assign({ offset: 20 }, options || {}));
+      };
+    }
+  </script>
+
   <!-- Main JS File -->
   <script src="assets/js/main.js"></script>
+
+  <!-- Accessibility, AOS Safety Net & Copy BibTeX -->
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      // ۱. همگام‌سازی aria-expanded و بستن منو با کلید Escape
+      const header = document.getElementById('header');
+      const toggleBtn = document.querySelector('.header-toggle');
+      if (header && toggleBtn) {
+        const syncExpanded = () => {
+          toggleBtn.setAttribute('aria-expanded', String(header.classList.contains('header-show')));
+        };
+        new MutationObserver(syncExpanded).observe(header, { attributes: true, attributeFilter: ['class'] });
+        document.addEventListener('keydown', (e) => {
+          if (e.key === 'Escape' && header.classList.contains('header-show')) {
+            toggleBtn.click();
+            toggleBtn.focus();
+          }
+        });
+      }
+
+      // ۲. شبکه ایمنی AOS
+      if ('IntersectionObserver' in window) {
+        const aosObserver = new IntersectionObserver((entries, observer) => {
+          entries.forEach((entry) => {
+            if (!entry.isIntersecting) return;
+            const el = entry.target;
+            setTimeout(() => {
+              if (!el.classList.contains('aos-animate')) {
+                el.classList.add('aos-animate', 'aos-force-visible');
+              }
+              observer.unobserve(el);
+            }, 180);
+          });
+        }, { threshold: 0.01 });
+        document.querySelectorAll('[data-aos]').forEach((el) => aosObserver.observe(el));
+      }
+
+      // ۳. دکمه کپی BibTeX
+      const copyBtn = document.getElementById('copy-bibtex-btn');
+      const bibtexEl = document.getElementById('bibtex-entry');
+      if (copyBtn && bibtexEl && navigator.clipboard) {
+        copyBtn.addEventListener('click', () => {
+          navigator.clipboard.writeText(bibtexEl.textContent).then(() => {
+            const label = copyBtn.querySelector('span');
+            const orig = label.textContent;
+            label.textContent = 'کپی شد!';
+            setTimeout(() => { label.textContent = orig; }, 2000);
+          }).catch(() => {});
+        });
+      }
+    });
+  </script>
 
   <script>
     (function() {
