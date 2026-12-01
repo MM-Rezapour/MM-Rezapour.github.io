@@ -580,10 +580,19 @@
 
       <img src="assets/img/hero-bg.jpg" alt="" aria-hidden="true" fetchpriority="high" decoding="sync">
 
+      <!-- لایه سایه و گرمای زمین هنگام عبور ابر -->
       <div class="hero-cloud-light" aria-hidden="true"></div>
+
+      <!-- لایه فلیر نوری همگام با آفتاب و ابر -->
       <div class="hero-atmosphere" aria-hidden="true">
         <div class="flare-stage">
-          <canvas id="daylightFlareCanvas" width="640" height="400"></canvas>
+          <img src="assets/img/hero-flare.webp"
+               alt=""
+               class="hero-flare-img"
+               width="1280"
+               height="720"
+               fetchpriority="low"
+               decoding="async">
         </div>
       </div>
 
@@ -2435,173 +2444,7 @@
 	
 <script>
   document.addEventListener('DOMContentLoaded', () => {
-    // ۱. رسم یک‌باره فلیر روز روی بوم (بدون پردازش مداوم)
-    const canvas = document.getElementById('daylightFlareCanvas');
-    if (canvas) {
-      const ctx = canvas.getContext('2d');
-      const W = canvas.width;
-      const H = canvas.height;
-      const sx = W * 0.14;
-      const sy = H * 0.13;
-
-      const mainBloom = ctx.createRadialGradient(sx, sy, 10, sx, sy, W * 0.32);
-      mainBloom.addColorStop(0, 'rgba(255, 253, 240, 0.70)');
-      mainBloom.addColorStop(0.18, 'rgba(255, 246, 205, 0.40)');
-      mainBloom.addColorStop(0.45, 'rgba(255, 240, 195, 0.15)');
-      mainBloom.addColorStop(1, 'rgba(255, 240, 195, 0)');
-      ctx.fillStyle = mainBloom;
-      ctx.fillRect(0, 0, W, H);
-
-      const beamCount = 46;
-      for (let i = 0; i < beamCount; i++) {
-        const baseAngle = -0.1 + Math.random() * 0.72 * Math.PI;
-        const spread = 0.025 + Math.random() * 0.085;
-        const len = W * (0.28 + Math.random() * 0.52);
-        const alpha = 0.022 + Math.random() * 0.042;
-
-        const x1 = sx + Math.cos(baseAngle - spread) * len;
-        const y1 = sy + Math.sin(baseAngle - spread) * len;
-        const x2 = sx + Math.cos(baseAngle + spread) * len;
-        const y2 = sy + Math.sin(baseAngle + spread) * len;
-        const xm = (x1 + x2) * 0.5;
-        const ym = (y1 + y2) * 0.5;
-
-        const grad = ctx.createLinearGradient(sx, sy, xm, ym);
-        grad.addColorStop(0, `rgba(255, 252, 232, ${(alpha * 1.4).toFixed(3)})`);
-        grad.addColorStop(0.45, `rgba(255, 242, 190, ${alpha.toFixed(3)})`);
-        grad.addColorStop(1, 'rgba(255, 242, 190, 0)');
-
-        ctx.fillStyle = grad;
-        ctx.beginPath();
-        ctx.moveTo(sx, sy);
-        ctx.lineTo(x1, y1);
-        ctx.lineTo(x2, y2);
-        ctx.closePath();
-        ctx.fill();
-      }
-
-      const streakGrad = ctx.createRadialGradient(sx + 60, sy, 4, sx + 60, sy, W * 0.34);
-      streakGrad.addColorStop(0, 'rgba(255, 254, 245, 0.42)');
-      streakGrad.addColorStop(0.4, 'rgba(220, 242, 255, 0.15)');
-      streakGrad.addColorStop(1, 'rgba(220, 242, 255, 0)');
-      ctx.save();
-      ctx.translate(sx + 40, sy);
-      ctx.rotate(-0.06);
-      ctx.scale(1, 0.055);
-      ctx.fillStyle = streakGrad;
-      ctx.beginPath();
-      ctx.arc(0, 0, W * 0.34, 0, Math.PI * 2);
-      ctx.fill();
-      ctx.restore();
-
-      const traceSoftPolygon = (targetCtx, x, y, r, sides, rot) => {
-        const pts = [];
-        for (let i = 0; i < sides; i++) {
-          const a = rot + (i * Math.PI * 2) / sides;
-          pts.push({ x: x + Math.cos(a) * r, y: y + Math.sin(a) * r });
-        }
-        targetCtx.beginPath();
-        for (let i = 0; i < sides; i++) {
-          const p0 = pts[i];
-          const p1 = pts[(i + 1) % sides];
-          const pPrev = pts[(i - 1 + sides) % sides];
-          const mx1 = (pPrev.x + p0.x) * 0.5;
-          const my1 = (pPrev.y + p0.y) * 0.5;
-          const mx2 = (p0.x + p1.x) * 0.5;
-          const my2 = (p0.y + p1.y) * 0.5;
-          if (i === 0) targetCtx.moveTo(mx1, my1);
-          targetCtx.quadraticCurveTo(p0.x, p0.y, mx2, my2);
-        }
-        targetCtx.closePath();
-      };
-
-      const cx = W * 0.5;
-      const cy = H * 0.5;
-      const dx = cx - sx;
-      const dy = cy - sy;
-
-      const daylightPalettes = [
-        { inner: '255, 248, 210', mid: '255, 232, 165', rim: '155, 215, 245' },
-        { inner: '225, 245, 255', mid: '165, 220, 248', rim: '255, 235, 175' },
-        { inner: '255, 250, 235', mid: '235, 215, 250', rim: '160, 220, 235' },
-        { inner: '255, 242, 185', mid: '255, 218, 130', rim: '255, 245, 210' }
-      ];
-
-      const ghostSpecs = [
-        { t: 0.28, r: 135, type: 'halo' },
-        { t: 0.42, r: 62,  type: 'poly' },
-        { t: 0.52, r: 165, type: 'halo' },
-        { t: 0.61, r: 34,  type: 'poly' },
-        { t: 0.72, r: 92,  type: 'ring' },
-        { t: 0.84, r: 22,  type: 'orb'  },
-        { t: 0.96, r: 118, type: 'poly' },
-        { t: 1.08, r: 48,  type: 'poly' },
-        { t: 1.18, r: 155, type: 'ring' },
-        { t: 1.28, r: 28,  type: 'orb'  },
-        { t: 1.38, r: 76,  type: 'poly' },
-        { t: 1.52, r: 190, type: 'halo' },
-        { t: 0.66, r: 18,  type: 'orb'  },
-        { t: 1.14, r: 16,  type: 'orb'  }
-      ];
-
-      ghostSpecs.forEach((g, idx) => {
-        const jitterT = g.t + (Math.random() - 0.5) * 0.08;
-        const perp = (Math.random() - 0.5) * 65;
-        const lenAxis = Math.hypot(dx, dy) || 1;
-        const nx = -dy / lenAxis;
-        const ny = dx / lenAxis;
-
-        const gx = sx + dx * jitterT + nx * perp;
-        const gy = sy + dy * jitterT + ny * perp;
-        const radius = g.r * (0.85 + Math.random() * 0.35);
-        const pal = daylightPalettes[(idx + Math.floor(Math.random() * 2)) % daylightPalettes.length];
-        const rot = Math.random() * Math.PI * 2;
-        const sides = Math.random() > 0.35 ? 7 : 6;
-
-        const grad = ctx.createRadialGradient(gx, gy, radius * 0.05, gx, gy, radius);
-
-        if (g.type === 'halo') {
-          const a = (0.14 + Math.random() * 0.1).toFixed(3);
-          grad.addColorStop(0, `rgba(${pal.inner}, ${a})`);
-          grad.addColorStop(0.65, `rgba(${pal.mid}, ${(a * 0.65).toFixed(3)})`);
-          grad.addColorStop(0.92, `rgba(${pal.rim}, ${(a * 0.45).toFixed(3)})`);
-          grad.addColorStop(1, `rgba(${pal.rim}, 0)`);
-          ctx.fillStyle = grad;
-          ctx.beginPath();
-          ctx.arc(gx, gy, radius, 0, Math.PI * 2);
-          ctx.fill();
-        } else if (g.type === 'ring') {
-          const a = (0.16 + Math.random() * 0.12).toFixed(3);
-          grad.addColorStop(0, `rgba(${pal.inner}, 0.03)`);
-          grad.addColorStop(0.62, `rgba(${pal.mid}, ${(a * 0.4).toFixed(3)})`);
-          grad.addColorStop(0.88, `rgba(${pal.rim}, ${a})`);
-          grad.addColorStop(1, `rgba(${pal.rim}, 0)`);
-          ctx.fillStyle = grad;
-          traceSoftPolygon(ctx, gx, gy, radius, sides, rot);
-          ctx.fill();
-        } else if (g.type === 'poly') {
-          const a = (0.17 + Math.random() * 0.14).toFixed(3);
-          grad.addColorStop(0, `rgba(${pal.inner}, ${(a * 0.75).toFixed(3)})`);
-          grad.addColorStop(0.75, `rgba(${pal.mid}, ${(a * 0.85).toFixed(3)})`);
-          grad.addColorStop(0.94, `rgba(${pal.rim}, ${a})`);
-          grad.addColorStop(1, `rgba(${pal.rim}, 0)`);
-          ctx.fillStyle = grad;
-          traceSoftPolygon(ctx, gx, gy, radius, sides, rot);
-          ctx.fill();
-        } else {
-          const a = (0.30 + Math.random() * 0.18).toFixed(3);
-          grad.addColorStop(0, `rgba(255, 254, 245, ${a})`);
-          grad.addColorStop(0.55, `rgba(${pal.mid}, ${(a * 0.55).toFixed(3)})`);
-          grad.addColorStop(1, `rgba(${pal.mid}, 0)`);
-          ctx.fillStyle = grad;
-          ctx.beginPath();
-          ctx.arc(gx, gy, radius, 0, Math.PI * 2);
-          ctx.fill();
-        }
-      });
-    }
-
-    // ۲. مدیریت هوشمند ارتفاع وایت‌باکس (فقط وقتی بنر در دید کاربر است)
+    // ۱. مدیریت هوشمند ارتفاع وایت‌باکس (فقط وقتی بنر در دید کاربر است)
     const hero = document.getElementById('hero');
     const heroBox = document.querySelector('#hero .hero-box');
     const heroInner = document.querySelector('#hero .hero-box-inner');
@@ -2619,7 +2462,7 @@
       boxObserver.observe(heroInner);
     }
 
-    // ۳. توقف و شروع یکپارچه پردازش‌های سنگین بنر و وایت‌باکس (بدون دستکاری Typed.js)
+    // ۲. توقف و شروع یکپارچه انیمیشن‌های بنر و وایت‌باکس خارج از دید کاربر
     if (!hero) return;
     let isHeroVisible = true;
 
@@ -2649,7 +2492,7 @@
             syncBannerState();
           });
         },
-        { threshold: 0 } // دقیقاً وقتی آخرین پیکسل بنر از صفحه خارج شود
+        { threshold: 0 }
       );
       heroObserver.observe(hero);
     }
