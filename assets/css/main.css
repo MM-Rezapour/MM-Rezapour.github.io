@@ -689,7 +689,7 @@ section,
   }
 }
 
-.hero img {
+.hero > img {
   position: absolute;
   inset: 0;
   display: block;
@@ -892,7 +892,7 @@ section,
   }
 
   /* برش بخشی از آسمان خالی بالای عکس برای فاصله گرفتن چهره و سینه از باکس پایین */
-  .hero img {
+  .hero > img {
     transform: scale(1.12) translateY(-5%);
     transform-origin: center top;
   }
@@ -959,7 +959,7 @@ section,
     max-width: 540px;
   }
 
-  .hero img {
+  .hero > img {
     transform: scale(1.1) translateY(-4%);
     transform-origin: center top;
   }
@@ -976,81 +976,71 @@ section,
 
 
 /*--------------------------------------------------------------
-# Hero Daylight Flare & Cloud Light Sync
+# Hero Daylight Flare & Cloud Light Sync (Zero-Blend Ultra-Light GPU)
 --------------------------------------------------------------*/
 .hero-cloud-light {
   position: absolute;
   inset: 0;
+  z-index: 2;
   pointer-events: none;
 }
+
 .hero-atmosphere {
   position: absolute;
   inset: 0;
   z-index: 2;
   pointer-events: none;
   overflow: hidden;
-  contain: layout style paint;
+  opacity: 0;
+  animation: flareCloudSync 22s ease-in-out infinite;
 }
 
-/* حفظ تناسب ابعاد فلیر در دسکتاپ و موبایل بدون کشیدگی */
+/* پوشش دقیق ۱۰۰٪ کادر بدون رندر پیکسل‌های اضافی خارج از صفحه */
 .flare-stage {
   position: absolute;
-  top: 50%;
-  left: 50%;
-  transform: translate(-50%, -50%);
-  width: max(108vw, 174vh);
-  aspect-ratio: 16 / 10;
+  inset: 0;
+  width: 100%;
+  height: 100%;
 }
 
-#daylightFlareCanvas {
+.hero-flare-img {
   width: 100%;
   height: 100%;
   display: block;
+  object-fit: cover;
+  object-position: center;
+  user-select: none;
+  -webkit-user-drag: none;
 }
 
-/* لایه تیرگی ملایم نیمه پایینی (گندم‌زار و زمین) هنگام عبور ابر */
+/* لایه تیرگی ملایم زمین هنگام عبور ابر (بدون mix-blend-mode پرهزینه) */
 .hero-cloud-light::before {
   content: "";
   position: absolute;
   inset: 0;
-  z-index: 2;
-  mix-blend-mode: multiply;
   background: linear-gradient(
     to bottom,
     transparent 6%,
-    rgba(28, 48, 75, 0.16) 50%,
-    rgba(24, 42, 68, 0.28) 76%,
-    rgba(20, 36, 60, 0.32) 100%
+    rgba(12, 24, 42, 0.16) 50%,
+    rgba(10, 20, 38, 0.28) 76%,
+    rgba(8, 18, 34, 0.34) 100%
   );
   animation: groundCloudShade 22s ease-in-out infinite;
 }
 
-/* لایه روشنایی و گرمای آفتاب روی نیمه پایینی هنگام تابش */
+/* لایه گرمای آفتاب روی زمین هنگام تابش (بدون mix-blend-mode پرهزینه) */
 .hero-cloud-light::after {
   content: "";
   position: absolute;
   inset: 0;
-  z-index: 2;
-  mix-blend-mode: soft-light;
   background: linear-gradient(
     to bottom,
-    transparent 30%,
-    rgba(255, 248, 200, 0.22) 54%,
-    rgba(255, 242, 175, 0.32) 80%,
-    rgba(255, 242, 175, 0.20) 100%
+    transparent 32%,
+    rgba(255, 244, 185, 0.10) 56%,
+    rgba(255, 238, 160, 0.16) 82%,
+    rgba(255, 238, 160, 0.10) 100%
   );
   animation: groundSunGlow 22s ease-in-out infinite;
-}
-/* سینک شدن شدت فلیر ثابت با تیره و روشن شدن زمین */
-.hero-atmosphere {
-  animation: flareCloudSync 22s ease-in-out infinite;
-}
-
-/* اختصاص حافظه گرافیکی فقط زمانی که کاربر روی بنر است */
-.hero:not(.hero-paused) .hero-cloud-light::before,
-.hero:not(.hero-paused) .hero-cloud-light::after,
-.hero:not(.hero-paused) .hero-atmosphere {
-  will-change: opacity;
 }
 
 /* توقف کامل تمام انیمیشن‌های بنر و نشانگر تایپ در زمان دیده نشدن بنر */
@@ -1061,23 +1051,15 @@ section,
   animation-play-state: paused !important;
 }
 
-/* خاموش کردن پردازش شیشه مات و انیمیشن ارتفاع وایت‌باکس در خارج از کادر */
-.hero.hero-paused .hero-box {
-  backdrop-filter: none !important;
-  -webkit-backdrop-filter: none !important;
-  transition: none !important;
-}
-
 .hero.hero-paused .hero-cloud-light,
 .hero.hero-paused .hero-atmosphere {
   visibility: hidden;
 }
 
-
 @keyframes groundCloudShade {
-  0%, 100% { opacity: 0.18; } /* حتی در روشن‌ترین لحظه هم کمی سایه متعادل باقی بماند */
+  0%, 100% { opacity: 0.18; } /* روشنایی آفتاب */
   24%      { opacity: 0.85; } /* ابر اول (تیرگی محسوس) */
-  46%      { opacity: 0.15; } /* آفتاب متعادل */
+  46%      { opacity: 0.15; } /* آفتاب کامل */
   70%      { opacity: 1;    } /* ابر دوم (اوج تیرگی) */
   88%      { opacity: 0.55; } /* بازگشت تدریجی از ابر */
 }
@@ -1090,13 +1072,12 @@ section,
   88%      { opacity: 0.35; }
 }
 
-
 @keyframes flareCloudSync {
-  0%, 100% { opacity: 0.5; }    /* فلیر در اوج */
-  24%      { opacity: 0.15; } /* فلیر با ابر اول کم‌نور می‌شود */
-  46%      { opacity: 0.48; }    /* فلیر دوباره می‌درخشد */
-  70%      { opacity: 0.0; } /* فلیر با ابر دوم محوتر می‌شود */
-  88%      { opacity: 0.3; }
+  0%, 100% { opacity: 0.24; }
+  21%, 27% { opacity: 0;    }
+  46%      { opacity: 0.28; }
+  65%, 76% { opacity: 0;    }
+  88%      { opacity: 0.06; }
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -1105,15 +1086,11 @@ section,
   .hero-atmosphere {
     animation: none !important;
   }
+
+  .hero-cloud-light::before { opacity: 0.35; }
+  .hero-cloud-light::after  { opacity: 0.60; }
+  .hero-atmosphere          { opacity: 0.18; }
 }
-
-
-@media (prefers-reduced-motion: reduce) {
-  .hero-cloud-light::before { animation: none !important; opacity: 0.35; }
-  .hero-cloud-light::after  { animation: none !important; opacity: 0.60; }
-  .hero-atmosphere          { animation: none !important; opacity: 0.40; }
-}
-
 
 
 
