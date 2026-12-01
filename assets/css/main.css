@@ -992,7 +992,7 @@ section,
   pointer-events: none;
   overflow: hidden;
   opacity: 0;
-  animation: flareCloudSync 22s ease-in-out infinite;
+  animation: flareCloudSync 24s ease-in-out infinite;
 }
 
 /* پوشش دقیق ۱۰۰٪ کادر بدون رندر پیکسل‌های اضافی خارج از صفحه */
@@ -1025,7 +1025,7 @@ section,
     rgba(10, 20, 38, 0.28) 76%,
     rgba(8, 18, 34, 0.34) 100%
   );
-  animation: groundCloudShade 22s ease-in-out infinite;
+  animation: groundCloudShade 24s ease-in-out infinite;
 }
 
 /* لایه گرمای آفتاب روی زمین هنگام تابش (بدون mix-blend-mode پرهزینه) */
@@ -1040,7 +1040,7 @@ section,
     rgba(255, 238, 160, 0.16) 82%,
     rgba(255, 238, 160, 0.10) 100%
   );
-  animation: groundSunGlow 22s ease-in-out infinite;
+  animation: groundSunGlow 24s ease-in-out infinite;
 }
 
 /* توقف کامل تمام انیمیشن‌های بنر و نشانگر تایپ در زمان دیده نشدن بنر */
@@ -1056,29 +1056,33 @@ section,
   visibility: hidden;
 }
 
+
+
 @keyframes groundCloudShade {
-  0%, 100% { opacity: 0.18; } /* روشنایی آفتاب */
-  24%      { opacity: 0.85; } /* ابر اول (تیرگی محسوس) */
-  46%      { opacity: 0.15; } /* آفتاب کامل */
-  70%      { opacity: 1;    } /* ابر دوم (اوج تیرگی) */
-  88%      { opacity: 0.55; } /* بازگشت تدریجی از ابر */
+  0%, 100% { opacity: 0.85; } /* شروع با ابر اول (تیرگی محسوس) */
+  22%      { opacity: 0.15; } /* آفتاب کامل */
+  46%      { opacity: 1;    } /* ابر دوم (اوج تیرگی) */
+  64%      { opacity: 0.55; } /* بازگشت تدریجی از ابر */
+  76%      { opacity: 0.18; } /* روشنایی آفتاب */
 }
 
 @keyframes groundSunGlow {
-  0%, 100% { opacity: 0.70; }
-  24%      { opacity: 0.05; }
-  46%      { opacity: 0.75; }
-  70%      { opacity: 0;    }
-  88%      { opacity: 0.35; }
+  0%, 100% { opacity: 0.05; } /* شروع با نور کم (حالت ابری) */
+  22%      { opacity: 0.75; } /* اوج نور آفتاب */
+  46%      { opacity: 0;    } /* اوج تیرگی ابر دوم */
+  64%      { opacity: 0.35; } /* بازگشت تدریجی نور */
+  76%      { opacity: 0.70; } /* روشنایی آفتاب */
 }
 
 @keyframes flareCloudSync {
-  0%, 100% { opacity: 0.24; }
-  21%, 27% { opacity: 0;    }
-  46%      { opacity: 0.28; }
-  65%, 76% { opacity: 0;    }
-  88%      { opacity: 0.06; }
+  0%, 3%, 97%, 100% { opacity: 0;    } /* شروع با محو بودن فلر در حالت ابری */
+  22%               { opacity: 0.28; } /* اوج فلر در آفتاب کامل */
+  41%, 52%          { opacity: 0;    } /* محو شدن فلر در ابر دوم */
+  64%               { opacity: 0.06; } /* بازگشت تدریجی فلر */
+  76%               { opacity: 0.24; } /* فلر در روشنایی آفتاب */
 }
+
+
 
 @media (prefers-reduced-motion: reduce) {
   .hero-cloud-light::before,
