@@ -82,10 +82,10 @@
         "isPartOf": {
           "@id": "https://mehdirezapour.ir/#website"
         },
-		"primaryImageOfPage": {
-		  "@type": "ImageObject",
-		  "url": "https://mehdirezapour.ir/assets/img/profile-img.jpg"
-		},
+        "primaryImageOfPage": {
+          "@type": "ImageObject",
+          "url": "https://mehdirezapour.ir/assets/img/profile-img.jpg"
+        },
         "mainEntity": {
           "@id": "https://mehdirezapour.ir/#person"
         }
@@ -95,7 +95,22 @@
         "@id": "https://mehdirezapour.ir/#university-of-isfahan",
         "name": "University of Isfahan",
         "alternateName": "دانشگاه اصفهان",
-        "url": "https://ui.ac.ir/"
+        "url": "https://ui.ac.ir/",
+        "sameAs": [
+          "https://en.wikipedia.org/wiki/University_of_Isfahan",
+          "https://fa.wikipedia.org/wiki/%D8%AF%D8%A7%D9%86%D8%B4%DA%AF%D8%A7%D9%87_%D8%A7%D8%B5%D9%81%D9%87%D8%A7%D9%86",
+          "https://www.wikidata.org/wiki/Q495347"
+        ]
+      },
+      {
+        "@type": "EducationalOrganization",
+        "@id": "https://mehdirezapour.ir/#faculty-of-computer-engineering",
+        "name": "Faculty of Computer Engineering, University of Isfahan",
+        "alternateName": "دانشکده مهندسی کامپیوتر دانشگاه اصفهان",
+        "url": "https://comp.ui.ac.ir/",
+        "parentOrganization": {
+          "@id": "https://mehdirezapour.ir/#university-of-isfahan"
+        }
       },
       {
         "@type": "Person",
@@ -123,17 +138,16 @@
           "url": "https://mehdirezapour.ir/assets/img/profile-img.jpg",
           "caption": "Dr. Mohammad Mahdi Rezapour, Assistant Professor at University of Isfahan"
         },
-        "worksFor": {
-          "@id": "https://mehdirezapour.ir/#university-of-isfahan"
-        },
-        "affiliation": {
-          "@id": "https://mehdirezapour.ir/#university-of-isfahan"
-        },
+        "worksFor": [
+          { "@id": "https://mehdirezapour.ir/#faculty-of-computer-engineering" },
+          { "@id": "https://mehdirezapour.ir/#university-of-isfahan" }
+        ],
+        "affiliation": [
+          { "@id": "https://mehdirezapour.ir/#faculty-of-computer-engineering" },
+          { "@id": "https://mehdirezapour.ir/#university-of-isfahan" }
+        ],
         "alumniOf": [
-          {
-            "@type": "CollegeOrUniversity",
-            "name": "University of Isfahan"
-          },
+          { "@id": "https://mehdirezapour.ir/#university-of-isfahan" },
           {
             "@type": "CollegeOrUniversity",
             "name": "Isfahan University of Technology"
@@ -143,7 +157,7 @@
             "name": "Malayer University"
           }
         ],
-		"award": "First-Rank Ph.D. Graduate, Faculty of Computer Engineering, University of Isfahan",
+        "award": "First-Rank Ph.D. Graduate, Faculty of Computer Engineering, University of Isfahan",
         "telephone": "+98-31-37934537",
         "workLocation": {
           "@type": "Place",
@@ -183,7 +197,7 @@
             }
           }
         ],
-		"knowsAbout": [
+        "knowsAbout": [
           "Natural Language Processing",
           "Large Language Models",
           "Video Game Development",
@@ -208,7 +222,7 @@
           "https://civilica.com/p/461533/",
           "https://elmnet.ir/eid/a-0077-9880",
           "https://github.com/mm-rezapour",
-		  "https://medium.com/@mm-rezapour"
+          "https://medium.com/@mm-rezapour"
         ],
         "subjectOf": [
           {
@@ -253,12 +267,32 @@
     ]
   }
   </script>
-  
+
   <!-- Structured Data: Selected Q1 Publications (Enhanced) -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@graph": [
+      {
+        "@type": "Person",
+        "@id": "https://mehdirezapour.ir/#afsaneh-fatemi",
+        "name": "Afsaneh Fatemi",
+        "alternateName": "افسانه فاطمی",
+        "affiliation": [
+          { "@id": "https://mehdirezapour.ir/#faculty-of-computer-engineering" },
+          { "@id": "https://mehdirezapour.ir/#university-of-isfahan" }
+        ]
+      },
+      {
+        "@type": "Person",
+        "@id": "https://mehdirezapour.ir/#mohammad-ali-nematbakhsh",
+        "name": "Mohammad Ali Nematbakhsh",
+        "alternateName": "محمدعلی نعمت‌بخش",
+        "affiliation": [
+          { "@id": "https://mehdirezapour.ir/#faculty-of-computer-engineering" },
+          { "@id": "https://mehdirezapour.ir/#university-of-isfahan" }
+        ]
+      },
       {
         "@type": "ScholarlyArticle",
         "headline": "A Two-Dimensional Affective Approach for Dynamic Difficulty Adjustment Based on Player Chat Analysis",
@@ -266,6 +300,9 @@
         "author": [
           { "@id": "https://mehdirezapour.ir/#person" }
         ],
+        "sourceOrganization": {
+          "@id": "https://mehdirezapour.ir/#faculty-of-computer-engineering"
+        },
         "publisher": {
           "@type": "Organization",
           "name": "Taylor & Francis"
@@ -293,9 +330,12 @@
         "datePublished": "2024",
         "author": [
           { "@id": "https://mehdirezapour.ir/#person" },
-          { "@type": "Person", "name": "Afsaneh Fatemi" },
-          { "@type": "Person", "name": "Mohammad Ali Nematbakhsh" }
+          { "@id": "https://mehdirezapour.ir/#afsaneh-fatemi" },
+          { "@id": "https://mehdirezapour.ir/#mohammad-ali-nematbakhsh" }
         ],
+        "sourceOrganization": {
+          "@id": "https://mehdirezapour.ir/#faculty-of-computer-engineering"
+        },
         "publisher": {
           "@type": "Organization",
           "name": "Elsevier"
@@ -318,9 +358,12 @@
         "datePublished": "2024",
         "author": [
           { "@id": "https://mehdirezapour.ir/#person" },
-          { "@type": "Person", "name": "Afsaneh Fatemi" },
-          { "@type": "Person", "name": "Mohammad Ali Nematbakhsh" }
+          { "@id": "https://mehdirezapour.ir/#afsaneh-fatemi" },
+          { "@id": "https://mehdirezapour.ir/#mohammad-ali-nematbakhsh" }
         ],
+        "sourceOrganization": {
+          "@id": "https://mehdirezapour.ir/#faculty-of-computer-engineering"
+        },
         "publisher": {
           "@type": "Organization",
           "name": "Elsevier"
@@ -343,9 +386,12 @@
         "datePublished": "2024",
         "author": [
           { "@id": "https://mehdirezapour.ir/#person" },
-          { "@type": "Person", "name": "Afsaneh Fatemi" },
-          { "@type": "Person", "name": "Mohammad Ali Nematbakhsh" }
+          { "@id": "https://mehdirezapour.ir/#afsaneh-fatemi" },
+          { "@id": "https://mehdirezapour.ir/#mohammad-ali-nematbakhsh" }
         ],
+        "sourceOrganization": {
+          "@id": "https://mehdirezapour.ir/#faculty-of-computer-engineering"
+        },
         "publisher": {
           "@type": "Organization",
           "name": "Springer Nature"
@@ -370,7 +416,7 @@
     ]
   }
   </script>
-  
+
   <!-- Structured Data: University Courses Taught -->
   <script type="application/ld+json">
   {
@@ -390,7 +436,11 @@
           "educationalLevel": "Graduate",
           "inLanguage": ["en", "fa"],
           "provider": { "@id": "https://mehdirezapour.ir/#university-of-isfahan" },
-          "instructor": { "@id": "https://mehdirezapour.ir/#person" }
+          "hasCourseInstance": {
+            "@type": "CourseInstance",
+            "courseMode": "onsite",
+            "instructor": { "@id": "https://mehdirezapour.ir/#person" }
+          }
         }
       },
       {
@@ -402,7 +452,11 @@
           "description": "Project-based course covering game concept development, interactive design, and gameplay programming.",
           "inLanguage": ["en", "fa"],
           "provider": { "@id": "https://mehdirezapour.ir/#university-of-isfahan" },
-          "instructor": { "@id": "https://mehdirezapour.ir/#person" }
+          "hasCourseInstance": {
+            "@type": "CourseInstance",
+            "courseMode": "onsite",
+            "instructor": { "@id": "https://mehdirezapour.ir/#person" }
+          }
         }
       },
       {
@@ -414,7 +468,11 @@
           "description": "Covers search engine architectures, indexing, query processing, ranking algorithms, and precision/recall evaluation.",
           "inLanguage": ["en", "fa"],
           "provider": { "@id": "https://mehdirezapour.ir/#university-of-isfahan" },
-          "instructor": { "@id": "https://mehdirezapour.ir/#person" }
+          "hasCourseInstance": {
+            "@type": "CourseInstance",
+            "courseMode": "onsite",
+            "instructor": { "@id": "https://mehdirezapour.ir/#person" }
+          }
         }
       },
       {
@@ -426,7 +484,11 @@
           "description": "Introduces data wrangling, visualization, statistical analysis, and machine learning fundamentals.",
           "inLanguage": ["en", "fa"],
           "provider": { "@id": "https://mehdirezapour.ir/#university-of-isfahan" },
-          "instructor": { "@id": "https://mehdirezapour.ir/#person" }
+          "hasCourseInstance": {
+            "@type": "CourseInstance",
+            "courseMode": "onsite",
+            "instructor": { "@id": "https://mehdirezapour.ir/#person" }
+          }
         }
       },
       {
@@ -438,7 +500,11 @@
           "description": "Covers database modeling, normalization techniques, and database performance optimization.",
           "inLanguage": ["en", "fa"],
           "provider": { "@id": "https://mehdirezapour.ir/#university-of-isfahan" },
-          "instructor": { "@id": "https://mehdirezapour.ir/#person" }
+          "hasCourseInstance": {
+            "@type": "CourseInstance",
+            "courseMode": "onsite",
+            "instructor": { "@id": "https://mehdirezapour.ir/#person" }
+          }
         }
       },
       {
@@ -450,13 +516,17 @@
           "description": "Covers Python syntax, data structures, control flow, functions, and object-oriented programming.",
           "inLanguage": ["en", "fa"],
           "provider": { "@id": "https://mehdirezapour.ir/#university-of-isfahan" },
-          "instructor": { "@id": "https://mehdirezapour.ir/#person" }
+          "hasCourseInstance": {
+            "@type": "CourseInstance",
+            "courseMode": "onsite",
+            "instructor": { "@id": "https://mehdirezapour.ir/#person" }
+          }
         }
       }
     ]
   }
   </script>
-  
+
   <!-- Structured Data: Academic Events & Editorial Issues -->
   <script type="application/ld+json">
   {
@@ -473,7 +543,7 @@
         },
         "editor": [
           { "@id": "https://mehdirezapour.ir/#person" },
-          { "@type": "Person", "name": "Mohammad Ali Nematbakhsh" }
+          { "@id": "https://mehdirezapour.ir/#mohammad-ali-nematbakhsh" }
         ]
       },
       {

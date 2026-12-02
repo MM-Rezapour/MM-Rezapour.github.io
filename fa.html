@@ -83,10 +83,10 @@
         "isPartOf": {
           "@id": "https://mehdirezapour.ir/#website"
         },
-		"primaryImageOfPage": {
-		  "@type": "ImageObject",
-		  "url": "https://mehdirezapour.ir/assets/img/profile-img.jpg"
-		},		
+        "primaryImageOfPage": {
+          "@type": "ImageObject",
+          "url": "https://mehdirezapour.ir/assets/img/profile-img.jpg"
+        },
         "mainEntity": {
           "@id": "https://mehdirezapour.ir/#person"
         }
@@ -96,7 +96,22 @@
         "@id": "https://mehdirezapour.ir/#university-of-isfahan",
         "name": "دانشگاه اصفهان",
         "alternateName": "University of Isfahan",
-        "url": "https://ui.ac.ir/"
+        "url": "https://ui.ac.ir/",
+        "sameAs": [
+          "https://fa.wikipedia.org/wiki/%D8%AF%D8%A7%D9%86%D8%B4%DA%AF%D8%A7%D9%87_%D8%A7%D8%B5%D9%81%D9%87%D8%A7%D9%86",
+          "https://en.wikipedia.org/wiki/University_of_Isfahan",
+          "https://www.wikidata.org/wiki/Q495347"
+        ]
+      },
+      {
+        "@type": "EducationalOrganization",
+        "@id": "https://mehdirezapour.ir/#faculty-of-computer-engineering",
+        "name": "دانشکده مهندسی کامپیوتر دانشگاه اصفهان",
+        "alternateName": "Faculty of Computer Engineering, University of Isfahan",
+        "url": "https://comp.ui.ac.ir/",
+        "parentOrganization": {
+          "@id": "https://mehdirezapour.ir/#university-of-isfahan"
+        }
       },
       {
         "@type": "Person",
@@ -122,18 +137,20 @@
           "url": "https://mehdirezapour.ir/assets/img/profile-img.jpg",
           "caption": "دکتر محمد مهدی رضاپور، استادیار دانشکده مهندسی کامپیوتر دانشگاه اصفهان"
         },
-        "worksFor": {
-          "@id": "https://mehdirezapour.ir/#university-of-isfahan"
-        },
-        "affiliation": {
-          "@id": "https://mehdirezapour.ir/#university-of-isfahan"
-        },
+        "worksFor": [
+          { "@id": "https://mehdirezapour.ir/#faculty-of-computer-engineering" },
+          { "@id": "https://mehdirezapour.ir/#university-of-isfahan" }
+        ],
+        "affiliation": [
+          { "@id": "https://mehdirezapour.ir/#faculty-of-computer-engineering" },
+          { "@id": "https://mehdirezapour.ir/#university-of-isfahan" }
+        ],
         "alumniOf": [
-          { "@type": "CollegeOrUniversity", "name": "دانشگاه اصفهان" },
+          { "@id": "https://mehdirezapour.ir/#university-of-isfahan" },
           { "@type": "CollegeOrUniversity", "name": "دانشگاه صنعتی اصفهان" },
           { "@type": "CollegeOrUniversity", "name": "دانشگاه ملایر" }
         ],
-		"award": "رتبه اول آموزشی دوره دکتری مهندسی کامپیوتر، دانشگاه اصفهان",
+        "award": "رتبه اول آموزشی دوره دکتری مهندسی کامپیوتر، دانشگاه اصفهان",
         "telephone": "+98-31-37934537",
         "workLocation": {
           "@type": "Place",
@@ -202,7 +219,7 @@
           "https://civilica.com/p/461533/",
           "https://elmnet.ir/eid/a-0077-9880",
           "https://github.com/mm-rezapour",
-		  "https://medium.com/@mm-rezapour"
+          "https://medium.com/@mm-rezapour"
         ],
         "subjectOf": [
           {
@@ -248,11 +265,31 @@
   }
   </script>
   
-<!-- Structured Data: Selected Q1 Publications (Enhanced) -->
+  <!-- Structured Data: Selected Q1 Publications (Enhanced) -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@graph": [
+      {
+        "@type": "Person",
+        "@id": "https://mehdirezapour.ir/#afsaneh-fatemi",
+        "name": "Afsaneh Fatemi",
+        "alternateName": "افسانه فاطمی",
+        "affiliation": [
+          { "@id": "https://mehdirezapour.ir/#faculty-of-computer-engineering" },
+          { "@id": "https://mehdirezapour.ir/#university-of-isfahan" }
+        ]
+      },
+      {
+        "@type": "Person",
+        "@id": "https://mehdirezapour.ir/#mohammad-ali-nematbakhsh",
+        "name": "Mohammad Ali Nematbakhsh",
+        "alternateName": "محمدعلی نعمت‌بخش",
+        "affiliation": [
+          { "@id": "https://mehdirezapour.ir/#faculty-of-computer-engineering" },
+          { "@id": "https://mehdirezapour.ir/#university-of-isfahan" }
+        ]
+      },
       {
         "@type": "ScholarlyArticle",
         "headline": "A Two-Dimensional Affective Approach for Dynamic Difficulty Adjustment Based on Player Chat Analysis",
@@ -260,6 +297,9 @@
         "author": [
           { "@id": "https://mehdirezapour.ir/#person" }
         ],
+        "sourceOrganization": {
+          "@id": "https://mehdirezapour.ir/#faculty-of-computer-engineering"
+        },
         "publisher": {
           "@type": "Organization",
           "name": "Taylor & Francis"
@@ -287,9 +327,12 @@
         "datePublished": "2024",
         "author": [
           { "@id": "https://mehdirezapour.ir/#person" },
-          { "@type": "Person", "name": "Afsaneh Fatemi" },
-          { "@type": "Person", "name": "Mohammad Ali Nematbakhsh" }
+          { "@id": "https://mehdirezapour.ir/#afsaneh-fatemi" },
+          { "@id": "https://mehdirezapour.ir/#mohammad-ali-nematbakhsh" }
         ],
+        "sourceOrganization": {
+          "@id": "https://mehdirezapour.ir/#faculty-of-computer-engineering"
+        },
         "publisher": {
           "@type": "Organization",
           "name": "Elsevier"
@@ -303,7 +346,7 @@
           }
         },
         "sameAs": "https://doi.org/10.1016/j.chb.2023.108003",
-        "url": "https://mehdirezapour.ir/#resume",
+        "url": "https://mehdirezapour.ir/fa#resume",
         "keywords": ["BERT", "Stealth Assessment", "Natural Language Processing", "Game-based Learning"]
       },
       {
@@ -312,9 +355,12 @@
         "datePublished": "2024",
         "author": [
           { "@id": "https://mehdirezapour.ir/#person" },
-          { "@type": "Person", "name": "Afsaneh Fatemi" },
-          { "@type": "Person", "name": "Mohammad Ali Nematbakhsh" }
+          { "@id": "https://mehdirezapour.ir/#afsaneh-fatemi" },
+          { "@id": "https://mehdirezapour.ir/#mohammad-ali-nematbakhsh" }
         ],
+        "sourceOrganization": {
+          "@id": "https://mehdirezapour.ir/#faculty-of-computer-engineering"
+        },
         "publisher": {
           "@type": "Organization",
           "name": "Elsevier"
@@ -328,7 +374,7 @@
           }
         },
         "sameAs": "https://doi.org/10.1016/j.asoc.2024.111497",
-        "url": "https://mehdirezapour.ir/#resume",
+        "url": "https://mehdirezapour.ir/fa#resume",
         "keywords": ["ChatDDA", "Natural Language Processing", "Dynamic Difficulty Adjustment", "Metaverse", "BERT", "RoBERTa"]
       },
       {
@@ -337,9 +383,12 @@
         "datePublished": "2024",
         "author": [
           { "@id": "https://mehdirezapour.ir/#person" },
-          { "@type": "Person", "name": "Afsaneh Fatemi" },
-          { "@type": "Person", "name": "Mohammad Ali Nematbakhsh" }
+          { "@id": "https://mehdirezapour.ir/#afsaneh-fatemi" },
+          { "@id": "https://mehdirezapour.ir/#mohammad-ali-nematbakhsh" }
         ],
+        "sourceOrganization": {
+          "@id": "https://mehdirezapour.ir/#faculty-of-computer-engineering"
+        },
         "publisher": {
           "@type": "Organization",
           "name": "Springer Nature"
@@ -358,7 +407,7 @@
         },
         "pagination": "31049-31079",
         "sameAs": "https://doi.org/10.1007/s11042-023-15796-x",
-        "url": "https://mehdirezapour.ir/#resume",
+        "url": "https://mehdirezapour.ir/fa#resume",
         "keywords": ["DeepSkill", "Deep Learning", "MMO", "Skill Assessment", "Gameplay Data"]
       }
     ]
@@ -372,7 +421,6 @@
     "@type": "ItemList",
     "@id": "https://mehdirezapour.ir/fa#courses",
     "name": "دروس تدریس‌شده توسط دکتر محمد مهدی رضاپور در دانشگاه اصفهان",
-    "inLanguage": "fa",
     "url": "https://mehdirezapour.ir/fa#services",
     "itemListElement": [
       {
@@ -385,7 +433,11 @@
           "educationalLevel": "تحصیلات تکمیلی (کارشناسی ارشد و دکتری)",
           "inLanguage": "fa",
           "provider": { "@id": "https://mehdirezapour.ir/#university-of-isfahan" },
-          "instructor": { "@id": "https://mehdirezapour.ir/#person" }
+          "hasCourseInstance": {
+            "@type": "CourseInstance",
+            "courseMode": "onsite",
+            "instructor": { "@id": "https://mehdirezapour.ir/#person" }
+          }
         }
       },
       {
@@ -397,7 +449,11 @@
           "description": "آموزش چرخه کامل خلق بازی‌های ویدیویی از ایده‌پردازی و طراحی مکانیک‌ها تا برنامه‌نویسی هسته بازی و طراحی تعاملی همراه با پروژه‌های عملی.",
           "inLanguage": "fa",
           "provider": { "@id": "https://mehdirezapour.ir/#university-of-isfahan" },
-          "instructor": { "@id": "https://mehdirezapour.ir/#person" }
+          "hasCourseInstance": {
+            "@type": "CourseInstance",
+            "courseMode": "onsite",
+            "instructor": { "@id": "https://mehdirezapour.ir/#person" }
+          }
         }
       },
       {
@@ -409,7 +465,11 @@
           "description": "بررسی علم جستجو در کلان‌مجموعه‌های متنی و سازوکار موتورهای جستجوی مدرن؛ شامل نمایه‌سازی، پردازش پرس‌وجو، الگوریتم‌های رتبه‌بندی و معیارهای دقت و فراخوانی.",
           "inLanguage": "fa",
           "provider": { "@id": "https://mehdirezapour.ir/#university-of-isfahan" },
-          "instructor": { "@id": "https://mehdirezapour.ir/#person" }
+          "hasCourseInstance": {
+            "@type": "CourseInstance",
+            "courseMode": "onsite",
+            "instructor": { "@id": "https://mehdirezapour.ir/#person" }
+          }
         }
       },
       {
@@ -421,7 +481,11 @@
           "description": "آشنایی با چرخه کامل تحلیل داده شامل پاک‌سازی و آماده‌سازی داده، مصورسازی، تحلیل‌های آماری و مبانی یادگیری ماشین.",
           "inLanguage": "fa",
           "provider": { "@id": "https://mehdirezapour.ir/#university-of-isfahan" },
-          "instructor": { "@id": "https://mehdirezapour.ir/#person" }
+          "hasCourseInstance": {
+            "@type": "CourseInstance",
+            "courseMode": "onsite",
+            "instructor": { "@id": "https://mehdirezapour.ir/#person" }
+          }
         }
       },
       {
@@ -433,7 +497,11 @@
           "description": "آموزش اصول مهندسی طراحی پایگاه‌های داده کارآمد و پایدار؛ شامل مدل‌سازی مفهومی، تکنیک‌های نرمال‌سازی و بهینه‌سازی کارایی.",
           "inLanguage": "fa",
           "provider": { "@id": "https://mehdirezapour.ir/#university-of-isfahan" },
-          "instructor": { "@id": "https://mehdirezapour.ir/#person" }
+          "hasCourseInstance": {
+            "@type": "CourseInstance",
+            "courseMode": "onsite",
+            "instructor": { "@id": "https://mehdirezapour.ir/#person" }
+          }
         }
       },
       {
@@ -445,7 +513,11 @@
           "description": "ایجاد تسلط عملی بر زبان پایتون شامل ساختارهای داده، کنترل جریان، توابع ماژولار و اصول برنامه‌نویسی شی‌ءگرا (OOP).",
           "inLanguage": "fa",
           "provider": { "@id": "https://mehdirezapour.ir/#university-of-isfahan" },
-          "instructor": { "@id": "https://mehdirezapour.ir/#person" }
+          "hasCourseInstance": {
+            "@type": "CourseInstance",
+            "courseMode": "onsite",
+            "instructor": { "@id": "https://mehdirezapour.ir/#person" }
+          }
         }
       }
     ]
@@ -469,7 +541,7 @@
         },
         "editor": [
           { "@id": "https://mehdirezapour.ir/#person" },
-          { "@type": "Person", "name": "دکتر محمدعلی نعمت‌بخش" }
+          { "@id": "https://mehdirezapour.ir/#mohammad-ali-nematbakhsh" }
         ]
       },
       {
