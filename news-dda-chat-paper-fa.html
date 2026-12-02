@@ -106,14 +106,56 @@
         ]
       },
       {
+        "@type": "CollegeOrUniversity",
+        "@id": "https://mehdirezapour.ir/#university-of-isfahan",
+        "name": "دانشگاه اصفهان",
+        "alternateName": "University of Isfahan",
+        "url": "https://ui.ac.ir/",
+        "sameAs": [
+          "https://fa.wikipedia.org/wiki/%D8%AF%D8%A7%D9%86%D8%B4%DA%AF%D8%A7%D9%87_%D8%A7%D8%B5%D9%81%D9%87%D8%A7%D9%86",
+          "https://en.wikipedia.org/wiki/University_of_Isfahan",
+          "https://www.wikidata.org/wiki/Q495347"
+        ]
+      },
+      {
+        "@type": "EducationalOrganization",
+        "@id": "https://mehdirezapour.ir/#faculty-of-computer-engineering",
+        "name": "دانشکده مهندسی کامپیوتر دانشگاه اصفهان",
+        "alternateName": "Faculty of Computer Engineering, University of Isfahan",
+        "url": "https://comp.ui.ac.ir/",
+        "parentOrganization": {
+          "@id": "https://mehdirezapour.ir/#university-of-isfahan"
+        }
+      },
+      {
+        "@type": "Person",
+        "@id": "https://mehdirezapour.ir/#person",
+        "name": "محمد مهدی رضاپور",
+        "alternateName": [
+          "دکتر محمد مهدی رضاپور",
+          "Mohammad Mahdi Rezapour"
+        ],
+        "url": "https://mehdirezapour.ir/fa",
+        "worksFor": [
+          { "@id": "https://mehdirezapour.ir/#faculty-of-computer-engineering" },
+          { "@id": "https://mehdirezapour.ir/#university-of-isfahan" }
+        ],
+        "affiliation": [
+          { "@id": "https://mehdirezapour.ir/#faculty-of-computer-engineering" },
+          { "@id": "https://mehdirezapour.ir/#university-of-isfahan" }
+        ]
+      },
+      {
         "@type": "ScholarlyArticle",
         "@id": "https://mehdirezapour.ir/news-dda-chat-paper-fa.html#article",
         "headline": "A Two-Dimensional Affective Approach for Dynamic Difficulty Adjustment Based on Player Chat Analysis",
         "description": "چارچوب مقرون‌به‌صرفه و مستقل از سبک بازی مبتنی بر پردازش زبان طبیعی (NLP) و تنظیم دقیق مدل زبانی Twitter-RoBERTa روی پیام‌های چت بازیکنان Dota 2 برای تنظیم پویای سختی بازی با دقت بالای ۹۷٪.",
         "datePublished": "2026-02-26",
         "author": {
-          "@id": "https://mehdirezapour.ir/#person",
-          "name": "محمد مهدی رضاپور"
+          "@id": "https://mehdirezapour.ir/#person"
+        },
+        "sourceOrganization": {
+          "@id": "https://mehdirezapour.ir/#faculty-of-computer-engineering"
         },
         "publisher": {
           "@type": "Organization",
@@ -198,6 +240,10 @@
 
         <div class="paper-meta-grid">
           <div class="paper-meta-item">
+            <i class="bi bi-person-badge" aria-hidden="true"></i>
+            <span>نویسنده: <strong>دکتر محمد مهدی رضاپور</strong> — استادیار <a href="https://comp.ui.ac.ir/" target="_blank" rel="noopener">دانشکده مهندسی کامپیوتر دانشگاه اصفهان</a></span>
+          </div>
+		  <div class="paper-meta-item">
             <i class="bi bi-journal-bookmark" aria-hidden="true"></i>
             <span>منتشرشده در: <strong dir="ltr">International Journal of Human–Computer Interaction, Vol. 42(20), pp. 17804–17831</strong></span>
           </div>
