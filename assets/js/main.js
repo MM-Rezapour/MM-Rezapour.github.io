@@ -182,8 +182,8 @@
           backDelay: 2000
         });
 
-        if (document.hidden && typeof heroTypedInstance.stop === "function") {
-          heroTypedInstance.stop();
+        if (document.hidden) {
+          clearTimeout(heroTypedInstance.timeout);
           isTypedPaused = true;
         }
       }
@@ -215,16 +215,21 @@
           boxObserver.observe(heroInner);
           updateHeroBoxHeight();
         }
-        if (heroTypedInstance && isTypedPaused && typeof heroTypedInstance.start === "function") {
-          heroTypedInstance.start();
+        if (heroTypedInstance && isTypedPaused) {
+          if (heroTypedInstance.pause) {
+            heroTypedInstance.pause.status = false;
+          }
+          if (typeof heroTypedInstance.reset === "function") {
+            heroTypedInstance.reset(true);
+          }
           isTypedPaused = false;
         }
       } else {
         if (boxObserver) {
           boxObserver.disconnect();
         }
-        if (heroTypedInstance && !isTypedPaused && typeof heroTypedInstance.stop === "function") {
-          heroTypedInstance.stop();
+        if (heroTypedInstance && !isTypedPaused) {
+          clearTimeout(heroTypedInstance.timeout);
           isTypedPaused = true;
         }
       }
@@ -247,27 +252,9 @@
   }
 
   /* ------------------------------------------------------------
-   * 5. PureCounter, Skills Waypoint & GLightbox
+   * 5. GLightbox Initialization
    * ------------------------------------------------------------ */
   function initVendorWidgets() {
-    if (typeof PureCounter === "function") {
-      new PureCounter();
-    }
-
-    if (typeof Waypoint === "function") {
-      document.querySelectorAll(".skills-animation").forEach((item) => {
-        new Waypoint({
-          element: item,
-          offset: "80%",
-          handler: function () {
-            item.querySelectorAll(".progress .progress-bar").forEach((el) => {
-              el.style.width = el.getAttribute("aria-valuenow") + "%";
-            });
-          }
-        });
-      });
-    }
-
     if (typeof GLightbox === "function") {
       GLightbox({ selector: ".glightbox" });
     }

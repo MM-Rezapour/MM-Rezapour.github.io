@@ -14,22 +14,33 @@
 
   <!-- Canonical & Bidirectional Hreflang -->
   <link rel="canonical" href="https://mehdirezapour.ir/" />
-  <link rel="preload" as="image" href="assets/img/hero-bg.jpg" fetchpriority="high">
+  <link rel="preload" as="image" href="assets/img/hero-bg-mobile.webp" media="(max-width: 767.98px), (min-width: 768px) and (max-width: 991.98px) and (orientation: portrait)" fetchpriority="high">
+  <link rel="preload" as="image" href="assets/img/hero-bg.jpg" media="(min-width: 992px), (min-width: 768px) and (max-width: 991.98px) and (orientation: landscape)" fetchpriority="high">
   <link rel="alternate" hreflang="en" href="https://mehdirezapour.ir/" />
   <link rel="alternate" hreflang="fa" href="https://mehdirezapour.ir/fa" />
   <link rel="alternate" hreflang="x-default" href="https://mehdirezapour.ir/" />
 
   <!-- Open Graph / Social Media Meta Tags -->
+  <meta property="og:site_name" content="Dr. Mohammad Mahdi Rezapour — Official Website">
   <meta property="og:title" content="Dr. Mohammad Mahdi Rezapour | Assistant Professor — NLP &amp; Game AI">
   <meta property="og:description" content="Assistant Professor at University of Isfahan specializing in Natural Language Processing (NLP), Large Language Models, and Video Games AI.">
   <meta property="og:image" content="https://mehdirezapour.ir/assets/img/profile-img.jpg">
+  <meta property="og:image:width" content="1000">
+  <meta property="og:image:height" content="1000">
+  <meta property="og:image:alt" content="Portrait of Dr. Mohammad Mahdi Rezapour, Assistant Professor of Software Engineering at University of Isfahan">
   <meta property="og:url" content="https://mehdirezapour.ir/">
   <meta property="og:type" content="profile">
+  <meta property="profile:first_name" content="Mohammad Mahdi">
+  <meta property="profile:last_name" content="Rezapour">
   <meta property="og:locale" content="en_US">
   <meta property="og:locale:alternate" content="fa_IR">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:site" content="@mm_rezapour">
   <meta name="twitter:creator" content="@mm_rezapour">
+  <meta name="twitter:title" content="Dr. Mohammad Mahdi Rezapour | Assistant Professor — NLP &amp; Game AI">
+  <meta name="twitter:description" content="Assistant Professor at University of Isfahan specializing in Natural Language Processing (NLP), Large Language Models, and Video Games AI.">
+  <meta name="twitter:image" content="https://mehdirezapour.ir/assets/img/profile-img.jpg">
+  <meta name="twitter:image:alt" content="Portrait of Dr. Mohammad Mahdi Rezapour, Assistant Professor of Software Engineering at University of Isfahan">
 
   <!-- Favicons -->
   <link href="assets/img/favicon.png" rel="icon">
@@ -39,11 +50,15 @@
   <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
   <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
   <link href="assets/vendor/aos/aos.css" rel="stylesheet">
-  <link href="assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
-  <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
+  <link href="assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet" media="print" onload="this.media='all'">
+  <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet" media="print" onload="this.media='all'">
+  <noscript>
+    <link href="assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
+    <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
+  </noscript>
 
   <!-- Main CSS File -->
-  <link href="assets/css/main.css?v=6" rel="stylesheet">
+  <link href="assets/css/main.css?v=7" rel="stylesheet">
 
   <script>
     // Ensure Googlebot / headless testers see all sections at opacity: 1 immediately
@@ -78,7 +93,7 @@
         "url": "https://mehdirezapour.ir/",
         "name": "Dr. Mohammad Mahdi Rezapour — Assistant Professor, NLP & Game AI",
         "inLanguage": "en",
-        "dateModified": "2026-12-02",
+        "dateModified": "2026-12-06",
         "isPartOf": {
           "@id": "https://mehdirezapour.ir/#website"
         },
@@ -649,7 +664,17 @@
     <section id="hero" class="hero section light-background" aria-labelledby="hero-name">
 
 
-      <img src="assets/img/hero-bg.jpg" alt="" aria-hidden="true" fetchpriority="high" decoding="sync">
+      <picture class="hero-bg-picture" aria-hidden="true">
+        <source srcset="assets/img/hero-bg-mobile.webp"
+                media="(max-width: 767.98px), (min-width: 768px) and (max-width: 991.98px) and (orientation: portrait)"
+                width="1381"
+                height="1856">
+        <img src="assets/img/hero-bg.jpg"
+             alt=""
+             class="hero-bg-img"
+             fetchpriority="high"
+             decoding="sync">
+      </picture>
 
 
       <div class="hero-cloud-light" aria-hidden="true"></div>
@@ -730,7 +755,7 @@
             <div class="about-photo-wrap">
               <div class="about-photo-frame">
                 <div class="about-photo-inner">
-                  <img src="assets/img/profile-img.jpg" loading="lazy" decoding="async" alt="Portrait of Dr. Mohammad Mahdi Rezapour, Assistant Professor of Software Engineering at University of Isfahan">
+                  <img src="assets/img/profile-img.jpg" width="1000" height="1000" loading="lazy" decoding="async" alt="Portrait of Dr. Mohammad Mahdi Rezapour, Assistant Professor of Software Engineering at University of Isfahan">
                 </div>
               </div>
             </div>
@@ -1111,7 +1136,7 @@
                         </div>
                         <div>
                           <dt>Schedule:</dt>
-                          <dd>Tuesday, 27 Azar (18 Dec) • 11:00 AM</dd>
+                          <dd><time datetime="2024-12-17T11:00:00+03:30">Tuesday, 17 Dec 2024 (27 Azar 1403) • 11:00 AM</time></dd>
                         </div>
                         <div>
                           <dt>Venue:</dt>
@@ -2240,24 +2265,19 @@
   </footer>
 
   <!-- Scroll Top -->
-  <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center"><i class="bi bi-arrow-up-short"></i></a>
+  <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center" aria-label="Scroll to top"><i class="bi bi-arrow-up-short" aria-hidden="true"></i></a>
 
 
   <!-- Vendor JS Files -->
-  <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
-  <!--<script src="assets/vendor/php-email-form/validate.js"></script>-->
-  <script src="assets/vendor/aos/aos.js"></script>
-  <script src="assets/vendor/typed.js/typed.umd.js"></script>
-  <script src="assets/vendor/purecounter/purecounter_vanilla.js"></script>
-  <script src="assets/vendor/waypoints/noframework.waypoints.js"></script>
-  <script src="assets/vendor/glightbox/js/glightbox.min.js"></script>
-  <script src="assets/vendor/imagesloaded/imagesloaded.pkgd.min.js"></script>
-  <script src="assets/vendor/isotope-layout/isotope.pkgd.min.js"></script>
-  <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
-  
+  <script src="assets/vendor/aos/aos.js" defer></script>
+  <script src="assets/vendor/typed.js/typed.umd.js" defer></script>
+  <script src="assets/vendor/glightbox/js/glightbox.min.js" defer></script>
+  <script src="assets/vendor/imagesloaded/imagesloaded.pkgd.min.js" defer></script>
+  <script src="assets/vendor/isotope-layout/isotope.pkgd.min.js" defer></script>
+  <script src="assets/vendor/swiper/swiper-bundle.min.js" defer></script>
 
   <!-- Main JS File -->
-  <script src="assets/js/main.js?v=6"></script>
+  <script src="assets/js/main.js?v=7" defer></script>
   
 
 
