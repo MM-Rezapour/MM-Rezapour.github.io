@@ -1,12 +1,19 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
-        xmlns:xhtml="http://www.w3.org/1999/xhtml">
+        xmlns:xhtml="http://www.w3.org/1999/xhtml"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://mehdirezapour.ir/</loc>
     <lastmod>2026-12-06</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://mehdirezapour.ir/"/>
     <xhtml:link rel="alternate" hreflang="fa" href="https://mehdirezapour.ir/fa"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://mehdirezapour.ir/"/>
+    <image:image>
+      <image:loc>https://mehdirezapour.ir/assets/img/Mohammad-Mahdi-Rezapour-Profile.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://mehdirezapour.ir/assets/img/mohammad-mahdi-rezapour.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://mehdirezapour.ir/fa</loc>
@@ -14,6 +21,12 @@
     <xhtml:link rel="alternate" hreflang="fa" href="https://mehdirezapour.ir/fa"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://mehdirezapour.ir/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://mehdirezapour.ir/"/>
+    <image:image>
+      <image:loc>https://mehdirezapour.ir/assets/img/Mohammad-Mahdi-Rezapour-Profile.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://mehdirezapour.ir/assets/img/mohammad-mahdi-rezapour.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://mehdirezapour.ir/news-dda-chat-paper.html</loc>
@@ -21,6 +34,9 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://mehdirezapour.ir/news-dda-chat-paper.html"/>
     <xhtml:link rel="alternate" hreflang="fa" href="https://mehdirezapour.ir/news-dda-chat-paper-fa.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://mehdirezapour.ir/news-dda-chat-paper.html"/>
+    <image:image>
+      <image:loc>https://mehdirezapour.ir/assets/img/news/paper-first-page.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://mehdirezapour.ir/news-dda-chat-paper-fa.html</loc>
@@ -28,5 +44,8 @@
     <xhtml:link rel="alternate" hreflang="fa" href="https://mehdirezapour.ir/news-dda-chat-paper-fa.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://mehdirezapour.ir/news-dda-chat-paper.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://mehdirezapour.ir/news-dda-chat-paper.html"/>
+    <image:image>
+      <image:loc>https://mehdirezapour.ir/assets/img/news/paper-first-page.webp</image:loc>
+    </image:image>
   </url>
 </urlset>

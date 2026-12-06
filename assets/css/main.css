@@ -927,16 +927,11 @@ section,
   inset: 0;
   width: 100%;
   height: 100%;
-}
-
-.hero-flare-img {
-  width: 100%;
-  height: 100%;
-  display: block;
-  object-fit: cover;
-  object-position: center;
-  user-select: none;
-  -webkit-user-drag: none;
+  background-image: url("../img/hero-flare.webp");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  pointer-events: none;
 }
 
 /* لایه تیرگی ملایم زمین هنگام عبور ابر (بدون mix-blend-mode پرهزینه) */
