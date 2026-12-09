@@ -1,7 +1,7 @@
 User-agent: Googlebot-Image
 Disallow: /assets/img/hero-flare.webp
-Disallow: /assets/img/UK.jpg
-Disallow: /assets/img/IR.jpg
+Disallow: /assets/img/UK.webp
+Disallow: /assets/img/IR.webp
 Disallow: /assets/img/hero-bg.jpg
 Disallow: /assets/img/hero-bg-mobile.webp
 
